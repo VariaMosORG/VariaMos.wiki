@@ -5,5 +5,5 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - Developers - VariaMos structure
 - Developers - VariaMos useful examples (for developers)
-- Developers - VariaMos plugin development
+- Developers - VariaMos plugin creation
 - Developers - VariaMosGraph class
