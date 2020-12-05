@@ -39,6 +39,6 @@ A real example of the definition of these attributes can be found in the _src/as
 - **width:** Represents the width of the element. For example, it is _100_ for the ConcreteElement
 - **height:** Represents the height of the element. For example, it is _35_ for the ConcreteElement
 - **style:** Represents the style of the element (more info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/view/mxStylesheet-js.html)). For example, it is _shape=ellipse_ for the BundleElement
-- **label:** 
-- **properties:** 
-- **currentModel:** 
+- **label:** Represents the label or text of the element. For example, it is _Concrete Feature_ for the ConcreteElement
+- **properties:** Contain a set of properties that should be added to the current element. For example, all ConcreteElements will contain a _Selected _ property (which is a checkbox, and its default value is false).
+- **currentModel:** Represents the Model which is connected to the current ModelElement. For example, it is _FeatureModel_ for the ConcreteElement
