@@ -102,5 +102,13 @@ Following we will present an example of how VariaMos models can be extended and 
 
 ![ComponentFolder](https://i.ibb.co/s60ytPN/Captura4.jpg)
 
+- **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, keys, among others). More info about VariaMosGraph [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
+- **custom:** here you define all your files that should not be placed in the other model folder options. For example, the ComponentModel define some files with custom functionalities and custom vue files to execute "product derivations".
+- **elements:** here you define all your model element classes.
+- **img:** here you place all your model element images.
+- **xml:** here you place your custom xml element shapes. For example, the ComponentModel defines some custom shapes for the FragmentElement and ComponentElement. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/shape/mxShape-js.html).
+- **FeatureModel.ts:** represent the main model class. Here you define your class attributes and methods.
+- **FeatureModelActions.vue:** it is a custom class that can be create to define complex functionalities that cannot be defined in the previous folders and files. This file is loaded automatically and the developer can implement its complex features here. For example, the FeatureModel contains a FeatureModelActions.vue file which includes some Model Actions (and buttons) to the model diagram.
+
 ## Model as a plugin for the VariaMos community
 - To be documented.
