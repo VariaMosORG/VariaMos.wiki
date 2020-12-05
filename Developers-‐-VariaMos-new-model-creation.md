@@ -95,7 +95,7 @@ export class CircleElement extends ModelElement {
 8. Go to the projects section, and create a new project only selecting the circle Model.
 9. Open that project and select the CircleModel. Congratulations you have created a new model in VariaMos.
 
-**Note:** this model even represent a plugin model which is available in the VariaMos code (in _plugins/circle_).
+**Note:** this model even represents a plugin model which is available in the VariaMos code (in _plugins/circle_).
 
 ![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
 
