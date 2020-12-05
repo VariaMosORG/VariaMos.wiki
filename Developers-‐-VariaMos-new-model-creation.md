@@ -98,7 +98,9 @@ export class CircleElement extends ModelElement {
 ![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
 
 ## Model creation structure
-- To be documented.
+Following we will present an example of how VariaMos models can be extended and created.
+
+![ComponentFolder](https://i.ibb.co/s60ytPN/Captura4.jpg)
 
 ## Model as a plugin for the VariaMos community
 - To be documented.
