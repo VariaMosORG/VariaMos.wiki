@@ -54,7 +54,8 @@ Following we will present the steps to create a new model in VariaMos. In this c
 1. Create a folder called _circle_ here _src/assets/js/custom_models/circle_
 2. Create a file called _CircleModel.ts_ here _src/assets/js/custom_models/circle/CircleModel.ts_. Then, put the next content inside that file:
 
-`import { Model } from "../../model/Model";
+```javascript
+import { Model } from "../../model/Model";
 
 export class CircleModel extends Model {
 
@@ -64,12 +65,14 @@ export class CircleModel extends Model {
             ["CircleElement"]
         );
     }
-}`
+}
+```
 
 3. Create a folder called _elements_ here _src/assets/js/custom_models/circle/elements_
 4. Create a file called _CircleElement.ts_ here _src/assets/js/custom_models/circle/elements/CircleElement.ts_. Then, put the next content inside that file:
 
-`import { ModelElement } from "../../../model/ModelElement";
+```javascript
+import { ModelElement } from "../../../model/ModelElement";
 
 export class CircleElement extends ModelElement {
     public constructor(currentModel:any){
@@ -83,7 +86,8 @@ export class CircleElement extends ModelElement {
             currentModel
         );
     }
-}`
+}
+```
 
 5. Create a folder called _img_ here _src/assets/js/custom_models/circle/img_
 6. Copy the _src/assets/js/custom_models/feature/img/bundle.png_ file in this path _src/assets/js/custom_models/circle/img/circle.png_ (rename it).
