@@ -1,7 +1,9 @@
-# Main links
+# Available documentation:
+Following we will present the available documentation. There is more documentation under development.
 
-- VariaMos installation (for developers)
-- VariaMos structure
-- VariaMos new model creation
-- VariaMos useful examples (for developers)
-- VariaMos plugin development
+- [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
+- [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
+- Developers - VariaMos structure
+- Developers - VariaMos useful examples (for developers)
+- Developers - VariaMos plugin development
+- Developers - VariaMosGraph class
