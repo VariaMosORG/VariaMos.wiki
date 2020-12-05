@@ -4,7 +4,7 @@ There are two classes which are the most important classes that you need to exte
 ![Model classes](https://i.ibb.co/9NfN7HW/Architecture-Model-overview-2.png)
 
 ## VariaMos use of MxGraph
-VariaMos modeling is based on MxGraph, we recommend you to take a look of the [https://jgraph.github.io/mxgraph/docs/tutorial.html](MxGraph) tutorial. Because most of the VariaMos modeling features are based on the MxGraph elements. 
+VariaMos modeling is based on MxGraph, we recommend you to take a look of the [MxGraph Tutorial](https://jgraph.github.io/mxgraph/docs/tutorial.html). Because most of the VariaMos modeling features are based on the MxGraph elements. 
 For example, VariaMos model elements represent vertices (vertex) in the MxGraph vocabulary, and VariaMos model element relations, represent edges in the MxGraph vocabulary.
 
 ## Abstract Model Class
