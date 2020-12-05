@@ -1,4 +1,4 @@
-# Developer documentation
+# Main links
 
 - VariaMos installation (for developers)
 - VariaMos new model creation
