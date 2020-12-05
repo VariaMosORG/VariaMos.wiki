@@ -28,3 +28,17 @@ A real example of the definition of these methods can be found in the _src/asset
 - **customConstraintsRelations:** Allows to define other complex relation restrictions that cannot be applied with the _constraints_ attribute. For example, the ComponentModel defines a restriction that one FragmentElement can only be linked (related) to one ComponentElement.
 - **customConstraintsElementCreation:** Allows to define restrictions when a new element is created. For example, the FeatureModel defines a restriction that only one RootFeature can exist in a specific model. 
 - **customGraphConfig:** Allows to define or override the Graph configuration.
+
+## Abstract ModelElement Class
+It is located in _src/assets/js/model/ModelElement.ts_
+
+### Attributes
+A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_
+- **icon:** Represents the figure of the element. For example, it is _rectangle.png_ for the ConcreteElement
+- **type:** Represents the ID or type of the element. For example, it is _concrete_ for the ConcreteElement
+- **width:** Represents the width of the element. For example, it is _100_ for the ConcreteElement
+- **height:** Represents the height of the element. For example, it is _35_ for the ConcreteElement
+- **style:** Represents the style of the element (more info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/view/mxStylesheet-js.html)). For example, it is _shape=ellipse_ for the BundleElement
+- **label:** 
+- **properties:** 
+- **currentModel:** 
