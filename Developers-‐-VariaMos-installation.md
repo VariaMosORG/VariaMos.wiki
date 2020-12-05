@@ -29,3 +29,9 @@
 1. Clone or download the GitHub project that you forked.
 2. Open that project with Visual Studio Code.
 3. Type in the terminal `npm run serve`
+
+### Project Running in Visual Studio Code
+![VsCode](https://i.ibb.co/cYRyzj5/Captura.jpg)
+
+### Project Runninb in the Browser
+![Browser view](https://i.ibb.co/cyDvnxW/Captura2.jpg)
