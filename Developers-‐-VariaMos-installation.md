@@ -33,5 +33,5 @@
 ### Project Running in Visual Studio Code
 ![VsCode](https://i.ibb.co/cYRyzj5/Captura.jpg)
 
-### Project Runninb in the Browser
+### Project Running in the Browser
 ![Browser view](https://i.ibb.co/cyDvnxW/Captura2.jpg)
