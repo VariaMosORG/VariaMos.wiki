@@ -107,8 +107,8 @@ Following we will present an example of how VariaMos models can be extended and 
 - **elements:** here you define all your model element classes.
 - **img:** here you place all your model element images.
 - **xml:** here you place your custom xml element shapes. For example, the ComponentModel defines some custom shapes for the FragmentElement and ComponentElement. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/shape/mxShape-js.html).
-- **FeatureModel.ts:** represent the main model class. Here you define your class attributes and methods.
-- **FeatureModelActions.vue:** it is a custom class that can be create to define complex functionalities that cannot be defined in the previous folders and files. This file is loaded automatically and the developer can implement its complex features here. For example, the FeatureModel contains a FeatureModelActions.vue file which includes some Model Actions (and buttons) to the model diagram.
+- **MyModelModel.ts:** represent the main model class. Here you define your class attributes and methods.
+- **MyModelModelActions.vue:** it is a custom class that can be create to define complex functionalities that cannot be defined in the previous folders and files. This file is loaded automatically and the developer can implement its complex features here. For example, the FeatureModel contains a FeatureModelActions.vue file which includes some Model Actions (and buttons) to the model diagram.
 
 ## Model as a plugin for the VariaMos community
 - To be documented.
