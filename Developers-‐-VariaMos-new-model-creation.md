@@ -5,7 +5,7 @@ There are two classes which are the most important classes that you need to exte
 
 ## VariaMos use of MxGraph
 VariaMos modeling is based on MxGraph, we recommend you to take a look of the [MxGraph Tutorial](https://jgraph.github.io/mxgraph/docs/tutorial.html). Because most of the VariaMos modeling features are based on the MxGraph elements. 
-For example, VariaMos model elements represent vertices (vertex) in the MxGraph vocabulary, and VariaMos model element relations, represent edges in the MxGraph vocabulary.
+For example, VariaMos model elements represent _vertices_ (vertex) in the MxGraph vocabulary, and VariaMos model element relations represent _edges_ in the MxGraph vocabulary.
 
 ## Abstract Model Class
 It is located in _src/assets/js/model/Model.ts_
@@ -19,6 +19,6 @@ A real example of the definition of these attributes can be found in the _src/as
 - **constraints:** Defines a set of relation rules between the model elements. For example, in the FeatureModel, the BundleElement can be only linked (related) with one AbstractElement or RootElement.
 - **modelUtil:** Represents the ModelUtil class which contains a set of useful funcitonalities.
 - **customElementTexts:** By default all model elements contain and display (in the modeling area) the value of a property called "label". This behavior can be changed in this attribute. For example, in the FeatureModel, the BundleElement displays by default the value contained in another property called "BundleType".
-- **relationProperties:** //list of relation properties between elements
-- **relationStyles:** //list of relation styles between elements
+- **relationProperties:** By default all relations between model elements contain a property called "label". However, with this attribute you can extend those properties for your model element relations. For example, the FeatureModel extends the quantity of relation properties, and includes a new property called _relType_ for some of the model element relations.
+- **relationStyles:** By default all relations between model elements are represented as black arrows. However, you can extend this behavior. For example, the ComponentModel defines some red arrows for some specific relations.
 
