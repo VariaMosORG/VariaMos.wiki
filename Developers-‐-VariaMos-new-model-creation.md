@@ -3,18 +3,22 @@ There are two classes which are the most important classes that you need to exte
 
 ![Model classes](https://i.ibb.co/9NfN7HW/Architecture-Model-overview-2.png)
 
+## VariaMos use of MxGraph
+VariaMos modeling is based on MxGraph, we recommend you to take a look of the [https://jgraph.github.io/mxgraph/docs/tutorial.html](MxGraph) tutorial. Because most of the VariaMos modeling features are based on the MxGraph elements. 
+For example, VariaMos model elements represent vertices (vertex) in the MxGraph vocabulary, and VariaMos model element relations, represent edges in the MxGraph vocabulary.
+
 ## Abstract Model Class
 It is located in _src/assets/js/model/Model.ts_
 
 ### Attributes
-A real example of the definition of these attrbiutes can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_
+A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_
 - **type:** Defines the ID or type of the model. It should be defined using snake_case. For example, _feature_ which represents the FeatureModel.
 - **elementClassNames:** Defines a list of the model element class names. For example, the FeatureModel contains four elements _["RootElement", "AbstractElement", "ConcreteElement", "BundleElement"]_
 - **elements:** Contains a list of model element objects. For example, the FeatureModel contains in this variable four objects: (i) a RootElement object, (ii) an AbstractElement object, (iii) a ConcreteElement object, and (iv) a BundleElement object.
 - **elementClones:** Defines if a model element should be cloned in another model (when it is created). For example, the ConcreteElement (of the FeatureModel) is cloned in the BindingFeatureComponentModel when a new ConcreteElement is created.
-- **constraints:** = Array(); //list of constraints between elements
-- **modelUtil:** // ModelUtil
-- **customElementTexts:** custom element texts to be displayed
+- **constraints:** Defines a set of relation rules between the model elements. For example, in the FeatureModel, the BundleElement can be only linked (related) with one AbstractElement or RootElement.
+- **modelUtil:** Represents the ModelUtil class which contains a set of useful funcitonalities.
+- **customElementTexts:** By default all model elements contain and display (in the modeling area) the value of a property called "label". This behavior can be changed in this attribute. For example, in the FeatureModel, the BundleElement displays by default the value contained in another property called "BundleType".
 - **relationProperties:** //list of relation properties between elements
 - **relationStyles:** //list of relation styles between elements
 
