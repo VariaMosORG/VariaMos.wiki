@@ -45,3 +45,16 @@ A real example of the definition of these attributes can be found in the _src/as
 
 ### Methods
 A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_ file. The ModelElement abstract class only contains getters and setters. However, as show in the ConcreteElement file, you can extend and create new methods when needed.
+
+# VariaMos create a new model
+
+## Model creation example
+Following we will present the steps to create a new model in VariaMos. In this case we will create a new model called _circle_.
+
+1. Create a folder called _circle_ here _src/assets/js/custom_models/circle_
+
+## Model creation structure
+- To be documented.
+
+## Model as a plugin for the VariaMos community
+- To be documented.
