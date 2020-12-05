@@ -22,3 +22,10 @@ A real example of the definition of these attributes can be found in the _src/as
 - **relationProperties:** By default all relations between model elements contain a property called "label". However, with this attribute you can extend those properties for your model element relations. For example, the FeatureModel extends the quantity of relation properties, and includes a new property called _relType_ for some of the model element relations.
 - **relationStyles:** By default all relations between model elements are represented as black arrows. However, you can extend this behavior. For example, the ComponentModel defines some red arrows for some specific relations.
 
+### Methods
+A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_ - Besides the getters and setters we have the next useful methods.
+- **overlayStart:** 
+- **customGraphConfig:** 
+- **customConstraintsRelations:** 
+- **customConstraintsElementCreation:** 
+
