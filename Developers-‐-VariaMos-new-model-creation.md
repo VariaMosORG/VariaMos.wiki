@@ -1,5 +1,5 @@
 # VariaMos model main classes
-There are two classes which are the most important classes, that you need to extend when you have two create a new model (see next figure).
+There are two classes which are the most important classes that you need to extend, when you have two create a new model in VariaMos (see next figure).
 
 ![Model classes](https://i.ibb.co/L9b6c5j/Architecture-Model-overview-1.png)
 
@@ -7,14 +7,14 @@ There are two classes which are the most important classes, that you need to ext
 It is located in _src/assets/js/model/Model.ts_
 
 ### Attributes
-- type:string; //for example feature
-- elementClassNames:string[];
-- elements:any = Array(); // ModelElement[]
-- actions:any; // ModelActions
-- elementClones:any = {}; // element clones
-- constraints?:any = Array(); //list of constraints between elements
-- modelUtil?:any; // ModelUtil
-- customElementTexts?:any; // custom element texts to be displayed
-- relationProperties:any = Array(); //list of relation properties between elements
-- relationStyles:any = Array(); //list of relation styles between elements
+- **type:** Defines the ID or type of the model. It should be defined using snake_case. For example: _feature_ which represents the FeatureModel.
+- **elementClassNames**
+- **elements** = Array(); // ModelElement[]
+- **actions** // ModelActions
+- **elementClones** // element clones
+- **constraints** = Array(); //list of constraints between elements
+- **modelUtil** // ModelUtil
+- **customElementTexts** custom element texts to be displayed
+- **relationProperties** //list of relation properties between elements
+- **relationStyles** //list of relation styles between elements
 
