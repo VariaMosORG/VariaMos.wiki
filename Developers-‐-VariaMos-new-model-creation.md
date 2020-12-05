@@ -52,6 +52,46 @@ A real example of the definition of these methods can be found in the _src/asset
 Following we will present the steps to create a new model in VariaMos. In this case we will create a new model called _circle_.
 
 1. Create a folder called _circle_ here _src/assets/js/custom_models/circle_
+2. Create a file called _CircleModel.ts_ here _src/assets/js/custom_models/circle/CircleModel.ts_. Then, put the next content inside that file:
+
+`import { Model } from "../../model/Model";
+
+export class CircleModel extends Model {
+
+    public constructor() {
+        super(
+            "circle",
+            ["CircleElement"]
+        );
+    }
+}`
+
+3. Create a folder called _elements_ here _src/assets/js/custom_models/circle/elements_
+4. Create a file called _CircleElement.ts_ here _src/assets/js/custom_models/circle/elements/CircleElement.ts_. Then, put the next content inside that file:
+
+`import { ModelElement } from "../../../model/ModelElement";
+
+export class CircleElement extends ModelElement {
+    public constructor(currentModel:any){
+        super(
+            "circle.png",
+            "Circle",
+            100,
+            100,
+            "shape=ellipse",
+            "Circle",
+            currentModel
+        );
+    }
+}`
+
+5. Create a folder called _img_ here _src/assets/js/custom_models/circle/img_
+6. Copy the _src/assets/js/custom_models/feature/img/bundle.png_ file in this path _src/assets/js/custom_models/circle/img/circle.png_ (rename it).
+7. Run VariaMos, open VariaMos in the browser, and go to the config section. Click the button "Discover installed models". Now the circle model should appear in the list.
+8. Go to the projects section, and create a new project only selecting the circle Model.
+9. Open that project and select the CircleModel. Congratulations you have created a new model in VariaMos.
+
+![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
 
 ## Model creation structure
 - To be documented.
