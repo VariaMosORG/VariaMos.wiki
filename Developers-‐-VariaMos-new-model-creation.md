@@ -11,7 +11,7 @@ For example, VariaMos model elements represent _vertices_ (vertex) in the MxGrap
 It is located in _src/assets/js/model/Model.ts_
 
 ### Attributes
-A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_
+A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_ file
 - **type:** Defines the ID or type of the model. It should be defined using snake_case. For example, _feature_ which represents the FeatureModel.
 - **elementClassNames:** Defines a list of the model element class names. For example, the FeatureModel contains four elements _["RootElement", "AbstractElement", "ConcreteElement", "BundleElement"]_
 - **elements:** Contains a list of model element objects. For example, the FeatureModel contains in this variable four objects: (i) a RootElement object, (ii) an AbstractElement object, (iii) a ConcreteElement object, and (iv) a BundleElement object.
@@ -23,7 +23,7 @@ A real example of the definition of these attributes can be found in the _src/as
 - **relationStyles:** By default all relations between model elements are represented as black arrows. However, you can extend this behavior. For example, the ComponentModel defines some red arrows for some specific relations.
 
 ### Methods
-A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_. Besides the getters and setters, we have the next useful methods.
+A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_ file. Besides the getters and setters, we have the next useful methods.
 - **overlayStart:** Allows to define custom overlays over the model elements. For example, the FeatureModel defines a green icon over the ConcreteElements which have the Selected property as true.
 - **customConstraintsRelations:** Allows to define other complex relation restrictions that cannot be applied with the _constraints_ attribute. For example, the ComponentModel defines a restriction that one FragmentElement can only be linked (related) to one ComponentElement.
 - **customConstraintsElementCreation:** Allows to define restrictions when a new element is created. For example, the FeatureModel defines a restriction that only one RootFeature can exist in a specific model. 
@@ -33,7 +33,7 @@ A real example of the definition of these methods can be found in the _src/asset
 It is located in _src/assets/js/model/ModelElement.ts_
 
 ### Attributes
-A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_
+A real example of the definition of these attributes can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_ file
 - **icon:** Represents the figure of the element. For example, it is _rectangle.png_ for the ConcreteElement
 - **type:** Represents the ID or type of the element. For example, it is _concrete_ for the ConcreteElement
 - **width:** Represents the width of the element. For example, it is _100_ for the ConcreteElement
@@ -42,3 +42,6 @@ A real example of the definition of these attributes can be found in the _src/as
 - **label:** Represents the label or text of the element. For example, it is _Concrete Feature_ for the ConcreteElement
 - **properties:** Contain a set of properties that should be added to the current element. For example, all ConcreteElements will contain a _Selected _ property (which is a checkbox, and its default value is false).
 - **currentModel:** Represents the Model which is connected to the current ModelElement. For example, it is _FeatureModel_ for the ConcreteElement
+
+### Methods
+A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_ file. The ModelElement abstract class only contains getters and setters. However, as show in the ConcreteElement file, you can extend and create new methods when needed.
