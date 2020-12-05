@@ -23,7 +23,7 @@ A real example of the definition of these attributes can be found in the _src/as
 - **relationStyles:** By default all relations between model elements are represented as black arrows. However, you can extend this behavior. For example, the ComponentModel defines some red arrows for some specific relations.
 
 ### Methods
-A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_ - Besides the getters and setters we have the next useful methods.
+A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/FeatureModel.ts_. Besides the getters and setters, we have the next useful methods.
 - **overlayStart:** Allows to define custom overlays over the model elements. For example, the FeatureModel defines a green icon over the ConcreteElements which have the Selected property as true.
 - **customConstraintsRelations:** Allows to define other complex relation restrictions that cannot be applied with the _constraints_ attribute. For example, the ComponentModel defines a restriction that one FragmentElement can only be linked (related) to one ComponentElement.
 - **customConstraintsElementCreation:** Allows to define restrictions when a new element is created. For example, the FeatureModel defines a restriction that only one RootFeature can exist in a specific model. 
