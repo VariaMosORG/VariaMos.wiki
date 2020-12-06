@@ -10,6 +10,10 @@ In order to support FragOP paradigm, you should run a Spring boot application ca
 
 Once the application is run, you are able to implement a software product line based on FragOP. Next section shows an example of a SPL called ClothingStores. Which a SPL developed with VariaMos and FragOP.
 
-# VariaMos component model functionalities
-
 # ClothingStores example
+
+Following we will describe the steps to run a VariaMos FragOP project.
+
+1. Download the ClothingStores VariaMos project JSON file. Download it [here]( https://drive.google.com/file/d/1DQTL6gj-oKsn6XwbLGXuLYDUCjk13_73/view?usp=sharing).
+
+# VariaMos component model functionalities
