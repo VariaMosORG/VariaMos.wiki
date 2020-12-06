@@ -1,1 +1,13 @@
-By default, VariaMos provides support to fragment‐oriented programming
+# FragOP
+
+Fragment-oriented programming (FragOP) is a programming paradigm used to design, implement and reuse domain components in the context of a software product line. FragOP is based on the definition of six fundamental elements: (i) domain components, (ii) domain files, (iii) fragmentations points, (iv) fragments, (v) customization points, and (vi) customization files. The fragments act as composable units (compositional approach) and the fragmentation points act as annotations (annotative approach). This mix of compositional and annotative approaches allows the FragOP to support multiple assets implemented over different languages, such as PHP, Java, JSP, CSS, HTML, and JavaScript, among others.
+
+VariaMos is designed to provide support to fragment‐oriented programming (through the feature, component, and binding models). However, a backend application is required to assemble the reusable components,, and the derive multiple products.
+
+# Backend installation
+
+
+
+# VariaMos component model functionalities
+
+# ClothingStores example
