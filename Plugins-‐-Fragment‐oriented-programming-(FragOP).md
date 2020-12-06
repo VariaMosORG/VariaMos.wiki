@@ -35,4 +35,9 @@ Following we will describe the steps to run a VariaMos FragOP project.
 - backendURL should point to the VariaMosComponentManagement application.
 - derivation and pool folder are already included by default in the VariaMosComponentManagement application. So you can leave that information as previously presented.
 
-# VariaMos component model functionalities
+5. Go to the ClothingStores component model, and click Derivation -> Test Component Management Backend. It should display a success message.
+6. Go to the ClothingStores component model, and click Derivation -> Execute derivation. It should display a success message.
+7. Go to your VariaMosComponentManagement installation directory -> target -> upload -> component_derived. There you should find the Product application derived.
+
+# VariaMos/FragOP component model functionalities
+
