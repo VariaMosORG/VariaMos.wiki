@@ -40,7 +40,9 @@ Following we will describe the steps to run a VariaMos FragOP project.
 
 ![Derivation](https://i.ibb.co/pLwtjxN/Captura9.jpg)
 
-7. Go to your VariaMosComponentManagement installation directory -> target -> upload -> component_derived. There you should find the Product application derived.
+7. Go to your VariaMosComponentManagement installation directory -> target -> classes -> upload -> component_derived. There you should find the Product application derived.
+
+![Folder](https://i.ibb.co/55Qn0kP/Captura10.jpg)
 
 # VariaMos/FragOP component model functionalities
 
