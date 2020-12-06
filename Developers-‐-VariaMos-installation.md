@@ -1,6 +1,6 @@
 # Requirements
 
-- A GitHub account and fork project
+- A GitHub account and you should fork a GitHub project
 - Git
 - Node.js and NPM
 - Visual Studio Code
