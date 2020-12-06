@@ -2,6 +2,7 @@
 Following we will present the available documentation. There is more documentation under development.
 
 ## [User Documentation](https://github.com/danielgara/VariaMos/wiki/User-Documentation)
+- [User Documentation](https://github.com/danielgara/VariaMos/wiki/User-Documentation)
 
 ## [Developer Documentation](https://github.com/danielgara/VariaMos/wiki/Developer-Documentation)
 
