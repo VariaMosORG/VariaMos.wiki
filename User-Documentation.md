@@ -5,6 +5,11 @@ VariaMos a is modeling tool, that can be easily extended, and that allows you to
 You can check the VariaMos application here: [www.variamos.tk](http://variamos.tk/)
 
 # VariaMos installation
+If you want to install the default VariaMos version, you just need:
+1. Install Docker (info [here](https://docs.docker.com/get-docker/)).
+2. Run the next command:
+`sudo docker run -d -p 80:80 --name variamos-front danielgara/variamos`
+3. Open the application in the port 80.
 
 # VariaMos project creation
 Once you have VariaMos running and installed, you should go to: _/projects_. There you can create your first project.
