@@ -17,6 +17,9 @@ Following we will describe the steps to run a VariaMos FragOP project.
 1. Download the ClothingStores VariaMos project JSON file. Download it [here]( https://drive.google.com/file/d/1DQTL6gj-oKsn6XwbLGXuLYDUCjk13_73/view?usp=sharing).
 2. Go to VariaMos project, and choose the _import a project_ option. And upload the previously downloaded file.
 3. Now, you will find a project called _ClothingStores_
+
+![ProjectCS](https://i.ibb.co/TgTFVrN/Captura.jpg)
+
 4. Go to VariaMos config, and in the _Custom Config_ field, place the next information:
 
 ```
