@@ -6,7 +6,7 @@ VariaMos is designed to provide support to fragment‐oriented programming (thro
 
 # Backend installation
 
-
+In order to support FragOP paradigm, you should install a Spring boot application called "VariaMos Component Management". Information about the installation of this application can be found here: [VariaMosComponentManagement](https://github.com/danielgara/VariaMosComponentManagement)
 
 # VariaMos component model functionalities
 
