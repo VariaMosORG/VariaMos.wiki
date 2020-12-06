@@ -10,3 +10,6 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - [Developers ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-installation)
 - [Developers ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-uninstall)
+
+## Plugins overview
+- Fragment-oriented programming (FragOP)
