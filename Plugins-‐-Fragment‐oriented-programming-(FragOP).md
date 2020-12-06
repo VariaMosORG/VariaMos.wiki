@@ -45,4 +45,13 @@ Following we will describe the steps to run a VariaMos FragOP project.
 ![Folder](https://i.ibb.co/55Qn0kP/Captura10.jpg)
 
 # VariaMos/FragOP component model functionalities
+The component model already provides the next functionalites.
+
+![Functionalities](https://i.ibb.co/5LTg6L4/Captura11.jpg)
+
+1. **Test Component Management Backend:** verify that the backend application is running properly.
+2. **Show File Code:** if the user clicks a cell that represents a fragment, file or custom file, then, this option allows to see the content of those files.
+3. **Execute Derivation:** executes a product derivation based on the selected concrete features (in the FeatureModel).
+4. **Customize Derivation:** allows to customize a derivation.
+5. **Verify Derivation:** allows to verify a derivation (code syntax).
 
