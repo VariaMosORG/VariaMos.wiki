@@ -112,5 +112,10 @@ Following we will present an example of how VariaMos models can be extended and 
 - **MyModelModel.ts:** represent the main model class. Here you define your class attributes and methods.
 - **MyModelModelActions.vue:** it is a custom class that can be create to define complex functionalities that cannot be defined in the previous folders and files. This file is loaded automatically and the developer can implement its complex features here. For example, the FeatureModel contains a FeatureModelActions.vue file which includes some Model Actions (and buttons) to the model diagram.
 
+## Model elements represented graphically
+The next figure shows how the model elements are linked to the VariaMos model graphical elements
+
+![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
+
 ## Model as a plugin for the VariaMos community
 - To be documented.
