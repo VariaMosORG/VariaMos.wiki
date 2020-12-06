@@ -19,8 +19,10 @@ Once the project is created, then you can start to design your diagrams. The Var
 Following we describe the main VariaMos model area elements:
 - **1 - Tab area:** here the user can navigate between the different models available for the current project. Be careful, you should save your models before existing the project model routes.
 - **2 - Button area:** here there are some predefined buttons that allow: (i) save models, (ii) reset models, (iii) delete cells, (iv) import/export models, and many more. Place your mouse above each button to obtain a tool-tip message about the button functionality. 
-- **3 - Model actions:** here you can find model specific functionalities.
-- **4 - Drawing area:** here is where the user draws his/her diagrams. Commonly, you need to drag-and-drop an element (from the element area) and place it under the drawing area.
+- **3 - Model actions area:** here you can find model specific functionalities.
+- **4 - Drawing area:** here is where the user draws his/her diagrams. Commonly, you need to drag-and-drop an element (from the elements area) and place it under the drawing area.
+- **5 - Elements area:** here you can find a palette with model elements. You need to drag-and-drop those elements in the drawing area.
+- **6 - Properties area:** once you click an element (cell) over the drawing area, VariaMos will display the element properties in this area. You can customize those properties as it is available.
 
 
 ![Modeling](https://i.ibb.co/xsmnVb5/Architecture-User-model.png)
