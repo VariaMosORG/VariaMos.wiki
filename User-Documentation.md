@@ -7,11 +7,19 @@ VariaMos a is modeling tool, that can be easily extended, and that allows you to
 
 # VariaMos project creation
 Once you have VariaMos running and installed, you should go to: _/projects_. There you can create your first project.
-Creating a project is a very easy task. You just need to put a project name (project names are unique), and select the type of models that you want to include for your project. For example, the next figure shows how to create a project called Stores that will contain a feature model and a component model.
+Creating a project is a very easy task. You just need to put a project name (project names are unique), and select the type of models that you want to include for your project. 
+
+For example, the next figure shows how to create a project called Stores that will contain a feature model and a component model.
 
 ![Project](https://i.ibb.co/c8HvSMT/Captura6.jpg)
 
 # VariaMos modeling
+Once the project is created, then you can start to design your diagrams. The VariaMos project model area is presented in the next figure. Commonly, the URL routes to access to a diagram is represented with the next structure: _/projects/PROJECT_NAME/PROJECT_MODEL_.
+
+Following we describe the main VariaMos model area elements:
+- **1 - Tab area:** here the user can navigate between the different models available for the current project. Be careful, you should save your models before existing the project model routes.
+- **2 - Button area:** here there are some predefined buttons that allow: (i) save models, (ii) reset models, (iii) delete cells, (iv) import/export models, and many more. Place your mouse above each button to obtain a tool-tip message about the button functionality. 
+
 
 ![Modeling](https://i.ibb.co/xsmnVb5/Architecture-User-model.png)
 
