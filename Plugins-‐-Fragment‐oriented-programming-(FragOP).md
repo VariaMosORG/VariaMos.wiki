@@ -29,5 +29,7 @@ Following we will describe the steps to run a VariaMos FragOP project.
 }
 ```
 
+- backendURL should point to the VariaMosComponentManagement application.
+- derivation and pool folder are already included by default in the VariaMosComponentManagement application. So you can leave that information as previously presented.
 
 # VariaMos component model functionalities
