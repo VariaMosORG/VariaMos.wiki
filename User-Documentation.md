@@ -24,7 +24,4 @@ Following we describe the main VariaMos model area elements:
 - **5 - Elements area:** here you can find a palette with model elements. You need to drag-and-drop those elements in the drawing area.
 - **6 - Properties area:** once you click an element (cell) over the drawing area, VariaMos will display the element properties in this area. You can customize those properties as it is available.
 
-
 ![Modeling](https://i.ibb.co/xsmnVb5/Architecture-User-model.png)
-
-# VariaMos other features
