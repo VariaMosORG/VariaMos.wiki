@@ -2,7 +2,7 @@
 VariaMos a is modeling tool, that can be easily extended, and that allows you to define your own models.
 
 # VariaMos online
-You can check the VariaMos core base here: [VariaMos](http://variamos.tk/)
+You can check the VariaMos core base here: [www.variamos.tk](http://variamos.tk/)
 
 # VariaMos installation
 
