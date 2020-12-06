@@ -1,12 +1,14 @@
 # FragOP
 
-Fragment-oriented programming (FragOP) is a programming paradigm used to design, implement and reuse domain components in the context of a software product line. FragOP is based on the definition of six fundamental elements: (i) domain components, (ii) domain files, (iii) fragmentations points, (iv) fragments, (v) customization points, and (vi) customization files. The fragments act as composable units (compositional approach) and the fragmentation points act as annotations (annotative approach). This mix of compositional and annotative approaches allows the FragOP to support multiple assets implemented over different languages, such as PHP, Java, JSP, CSS, HTML, and JavaScript, among others.
+Fragment-oriented programming (FragOP) is a programming paradigm used to design, implement and reuse domain components in the context of a software product line (SPL). FragOP is based on the definition of six fundamental elements: (i) domain components, (ii) domain files, (iii) fragmentations points, (iv) fragments, (v) customization points, and (vi) customization files. The fragments act as composable units (compositional approach) and the fragmentation points act as annotations (annotative approach). This mix of compositional and annotative approaches allows the FragOP to support multiple assets implemented over different languages, such as PHP, Java, JSP, CSS, HTML, and JavaScript, among others.
 
 VariaMos is designed to provide support to fragment‐oriented programming (through the feature, component, and binding models). However, a backend application is required to assemble the reusable components,, and the derive multiple products.
 
 # Backend installation
 
-In order to support FragOP paradigm, you should install a Spring boot application called "VariaMos Component Management". Information about the installation of this application can be found here: [VariaMosComponentManagement](https://github.com/danielgara/VariaMosComponentManagement)
+In order to support FragOP paradigm, you should run a Spring boot application called "VariaMos Component Management". Information about the installation of this application can be found here: [VariaMosComponentManagement](https://github.com/danielgara/VariaMosComponentManagement).
+
+Once the application is run, you are able to implement a software product line based on FragOP. Next section shows an example of a SPL called ClothingStores. Which a SPL developed with VariaMos and FragOP.
 
 # VariaMos component model functionalities
 
