@@ -1,0 +1,1 @@
+By default, VariaMos provides support to fragment‐oriented programming
