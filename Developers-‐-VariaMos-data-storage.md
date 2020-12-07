@@ -2,6 +2,8 @@ VariaMos uses [vuex](https://vuex.vuejs.org/) to store the application data. You
 
 **Note:** the application data is also stored in the browser LocalStorage.
 
+![Browser](https://i.ibb.co/GvDHbWz/Captura12.jpg)
+
 # Store folder
 
 The _src/store_ folder contains the main files that allows the data to be stored.
@@ -11,4 +13,8 @@ The _src/store_ folder contains the main files that allows the data to be stored
 
 # ConfigApp
 
+It is finally stored in the _variamosConfigApp_ key in LocalStorage. Represents a ConfigApp object in JSON format.
+
 # Projects
+
+It is finally stored in the _variamosProjects_ key in LocalStorage. Represents an array of Project objects in JSON format.
