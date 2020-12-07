@@ -10,6 +10,11 @@ It represents the VariaMos development environment. VariaMos is based on the nex
 - **TypeScript:** TypeScript is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions. Currently, VariaMos is based on TypeScript 3.9.3.
 - **Docker:** VariaMos contains a Dockerfile which allows an easy deployment.
 
+### Other main characteristics
+
+- **store:** VariaMos uses Vuex to manage the application data. Vuex is a state management pattern + library for Vue.js applications. It serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion. More info [here](https://vuex.vuejs.org/).
+- **Vue Class Component:** VariaMos uses vue-class-component to create the Vue files as TypeScript classes. More info [here](https://class-component.vuejs.org/).
+
 ## VariaMos - deployment server
 
 ## Client
