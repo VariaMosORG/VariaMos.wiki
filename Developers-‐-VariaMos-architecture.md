@@ -25,3 +25,4 @@ It represents the application users. VariaMos can be used in different browsers,
 
 ## External useful applications
 
+VariaMos can be extended with micro-services applications (or SOA applications). Commonly, those applications grouped specific functionalities that can be useful for the VariaMos model. For example, the ComponentModel can be extended with the use of a microservice application called _VariaMosComponentManagement_ which can be used to store files, and assemble components. More info [here](https://github.com/danielgara/VariaMosComponentManagement).
