@@ -43,7 +43,9 @@ It is finally stored in the _variamosProjects_ key in LocalStorage. It represent
 
 ### Example
 
+![ExampleProject](https://i.ibb.co/W0KsHBp/Captura13.jpg)
 
+The project presented in the previous figure that contains three available models, contains the next xml code:
 
 ```
 <mxGraphModel>
