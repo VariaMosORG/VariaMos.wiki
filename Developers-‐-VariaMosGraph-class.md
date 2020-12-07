@@ -16,13 +16,13 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **divNavigator (HTMLElement):** represents the div that displays the model navigation area.
 - **divElements (HTMLElement):** represents the div that displays the model elements area.
 - **divProperties (HTMLElement):** represents the div that displays the element properties area.
-- **configButtonActions (ConfigButtonActions object):** represents the ConfigButtonActions object, which can be based on the default ConfigButtonActions class, or based on a custom class defined inside the _model/config_ folder. For example, the FeatureModel contains a _src/assets/js/variamosgraph/ConfigButtonActions.ts_ file which is loaded instead of the default _src/assets/js/custom_models/feature/config/ConfigButtonActions.ts_ file.
+- **configButtonActions (ConfigButtonActions object):** represents the configButtonActions object, which can be based on the default ConfigButtonActions class, or based on a custom class defined inside the _model/config_ folder. For example, the FeatureModel contains a _src/assets/js/variamosgraph/ConfigButtonActions.ts_ file which is loaded instead of the default _src/assets/js/custom_models/feature/config/ConfigButtonActions.ts_ file.
+- **configElements (configElements object):** represents the configElements object, which can be based on the default ConfigElements class, or based on a custom class defined inside the _model/config_ folder.
+- **configProperties (configProperties object):** represents the configProperties object, which can be based on the default ConfigProperties class, or based on a custom class defined inside the _model/config_ folder.
+- **configKeys (configKeys object):** represents the configKeys object, which can be based on the default ConfigKeys class, or based on a custom class defined inside the _model/config_ folder.
+- **configRelations (configRelations object):** represents the configRelations object, which can be based on the default ConfigRelations class, or based on a custom class defined inside the _model/config_ folder.
 
-configButtonActions:any; //configButtons (ConfigButtonActions)
-configElements:any; //configElements (ConfigElements)
-configProperties:any; //configProperties (ConfigProperties)
-configKeys:any; //configKeys (ConfigKeys)
-configRelations:any; //configRelations (ConfigRelations)
+
 layers:any; //availble layers of the current model
 $store:any; //references vuex store
 $modal:any; //references modalPlugin
