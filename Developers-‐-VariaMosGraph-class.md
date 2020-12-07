@@ -39,9 +39,17 @@ Following we present some of the most important VariaMosGraph methods. Many gett
 - **setOverlay:** initializes the overlay function (if it is available for the current model).
 - **setCustomGraphConfig:** initializes the custom graph config (if it is available for the current model).
 - **setRelations:** configures the relations between the current model elements.
-- **setMainCellText:** defines the default attribute to be shown is drawing area for each element (default is_ label_).
-- **initTreeModel:** 
-
+- **setMainCellText:** defines the default attribute to be shown is drawing area for each element (default is _label_).
+- **hideAllLayers:** hides all the graph layers.
+- **setCurrentLayer:** sets the current layer and unhides the current layer.
+- **setButtonActions:** initiliazes the button actions (buttons above the drawing area).
+- **setProperties:** configures the properties for each model element.
+- **removeAllButtonEventListeners:** removes all button event listeners once the URL is changed.
+- **setConfigModel:** establishes the main mxGraph configuration.
+- **loadCurrentModelClasses:** loads and includes all the element classes for the current model.
+- **setElements:** configures each element of the current model.
+- **setConstraints:** establishes the constraints between the model elements.
+- **setCustomShapes:** establishes the custom shapes for the current model (based on an XML file stored in _model/xml/custom_shapes.xml_).
 
 # VariaMosGraph linked classes overview
 
