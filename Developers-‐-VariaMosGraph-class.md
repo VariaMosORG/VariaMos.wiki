@@ -30,6 +30,18 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes ref
 - **buttons (Button[] objects):** contains the model buttons information.
 
 ## Methods
+Following we present some of the most important VariaMosGraph methods. Many getters and setters were avoided in this documentation.
+
+- **initTreeModel:** initiliazes the main models tree structure (an XML element which is used to store the models info).
+- **initializeGraph:** initializes the VariaMosGraph and call the main VariaMosGraph functions.
+- **setGraph:** creates a new mxGraph object.
+- **setKeys:** sets the keyboard actions.
+- **setOverlay:** initializes the overlay function (if it is available for the current model).
+- **setCustomGraphConfig:** initializes the custom graph config (if it is available for the current model).
+- **setRelations:** configures the relations between the current model elements.
+- **setMainCellText:** defines the default attribute to be shown is drawing area for each element (default is_ label_).
+- **initTreeModel:** 
+
 
 # VariaMosGraph linked classes overview
 
