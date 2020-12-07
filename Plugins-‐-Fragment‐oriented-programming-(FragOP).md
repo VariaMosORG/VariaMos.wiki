@@ -8,6 +8,8 @@ VariaMos is designed to provide support to fragment‐oriented programming (thro
 
 In order to support FragOP paradigm, you should run a Spring boot application called "VariaMos Component Management". Information about the installation of this application can be found here: [VariaMosComponentManagement](https://github.com/danielgara/VariaMosComponentManagement).
 
+You can also use the next command `sudo docker run -d -p 8081:8081 --name variamos-cm danielgara/variamoscomponentmanagement`, however, it only contains the component pool for the "ClothingStores SPL example". If you need to customize the component pool files, then this option is not for you.
+
 Once the application is run, you are able to implement a software product line based on FragOP. Next section shows an example of a SPL called ClothingStores. Which a SPL developed with VariaMos and FragOP.
 
 # ClothingStores example
