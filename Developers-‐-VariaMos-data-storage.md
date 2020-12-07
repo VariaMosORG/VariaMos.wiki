@@ -45,7 +45,7 @@ It is finally stored in the _variamosProjects_ key in LocalStorage. It represent
   <root>
     <mxCell id="0"/>
     <mxCell id="firstModelAvailable" parent="0"/>
-      <Custom Cells for the first model>
+      <"Cell that belong to the first model" parent="firstModelAvailable">
     <mxCell id="secondModelAvailable" parent="0" visible="0"/>
     ...
   </root>
