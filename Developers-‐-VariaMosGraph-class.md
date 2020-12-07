@@ -1,4 +1,4 @@
-**Documentation to be defined**
+**Documentation under development**
 
 # VariaMosGraph classes
 
