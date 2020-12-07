@@ -1,3 +1,9 @@
+# VariaMos
+VariaMos a is modeling tool, that can be easily extended, and that allows you to define your own models.
+
+# VariaMos online
+You can check the VariaMos application here: [www.variamos.tk](http://variamos.tk/)
+
 # Available documentation:
 Following we will present the available documentation. There is more documentation under development.
 
