@@ -27,6 +27,7 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes ref
 - **modelUtil (ModelUtil object):** references the ModelUtil object. A class which contains useful functionalities for model navigation and searches.
 - **configApp (configApp object):** references the current configApp object. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - **customData (JSON):** references customData to maintain while navigating between models.
+- **buttons (Button[] objects):** contains the model buttons information.
 
 ## Methods
 
