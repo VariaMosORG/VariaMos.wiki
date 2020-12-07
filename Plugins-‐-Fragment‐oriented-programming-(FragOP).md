@@ -40,18 +40,18 @@ Following we will describe the steps to run a VariaMos FragOP project.
 
 ![Derivation](https://i.ibb.co/pLwtjxN/Captura9.jpg)
 
-7. Go to your VariaMosComponentManagement installation directory -> target -> classes -> upload -> component_derived. There you should find the Product application derived.
+7. Go to the ClothingStores component model, and click Derivation -> Obtain product (.zip). You will get a file zip with the derived product code.
 
 ![Folder](https://i.ibb.co/55Qn0kP/Captura10.jpg)
 
 # VariaMos/FragOP component model functionalities
 The component model already provides the next functionalites.
 
-![Functionalities](https://i.ibb.co/5LTg6L4/Captura11.jpg)
+![Functionalities](https://i.ibb.co/z85krgW/Captura14.jpg)
 
 1. **Test Component Management Backend:** verify that the backend application is running properly.
 2. **Show File Code:** if the user clicks a cell that represents a fragment, file or custom file, then, this option allows to see the content of those files.
 3. **Execute Derivation:** executes a product derivation based on the selected concrete features (in the FeatureModel).
 4. **Customize Derivation:** allows to customize a derivation.
 5. **Verify Derivation:** allows to verify a derivation (code syntax).
-
+6. **Obtain product (.zip):** generates a zip file that contains the derived and customized product code.
