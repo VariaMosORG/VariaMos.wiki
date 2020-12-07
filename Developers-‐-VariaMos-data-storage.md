@@ -40,12 +40,24 @@ It is finally stored in the _variamosProjects_ key in LocalStorage. It represent
 - **availableModels (string[]):** represents the available models for the current project. Those are selected in the project creation process.
 - **xml (string):** represents the models XML code. Which is based in the next structure.
 
+```
+<mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="firstModelAvailable" parent="0"/>
+      <Custom Cells for the first model>
+    <mxCell id="secondModelAvailable" parent="0" visible="0"/>
+    ...
+  </root>
+</mxGraphModel>
+```
+
 
 ### Example
 
 ![ExampleProject](https://i.ibb.co/W0KsHBp/Captura13.jpg)
 
-The project presented in the previous figure that contains three available models, contains the next xml code:
+The project presented in the previous figure that contains three available models, contains the next xml code.
 
 ```
 <mxGraphModel>
@@ -62,3 +74,5 @@ The project presented in the previous figure that contains three available model
   </root>
 </mxGraphModel>
 ```
+
+Notice that the root feature (which belongs to the FeatureModel) is placed inside the mxCell with id feature. Therefore, the root feature has as a parent the mxCell with id feature.
