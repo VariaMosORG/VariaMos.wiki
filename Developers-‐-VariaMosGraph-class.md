@@ -11,7 +11,7 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **keyHandler (mxKeyHandler object):** represents the mxKeyHandler object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/handler/mxKeyHandler-js.html#mxKeyHandler)
 - **modelType (string):** represents the model ID or type - for example _feature_
 - **className (string):** represents the model type but presented in a beautiful way - for example _FeatureModel_
-- **currentProject (ProjectClass):** represents the current project which is stored in the browser memory.
+- **currentProject (Project object):** represents the current project which is stored in the browser memory. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - **divContainer (HTMLElement):** represents the div that displays the model graph.
 - **divNavigator (HTMLElement):** represents the div that displays the model navigation area.
 - **divElements (HTMLElement):** represents the div that displays the model elements area.
@@ -21,16 +21,12 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **configProperties (configProperties object):** represents the configProperties object, which can be based on the default ConfigProperties class, or based on a custom class defined inside the _model/config_ folder.
 - **configKeys (configKeys object):** represents the configKeys object, which can be based on the default ConfigKeys class, or based on a custom class defined inside the _model/config_ folder.
 - **configRelations (configRelations object):** represents the configRelations object, which can be based on the default ConfigRelations class, or based on a custom class defined inside the _model/config_ folder.
-- **layers (String[]):** represents the available layers/models for the current project. For example, _["feature", "component"]_
+- **layers (string[]):** represents the available layers/models for the current project. For example, _["feature", "component"]_
 - **$store:** represents the vuex application state. More info [here](https://vuex.vuejs.org/guide/)
 - **$modal:** represents the GlobalModal vue component. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
-
-layers:any; //availble layers of the current model
-$store:any; //references vuex store
-$modal:any; //references modalPlugin
-modelUtil:any; // ModelUtil
-configApp:any; //references current configApp (ConfigApp)
-customData:any = {}; //references customData to maintain while navigating between models
+- **modelUtil (ModelUtil object):** represents the ModelUtil object. A class which contains useful functionalities for model navigation and searches.
+- **configApp (configApp object):** //references the current configApp object. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
+- **customData (JSON); //references customData to maintain while navigating between models.
 
 ## Methods
 
