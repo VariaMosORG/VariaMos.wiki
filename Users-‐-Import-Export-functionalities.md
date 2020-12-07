@@ -4,13 +4,21 @@ VariaMos provides a set of import/export functionalities which can be useful to 
 
 ### Export
 
+Go to the _/projects_ route and click over "Export All Existing Projects". This generates a JSON file which contains an array of the current projects.
+
 ### Import
+
+Go to the _/projects_ route and upload a JSON file (which contains an array of projects) in the "Import Multiple Projects" section. Be careful, this remove all existing projects.
 
 ## Project
 
 ### Export
 
+Go to the _/projects_ route and at the right side of each project you will find a "Export this project" button. This generates a JSON file which contains the info of the selected project.
+
 ### Import
+
+Go to the _/projects_ route and upload a JSON file (which contain the project info) in the "Import a Project" section.
 
 ## Models
 
