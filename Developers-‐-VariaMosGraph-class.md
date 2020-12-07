@@ -1,4 +1,6 @@
-**Documentation under development**
+VariaMosGraph is the one of the most important classes under the VariaMos framework. This class is responsible for managing the models lifecycle. 
+
+It is located in _src/assets/js/variamosgraph/VariaMosGraph.ts_
 
 # VariaMosGraph classes
 
