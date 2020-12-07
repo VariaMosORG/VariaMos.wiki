@@ -1,0 +1,1 @@
+![VariaMos structure](https://i.ibb.co/2yh4PJ6/Architecture-Varia-Mos-structure.png)
