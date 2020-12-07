@@ -38,4 +38,25 @@ It is finally stored in the _variamosProjects_ key in LocalStorage. It represent
 
 - **name (string):** represents the project name which must be unique. It should not contain spaces and it is recommended a camelCase notation.
 - **availableModels (string[]):** represents the available models for the current project. Those are selected in the project creation process.
-- **xml (string):** represents the models XML code.
+- **xml (string):** represents the models XML code. Which is based in the next structure.
+
+
+### Example
+
+
+
+```
+<mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="feature" parent="0"/>
+    <root label="root" type="root" id="1">
+      <mxCell style="strokeWidth=3" vertex="1" parent="feature">
+        <mxGeometry x="330" y="60" width="100" height="35" as="geometry"/>
+      </mxCell>
+    </root>
+    <mxCell id="component" parent="0" visible="0"/>
+    <mxCell id="binding_feature_component" parent="0" visible="0"/>
+  </root>
+</mxGraphModel>
+```
