@@ -75,4 +75,4 @@ The project presented in the previous figure that contains three available model
 </mxGraphModel>
 ```
 
-Notice that the root feature (which belongs to the FeatureModel) is placed inside the mxCell with id feature. Therefore, the root feature has as a parent the mxCell with id feature.
+Notice that the _root_ feature (which belongs to the FeatureModel) is placed just below the mxCell with id _feature_. Therefore, the root feature has as a parent the mxCell with id _feature_.
