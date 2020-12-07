@@ -9,14 +9,15 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **graph (mxGraph object):** represents the mxGraph object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/view/mxGraph-js.html#mxGraph)
 - **model (mxGraphModel object):** represents the mxGraphModel object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/model/mxGraphModel-js.html)
 - **keyHandler (mxKeyHandler object):** represents the mxKeyHandler object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/handler/mxKeyHandler-js.html#mxKeyHandler)
-- **modelType (string):** represents the model type - for example _feature_
-className:string = ""; //current className - example FeatureModel
-currentModel:any; //current loaded model (example FeatureModel)
-currentProject:any; //current project (ProjectClass)
-divContainer:any; //div container (HTMLElement)
-divNavigator:any; //div navigator (HTMLElement)
-divElements:any; //div elements (HTMLElement)
-divProperties:any; //div properties (HTMLElement)
+- **modelType (string):** represents the model ID or type - for example _feature_
+- **className (string):** represents the model type but presented in a beautiful way - for example _FeatureModel_
+- **currentProject (ProjectClass):** represents the current project which is stored in the browser memory.
+- **divContainer (HTMLElement):** represents the div that displays the model graph.
+- **divNavigator (HTMLElement):** represents the div that displays the model navigation area.
+- **divElements (HTMLElement):** represents the div that displays the model elements area.
+- **divProperties (HTMLElement):** represents the div that displays the element properties area.
+
+
 configButtonActions:any; //configButtons (ConfigButtonActions)
 configElements:any; //configElements (ConfigElements)
 configProperties:any; //configProperties (ConfigProperties)
