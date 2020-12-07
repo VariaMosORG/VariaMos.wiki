@@ -4,6 +4,11 @@ VariaMos uses [vuex](https://vuex.vuejs.org/) to store the application data. You
 
 # Store folder
 
+The _src/store_ folder contains the main files that allows the data to be stored.
+- **index.ts:** contains the methods to obtain and modify the information stored by the application.
+- **ConfigApp.ts:** contains the structure to manage the data configuration of the application. Such as modelAreaHeight (string), sidebarBackgroundColor (string), displayTopBar (string), installedModels (string[]), and customConfig (string).
+- **Project.ts:** contains the structure to manage the data of each project. Such as name (string), xml (string), and availableModels (string[]).
+
 # ConfigApp
 
 # Projects
