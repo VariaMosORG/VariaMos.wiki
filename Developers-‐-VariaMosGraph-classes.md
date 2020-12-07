@@ -6,7 +6,7 @@ It is located in _src/assets/js/variamosgraph/VariaMosGraph.ts_.
 ## Attributes
 Next, we will present the VariaMosGraph attributes. Many of these attributes references mxGraph classes. This is due to VariaMos uses mxGraph library as a base to represent the VariaMos models.
 
-- **graph (mxGraph object):** references the mxGraph object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/view/mxGraph-js.html#mxGraph)
+- **graph (mxGraph object):** references the mxGraph object. **In fact, it is based on _ts-mxgraph_**. A Tiny Typescript Wrapper for mxGraph. More info [here](https://www.npmjs.com/package/ts-mxgraph)
 - **model (mxGraphModel object):** references the mxGraphModel object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/model/mxGraphModel-js.html)
 - **keyHandler (mxKeyHandler object):** references the mxKeyHandler object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/handler/mxKeyHandler-js.html#mxKeyHandler)
 - **modelType (string):** represents the model ID or type - for example _feature_
