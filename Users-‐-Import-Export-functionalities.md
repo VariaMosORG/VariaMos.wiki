@@ -18,11 +18,15 @@ Go to the _/projects_ route and at the right side of each project you will find 
 
 ### Import
 
-Go to the _/projects_ route and upload a JSON file (which contain the project info) in the "Import a Project" section.
+Go to the _/projects_ route and upload a JSON file (which contains the project info) in the "Import a Project" section.
 
 ## Models
 
 ### Export
 
+Go to the _/projects/myProject/myModel_ route and in the button area you will find a "Export project models" button. This generates an XML file which contains all the models info.
+
 ### Import
+
+Go to the _/projects/myProject/myModel_ route and upload a XML file (which contains all the models info) in the "Import models" button.
 
