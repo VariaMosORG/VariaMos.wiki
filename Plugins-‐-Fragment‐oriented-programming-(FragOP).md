@@ -40,7 +40,7 @@ Following we will describe the steps to run a VariaMos FragOP project.
 
 ![Derivation](https://i.ibb.co/pLwtjxN/Captura9.jpg)
 
-7. Go to the ClothingStores component model, and click Derivation -> Obtain product (.zip). You will get a file zip with the derived product code.
+7. Go to the ClothingStores component model, and click Derivation -> Obtain product (.zip). You will get a zip file with the derived product code.
 
 # VariaMos/FragOP component model functionalities
 The component model already provides the next functionalites.
