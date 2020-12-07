@@ -15,6 +15,19 @@ The _src/store_ folder contains the main files that allows the data to be stored
 
 It is finally stored in the _variamosConfigApp_ key in LocalStorage. Represents a ConfigApp object in JSON format.
 
+The most important element of ConfigApp is customConfig. **customConfig** serves as a location to store the models custom data (as a JSON). The structure is presented next.
+
+```
+{
+  "component": {
+	"backendURL": "http://localhost:8081/",
+	"backendPoolFolder": "uploads/component_pool",
+	"backendDerivationFolder": "uploads/component_derived"
+  },
+  "myModel": { ... }
+}
+```
+
 # Projects
 
 It is finally stored in the _variamosProjects_ key in LocalStorage. Represents an array of Project objects in JSON format.
