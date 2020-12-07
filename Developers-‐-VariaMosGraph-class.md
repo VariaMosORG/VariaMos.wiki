@@ -21,7 +21,9 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **configProperties (configProperties object):** represents the configProperties object, which can be based on the default ConfigProperties class, or based on a custom class defined inside the _model/config_ folder.
 - **configKeys (configKeys object):** represents the configKeys object, which can be based on the default ConfigKeys class, or based on a custom class defined inside the _model/config_ folder.
 - **configRelations (configRelations object):** represents the configRelations object, which can be based on the default ConfigRelations class, or based on a custom class defined inside the _model/config_ folder.
-
+- **layers (String[]):** represents the available layers/models for the current project. For example, _["feature", "component"]_
+- **$store:** represents the vuex application state. More info [here](https://vuex.vuejs.org/guide/)
+- **$modal:** represents the GlobalModal vue component. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
 
 layers:any; //availble layers of the current model
 $store:any; //references vuex store
