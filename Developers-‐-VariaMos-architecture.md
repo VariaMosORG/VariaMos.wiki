@@ -17,7 +17,11 @@ It represents the VariaMos development environment. VariaMos is based on the nex
 
 ## VariaMos - deployment server
 
+The deployment server represents the location in which a VariaMos application is deployed. Commonly, you need to build the Vue application and store the distribution folder inside your deployment server.
+
 ## Client
+
+It represents the application users. VariaMos can be used in different browsers, just accessing the deployed application URL.
 
 ## External useful applications
 
