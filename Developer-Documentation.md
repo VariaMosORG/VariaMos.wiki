@@ -1,4 +1,3 @@
-# Available documentation:
 Following we will present the available documentation. There is more documentation under development.
 
 - [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
