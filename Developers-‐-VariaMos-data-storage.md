@@ -28,8 +28,14 @@ The most important element of ConfigApp is customConfig. **customConfig** serves
 }
 ```
 
-The main keys are the model IDs or Types. Inside those keys, you can define custom keys with values. For example, the ComponentModel suggests to create a backendURL key with the value of a backend application which is used for component assembling. Each developer can define its custom keys and value as needed. It is recommended to explain the request customConfig data in the model/plugin Readme.
+The main keys are the model IDs or Types. Inside those keys, you can define custom keys with values. 
+
+For example, the ComponentModel suggests to create a backendURL key with the value of a backend application which is used for component assembling. Each developer can define its custom keys and value as needed. It is recommended to explain the request customConfig data in the model/plugin Readme.
 
 # Projects
 
 It is finally stored in the _variamosProjects_ key in LocalStorage. It represents an array of Project objects in JSON format.
+
+- **name (string):** represents the project name which must be unique. It should not contain spaces and it is recommended a camelCase notation.
+- **availableModels (string[]):** represents the available models for the current project. Those are selected in the project creation process.
+- **xml (string):** represents the models XML code.
