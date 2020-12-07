@@ -61,17 +61,21 @@ Following we present a diagram that connects VariaMosGraph with other useful cla
 
 All the config classes can be customized inside each model folder. For example, if you want to customize the _src/assets/js/variamosgraph/ConfigButtonActions.ts_ inside the ComponentModel, you just need to create a new file here: _src/assets/js/custom_models/component/config/ConfigButtonActions.ts_ that extends the default ConfigButtonActions class.
 
-Same approach can be applied to configKeys, configProperties, configElements, and configRelations. The next figure shows how those clases are linked to the model view.
-
+Same approach can be applied to configKeys, configProperties, configElements, and configRelations. The next figure shows how those classes are linked to the model view.
 
 ![VGraphGraphical](https://i.ibb.co/R4cxYSs/Architecture-VGraph-overview-graphical.png)
 
-## ConfigButtonActions
+### ConfigButtonActions
+It defines the functions for each button presented in model button area.
 
-##  ConfigRelations
+###  ConfigRelations
+It defines the behavior of the model element relations. Including constraints, styles, properties, and many more.
 
-##  ConfigElements
+###  ConfigElements
+It defines the behavior of the model elements. Including constraints, creation, clones, and many more.
 
-##  ConfigKeys
+### ConfigKeys
+It defines the behavior of the keyboard actions.
 
-##  ConfigProperties
+### ConfigProperties
+It defines the behavior of the model element properties and relation properties. Including styles, inputs, attributes, onChange actions, and many more.
