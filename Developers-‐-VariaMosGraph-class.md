@@ -16,7 +16,7 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes rep
 - **divNavigator (HTMLElement):** represents the div that displays the model navigation area.
 - **divElements (HTMLElement):** represents the div that displays the model elements area.
 - **divProperties (HTMLElement):** represents the div that displays the element properties area.
-
+- **configButtonActions (ConfigButtonActions object):** represents the ConfigButtonActions object, which can be based on the default ConfigButtonActions class, or based on a custom class defined inside the _model/config_ folder. For example, the FeatureModel contains a _src/assets/js/variamosgraph/ConfigButtonActions.ts_ file which is loaded instead of the default _src/assets/js/custom_models/feature/config/ConfigButtonActions.ts_ file.
 
 configButtonActions:any; //configButtons (ConfigButtonActions)
 configElements:any; //configElements (ConfigElements)
