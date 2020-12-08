@@ -20,8 +20,8 @@ A real example of the definition of these attributes can be found in the _src/as
 - **modelUtil:** Represents the ModelUtil class which contains a set of useful funcitonalities.
 - **customElementTexts:** By default all model elements contain and display (in the modeling area) the value of a property called "label". This behavior can be changed in this attribute. For example, in the FeatureModel, the BundleElement displays by default the value contained in another property called "BundleType".
 - **relationProperties:** By default all relations between model elements contain a property called "label". However, with this attribute you can extend those properties for your model element relations. For example, the FeatureModel extends the quantity of relation properties, and includes a new property called _relType_ for some of the model element relations.
-   * **id:** represents the relation id.
-   * **label:** represents the relation label.
+   * **id:** represents the relation property id.
+   * **label:** represents the relation property label.
    * **defValue:** represents the default value that is taken by this property.
    * **inputType:** represents the type of input in which this property will de displayed and modified. Available options are: (i) text, (ii) checkbox, (iii) select.
    * **inputValues:** represents the input select options. Only used for properties with inputType = select.
@@ -48,6 +48,14 @@ A real example of the definition of these attributes can be found in the _src/as
 - **style:** Represents the style of the element (more info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/view/mxStylesheet-js.html)). For example, it is _shape=ellipse_ for the BundleElement
 - **label:** Represents the label or text of the element. For example, it is _Concrete Feature_ for the ConcreteElement
 - **properties:** Contain a set of properties that should be added to the current element. For example, all ConcreteElements will contain a _Selected_ property (which is a checkbox, and its default value is false).
+   * **id:** represents the element property id.
+   * **label:** represents the element property label.
+   * **defValue:** represents the default value that is taken by this property.
+   * **inputType:** represents the type of input in which this property will de displayed and modified. Available options are: (i) text, (ii) checkbox, (iii) select.
+   * **inputValues:** represents the input select options. Only used for properties with inputType = select.
+   * **disabled:** allows to define if the property will be disabled or not in the properties area. Available options are: (i) true or (ii) false.
+   * **display:** allows to define if the property will be displayed or not in the properties area. Available options are: (i) true or (ii) false.
+   * **onChange:** allows to define a custom function that is executed when the property value is changed.
 - **currentModel:** Represents the Model which is connected to the current ModelElement. For example, it is _FeatureModel_ for the ConcreteElement
 
 ### Methods
