@@ -20,6 +20,13 @@ A real example of the definition of these attributes can be found in the _src/as
 - **modelUtil:** Represents the ModelUtil class which contains a set of useful funcitonalities.
 - **customElementTexts:** By default all model elements contain and display (in the modeling area) the value of a property called "label". This behavior can be changed in this attribute. For example, in the FeatureModel, the BundleElement displays by default the value contained in another property called "BundleType".
 - **relationProperties:** By default all relations between model elements contain a property called "label". However, with this attribute you can extend those properties for your model element relations. For example, the FeatureModel extends the quantity of relation properties, and includes a new property called _relType_ for some of the model element relations.
+   * **id:** represents the relation id.
+   * **label:** represents the relation label.
+   * **defValue:** represents the default value that is taken by this property.
+   * **inputType:** represents the type of input in which this property will de displayed and modified. Available options are: (i) text, (ii) checkbox, (iii) select.
+   * **inputValues:** represents the input select options. Only used for properties with inputType = select.
+   * **display:** allows to define if the property will be displayed or not in the properties area. Available options are: (i) true or (ii) false.
+   * **conditions:** allows to establish conditions to check if the property will be added or not to the relation. It is an array with three keys (i) "type" (and/or). "and" verifies that the both conditions are true (source and target). "or" verifies that one condition is true (source or target). (ii) "source" represents an array with the element sources of the relation that apply to include this property. (iii) "target" represents an array with the element targets of the relation that apply to include this property.
 - **relationStyles:** By default all relations between model elements are represented as black arrows. However, you can extend this behavior. For example, the ComponentModel defines some red arrows for some specific relations.
 
 ### Methods
