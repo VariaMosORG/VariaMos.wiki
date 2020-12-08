@@ -1,5 +1,5 @@
 # VariaMos create a new model
-We recommend you to read this doc ([Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)), before creating a new model.
+We recommend you to read this documentation ([Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)), before creating a new model.
 
 ## Model creation example
 Following we will present the steps to create a new model in VariaMos. In this case we will create a new model called _circle_.
