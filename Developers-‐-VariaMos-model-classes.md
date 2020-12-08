@@ -45,3 +45,8 @@ A real example of the definition of these attributes can be found in the _src/as
 
 ### Methods
 A real example of the definition of these methods can be found in the _src/assets/js/custom_models/feature/elements/ConcreteElement.ts_ file. The ModelElement abstract class only contains getters and setters. However, as show in the ConcreteElement file, you can extend and create new methods when needed.
+
+## Model elements represented graphically
+The next figure shows how the model elements are linked to the VariaMos model view
+
+![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
