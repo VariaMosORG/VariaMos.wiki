@@ -56,6 +56,8 @@ A real example of the definition of these attributes can be found in the _src/as
    * **disabled:** allows to define if the property will be disabled or not in the properties area. Available options are: (i) true or (ii) false.
    * **display:** allows to define if the property will be displayed or not in the properties area. Available options are: (i) true or (ii) false.
    * **onChange:** allows to define a custom function that is executed when the property value is changed.
+   * **displayCheckProperty:** allows to define a restriction, that the current property will be displayed based on checking other property. This key is used in combination with "displayIfValue".
+   * **displayIfValue:** allows to define a restriction, that the current property will be displayed based on the value of displayCheckProperty, which should match, the value defined in this key.
 - **currentModel:** Represents the Model which is connected to the current ModelElement. For example, it is _FeatureModel_ for the ConcreteElement
 
 ### Methods
