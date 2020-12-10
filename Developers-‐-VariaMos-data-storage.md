@@ -30,7 +30,7 @@ The most important element of ConfigApp is customConfig. **customConfig** serves
 
 The main keys are the model IDs or Types. Inside those keys, you can define custom keys with values. 
 
-For example, the ComponentModel suggests to create a backendURL key with the value of a backend application which is used for component assembling. Each developer can define its custom keys and value as needed. It is recommended to explain the request customConfig data in the model/plugin Readme.
+For example, the ComponentModel suggests to create a backendURL key with the value of a backend application which is used for component assembling. Each developer can define its custom keys and value as needed. It is recommended to explain the requested customConfig data in the model/plugin Readme.
 
 # Projects
 
