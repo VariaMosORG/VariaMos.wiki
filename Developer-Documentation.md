@@ -2,6 +2,7 @@ Following we will present the available documentation. There is more documentati
 
 - [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
 - [Developers ‐ VariaMos architecture](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture)
+- [Developers ‐ VariaMos code style](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-code-style)
 - [Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
