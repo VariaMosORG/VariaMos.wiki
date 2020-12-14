@@ -13,12 +13,6 @@ Following we will present the available documentation. There is more documentati
 - [Users ‐ VariaMos project creation and modeling](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-project-creation-and-modeling)
 - [Users ‐ Import Export functionalities](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-Import-Export-functionalities)
 
-## Model documentation
-
-- Models - Feature Model
-- Models - Component Model
-- Models - Binding Feature-Component Model
-
 ## Developer documentation
 
 - [Developer Documentation](https://github.com/danielgara/VariaMos/wiki/Developer-Documentation)
@@ -31,6 +25,12 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-installation)
 - [Developers ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-uninstall)
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
+
+## Model documentation
+
+- Models - Feature Model
+- Models - Component Model
+- Models - Binding Feature-Component Model
 
 ## Plugins overview
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
