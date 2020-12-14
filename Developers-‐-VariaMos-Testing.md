@@ -10,5 +10,5 @@ VariaMos uses vue-test-utils and vue-jest for testing.
 
 ## Running Tests
 
-Running tests is a very easy task. You just need to run the `npm run test:unit` command from the command line.
+Running tests is a very easy task. You just need to execute the `npm run test:unit` command from the command line.
 
