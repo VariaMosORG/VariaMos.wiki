@@ -5,5 +5,10 @@ VariaMos uses vue-test-utils and vue-jest for testing.
 
 ## Unit Tests
 
-Unit test are located in _tests/unit/_.
+- Unit tests are located in _tests/unit/_ directory.
+- To create a new unit test, you just need to create a file inside the _tests/unit/_ directory. More info about how to create a new test can be found [here](https://vue-test-utils.vuejs.org/v2/guide/introduction.html).
+
+## Running Tests
+
+Running test is a very easy task. You just need to run the `npm run test:unit` command from the command line.
 
