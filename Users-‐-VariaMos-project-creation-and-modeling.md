@@ -11,7 +11,7 @@ For example, the next figure shows how to create a project called Stores that wi
 Once the project is created, then you can start to design your diagrams. The VariaMos project model area is presented in the next figure. Commonly, the URL routes to access to a diagram is represented with the next structure: _/projects/PROJECT_NAME/PROJECT_MODEL_.
 
 Following we describe the main VariaMos model area elements:
-- **1 - Tab area:** here the user can navigate between the different models available for the current project. Be careful, you should save your models before existing the project model routes.
+- **1 - Tab area:** here the user can navigate between the different models available for the current project. Be careful, you should save your models before exiting the project model routes.
 - **2 - Button area:** here there are some predefined buttons that allow: (i) to save models, (ii) to reset models, (iii) to delete cells, (iv) to import/export models, and many more. Place your mouse above each button to obtain a tool-tip message about the button functionality. 
 - **3 - Model actions area:** here you can find model specific functionalities.
 - **4 - Drawing area:** here is where the user draws his/her diagrams. Commonly, you need to drag-and-drop an element (from the elements area) and place it under the drawing area.
