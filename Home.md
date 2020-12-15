@@ -29,9 +29,9 @@ Following we will present the available documentation. There is more documentati
 
 ## Model documentation
 
-- Models - Feature Model
-- Models - Component Model
-- Models - Binding Feature-Component Model
+- Models - Feature model
+- Models - Component model
+- Models - Binding Feature-Component model
 
 ## Plugins overview
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
