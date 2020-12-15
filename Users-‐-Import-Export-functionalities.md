@@ -8,7 +8,7 @@ Go to the _/projects_ route and click over "Export All Existing Projects". This 
 
 ### Import
 
-Go to the _/projects_ route and upload a JSON file (which contains an array of projects) in the "Import Multiple Projects" section. Be careful, this remove all existing projects.
+Go to the _/projects_ route and upload a JSON file (which contains an array of projects) in the "Import Multiple Projects" section. Be careful, this option removes all existing projects.
 
 ## Project
 
