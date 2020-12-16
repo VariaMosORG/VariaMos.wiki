@@ -22,7 +22,6 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
-- [Developers ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-installation)
 - [Developers ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-uninstall)
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
@@ -33,6 +32,9 @@ Following we will present the available documentation. There is more documentati
 - Models - Component model
 - Models - Binding Feature-Component model
 
-## Plugins overview
+## Plugins 
+- [Plugins ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
+
+## Available Plugins
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
 - [Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
