@@ -29,6 +29,7 @@ Following we will present the available documentation. There is more documentati
 - [Plugin Documentation](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation)
 - [Plugins ‐ VariaMos internal plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-installation)
 - [Plugins ‐ VariaMos internal plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-uninstall)
+- [Plugins ‐ VariaMos internal plugin creation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation)
 
 ## Model documentation
 
