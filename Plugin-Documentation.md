@@ -11,7 +11,7 @@ These plugins are developed with the intention of extending the VariaMos front-e
 
 ### Example
 
-The [fragment‐oriented programming (FragOP) - External plugin](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)) enhanced the VariaMos Component Model, with new capabilities for component assembling, product derivation, and many more.
+The [fragment‐oriented programming (FragOP) - external plugin](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)) enhanced the VariaMos Component Model, with new capabilities for component assembling, product derivation, and many more.
 
 ### External plugin creation
 
