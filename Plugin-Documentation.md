@@ -22,5 +22,3 @@ There is not a guide to develop external plugins, since they can be developed in
 # Additional documentation
 
 Following we will present the available documentation.
-
-- [Users ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation)
