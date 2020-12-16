@@ -39,4 +39,4 @@ Following we will present the available documentation. There is more documentati
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
 
 ## External Plugins
-- [External Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
+- [External Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
