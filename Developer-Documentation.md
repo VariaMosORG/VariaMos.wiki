@@ -7,8 +7,5 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - Developers - VariaMos useful examples (for developers)
-- [Developers ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-installation)
-- [Developers ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-uninstall)
-- Developers - VariaMos plugin creation
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
