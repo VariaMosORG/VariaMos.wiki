@@ -1,4 +1,4 @@
-## Internal plugins.
+## Internal plugins
 
 ## Hot plugin development 
 
