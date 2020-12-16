@@ -71,4 +71,4 @@ The next figure shows how the model elements are linked to the VariaMos model vi
 ![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
 
 ## Model as a plugin for the VariaMos community
-- If you consider that the model you designed could be useful for the VariaMos community, please read the [plugin creation documentation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-creation)
+- If you consider that the model you designed could be useful for the VariaMos community, please read the [plugin creation documentation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-creation)
