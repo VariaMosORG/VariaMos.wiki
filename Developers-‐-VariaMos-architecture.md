@@ -1,7 +1,7 @@
 # VariaMos architecture
 The following image represents the VariaMos architecture.
 
-![VariaMos structure](https://i.ibb.co/Fg9Kn5k/Architecture-Varia-Mos-structure-1.png)
+![VariaMos structure](https://i.ibb.co/q1JmDcr/Architecture-Varia-Mos-structure-2.png)
 
 ## VariaMos - development server
 It represents the VariaMos development environment. VariaMos is based on the next technologies.
