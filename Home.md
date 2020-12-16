@@ -26,14 +26,14 @@ Following we will present the available documentation. There is more documentati
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
 
+## Plugins 
+- [Plugins ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
+
 ## Model documentation
 
 - Models - Feature model
 - Models - Component model
 - Models - Binding Feature-Component model
-
-## Plugins 
-- [Plugins ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
 
 ## Available Plugins
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
