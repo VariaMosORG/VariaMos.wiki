@@ -22,12 +22,12 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
-- [Developers ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-plugin-uninstall)
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
 
 ## Plugins 
 - [Plugins ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
+- [Plugins ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-uninstall)
 
 ## Model documentation
 
