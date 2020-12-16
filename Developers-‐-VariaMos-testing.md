@@ -2,7 +2,7 @@ VariaMos uses vue-test-utils, vue-jest, and cypress for testing.
 
 - **vue-test-utils:** VariaMos uses vue-test-utils v2. It is the official testing utility library for Vue.js. The official documentation can be found: [here](https://vue-test-utils.vuejs.org/v2/guide/introduction.html).
 - **Jest:** VariaMos also uses vue-jest v5. Jest is a JavaScript testing framework designed to ensure correctness of any JavaScript codebase. The official documentation can be found: [here](https://jestjs.io/).
-- **Cypress:** VariaMos uses Cypress v6.1 for End-to-End testing. Cypress is a JavaScript-based End-to-End testing framework. The official documentation can be found: [here](https://www.cypress.io/).
+- **Cypress:** VariaMos uses Cypress v6.1 for end-to-end testing. Cypress is a JavaScript-based end-to-end testing framework. The official documentation can be found: [here](https://www.cypress.io/).
 
 ## Unit Tests
 
@@ -14,13 +14,13 @@ VariaMos uses vue-test-utils, vue-jest, and cypress for testing.
 
 Running unit tests is a very easy task. You just need to execute the `npm run test:unit` command from the command line.
 
-## End-to-End Tests
+## End-to-end Tests
 
-- End-to-End tests are located in _cypress/integration/_ directory.
-- To create a new End-to-End test, you just need to create a file inside the _cypress/integration/_ directory. More info about how to create a new test can be found [here](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html).
-- An example of a End-to-End test can be found in the next file _cypress/integration/feature_model_spec.ts_.
+- End-to-end tests are located in _cypress/integration/_ directory.
+- To create a new end-to-end test, you just need to create a file inside the _cypress/integration/_ directory. More info about how to create a new test can be found [here](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html).
+- An example of a end-to-end test can be found in the next file _cypress/integration/feature_model_spec.ts_.
 
-## Running End-to-End Tests
+## Running end-to-end Tests
 
-Running End-to-End tests requires to execute the `npm run cypress open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
+Running end-to-end tests requires to execute the `npm run cypress open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
 
