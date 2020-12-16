@@ -35,6 +35,8 @@ Following we will present the available documentation. There is more documentati
 - Models - Component model
 - Models - Binding Feature-Component model
 
-## Available Plugins
+## Internal Plugins
 - [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
+
+## External Plugins
 - [Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
