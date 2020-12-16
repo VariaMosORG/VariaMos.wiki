@@ -10,7 +10,7 @@ VariaMos uses vue-test-utils, vue-jest, and cypress for testing.
 - To create a new unit test, you just need to create a file inside the _tests/unit/_ directory. More info about how to create a new test can be found [here](https://vue-test-utils.vuejs.org/v2/guide/introduction.html).
 - An example of a unit test can be found in the next file _tests/unit/config.spec.ts_.
 
-## Running Unit Tests
+### Running Unit Tests
 
 Running unit tests is a very easy task. You just need to execute the `npm run test:unit` command from the command line.
 
@@ -20,7 +20,7 @@ Running unit tests is a very easy task. You just need to execute the `npm run te
 - To create a new end-to-end test, you just need to create a file inside the _cypress/integration/_ directory. More info about how to create a new test can be found [here](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html).
 - An example of a end-to-end test can be found in the next file _cypress/integration/feature_model_spec.ts_.
 
-## Running end-to-end Tests
+### Running end-to-end Tests
 
 Running end-to-end tests requires to execute the `npm run cypress open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
 
