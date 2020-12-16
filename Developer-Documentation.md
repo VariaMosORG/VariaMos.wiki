@@ -1,4 +1,4 @@
-Following we will present the available documentation. There is more documentation under development.
+Following we will present the available documentation.
 
 - [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
 - [Developers ‐ VariaMos architecture](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture)
