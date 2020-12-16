@@ -1,6 +1,6 @@
 # Plugins
 
-A plugin is a software add-on that is installed on a program, enhancing its capabilities. VariaMos support two ways of enhancement (i) internal or (ii) external.
+A plugin is a software add-on that is installed on a program, enhancing its capabilities. VariaMos support two ways of enhancement (i) external or (ii) internal.
 
 ## External plugins
 External plugins are non intrusive software addons. They are external projects with their own life cycle, own repository, and own developers team.
