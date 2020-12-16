@@ -2,7 +2,7 @@
 
 Installing a plugin is a manual process that should be execute by a software developer. 
 
-In order to install a plugin, the developer must have the VariaMos application installed based on the [VariaMos developers installation tutorial](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation).
+In order to install a plugin, the developer must have the VariaMos application installed and running, based on the [VariaMos developers installation tutorial](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation).
 
 Once you have the VariaMos developers version installed, you should follow the next four steps.
 
