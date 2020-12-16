@@ -26,8 +26,9 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
 
 ## Plugins 
-- [Plugins ‐ VariaMos plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
-- [Plugins ‐ VariaMos plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-uninstall)
+- [Plugin Documentation](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation)
+- [Plugins ‐ VariaMos internal plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-installation)
+- [Plugins ‐ VariaMos internal plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-plugin-uninstall)
 
 ## Model documentation
 
@@ -35,8 +36,8 @@ Following we will present the available documentation. There is more documentati
 - Models - Component model
 - Models - Binding Feature-Component model
 
-## Internal Plugins
-- [Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
+## Internal Available Plugins
+- [Internal Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Circle)
 
-## External Plugins
+## External Available Plugins
 - [External Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
