@@ -1,7 +1,16 @@
-The circle plugin is just an example plugin that allows to draw circles.
+# Circle model
+The circle model works as an example to illustrate the creation of an internal plugin. It allows to draw circles.
 
-It is used as an example in the [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation) section.
+# Circle model elements
+## Elements
+- **Circle:** represents a circle.  
 
+# Circle installation documentation
 The circle plugin documentation can be found [here](https://github.com/danielgara/VariaMos/tree/main/plugins/circle).
 
+# Circle model example
+
+The next figure shows an example of a circle model.
+
 ![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
+
