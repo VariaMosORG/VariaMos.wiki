@@ -4,14 +4,18 @@ A feature model is a compact representation of all the products of the Software 
 A SPL is a family of related programs. When the units of program construction are features—increments in program functionality or development—every program in an SPL is identified by a unique and legal combination of features, and vice versa.
 
 # Feature model elements
-
+## Elements
 - **Root feature:** represents the root of the SPL. Commonly the root feature is named as the SPL name.  
 - **Abstract features:** represents features which are not leaf features. These are features that allows to group features in lower levels. 
 - **Concrete features:** represents leaf features. These features contains a property called selected, which allows to define if the feature will be selected for the current product or not.
 - **Bundle:** is an element that allows to group features with conditions.
 
+## Restrictions
+- Only one _root feature_ can be created in each model.
+
 # Feature relations
 
+## Relations
 Relationships between a parent feature and its child features (or sub-features) are categorized as:
 - **Mandatory:** child feature is required.
 - **Optional:** child feature is optional.
@@ -24,6 +28,10 @@ Relationships between a parent feature and its child features (or sub-features) 
 In addition to the parental relationships between features, cross-tree constraints are allowed. The current available cross-tree constraints are:
 - **A requires B:** – The selection of A in a product implies the selection of B.
 - **A excludes B:** – A and B cannot be part of the same product.
+
+## Restrictions
+- _Root_ feature can not have a parent.
+- _Bundle_ features can only have as parents _root_ or _abstract_ features.
 
 # Feature model actions
 
