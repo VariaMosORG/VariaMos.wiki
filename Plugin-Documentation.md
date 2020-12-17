@@ -18,7 +18,23 @@ The [fragment‐oriented programming (FragOP) - external plugin](https://github.
 There is not a guide to develop external plugins, since they can be developed in any software language, by any team, and with any software architecture. However, we recommend to develop these plugins as REST micro-services or REST SOA applications. VariaMos application will communicate with these external applications through the [Axios JavaScript library](https://github.com/axios/axios), which is already installed in VariaMos.
 
 ## Internal plugins
+Internal plugins are intrusive software addons. These applications modify the VariaMos front-end source code.
+
+Commonly, you should design a internal plugin when:
+- You need to create a new VariaMos model.
+- You need to modify the VariaMos code base.
+- You need to include new buttons or actions.
+
+### Example
+The [circle model](https://github.com/danielgara/VariaMos/wiki/Internal-Plugins-%E2%80%90-Circle) is an example of a VariaMos internal plugin. If a developer wants to include the circle model in the VariaMos application, she/he needs to modify the VariaMos code base.
+
+### Internal plugin creation
+There is a guide about to create a new internal plugin [here](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation).
 
 # Additional documentation
 
 Following we will present the available documentation.
+
+- [Plugins ‐ VariaMos internal plugin installation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-installation)
+- [Plugins ‐ VariaMos internal plugin uninstall](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-uninstall)
+- [Plugins ‐ VariaMos internal plugin creation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation)
