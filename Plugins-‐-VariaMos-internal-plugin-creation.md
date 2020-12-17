@@ -31,7 +31,7 @@ To package your plugin we recommend you to follow the next steps.
 
 1. Create a new [branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) under your **Developer VariaMos Repo**.
 2. Remove from the VariaMos code base, **all** the custom code you designed to create your internal plugin, and package it inside your **plugins/root_folder/** folder (remember to follow the structure presented in the previous section).
-3. Create the plugin documentation (Readme.me).
+3. Create the plugin documentation (Readme.md).
 4. Commit and push your changes to your **Developer VariaMos Repo**.
 5. Talk to a colleague, and ensure that your colleague is able to install VariaMos and to install your new internal plugin (just by following your plugin documentation).
 6. Follow the **Internal plugin pull request** section instructions (next section).
