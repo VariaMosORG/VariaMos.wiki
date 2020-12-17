@@ -15,7 +15,7 @@ The [fragment‐oriented programming (FragOP) - external plugin](https://github.
 
 ### External plugin creation
 
-There is not a guide to develop external plugins, since they can be developed in any software language, by any team, and with any software architecture. However, we recommend to develop these plugins as REST micro-services or REST SOA applications. The communication with the front-end is achieved through the [Axios JavaScript library](https://github.com/axios/axios), which is already installed in VariaMos.
+There is not a guide to develop external plugins, since they can be developed in any software language, by any team, and with any software architecture. However, we recommend to develop these plugins as REST micro-services or REST SOA applications. VariaMos application will communicate with these external applications through the [Axios JavaScript library](https://github.com/axios/axios), which is already installed in VariaMos.
 
 ## Internal plugins
 
