@@ -25,6 +25,8 @@ It represents the application users. VariaMos can be used in different browsers,
 
 ## External useful applications
 
-VariaMos can be extended with micro-services applications (or SOA applications). We called those applications as [external plugins](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation). Commonly, those applications group specific functionalities that can be useful for specific VariaMos models. Communication can be done through JSON data, and the URL path can be placed in the _customConfig_ information. 
+VariaMos can be extended with micro-services applications (or SOA applications). We called those applications as [external plugins](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation). 
+
+Commonly, those applications group specific functionalities that can be useful for specific VariaMos models. Communication can be done through JSON data, and the URL path can be placed in the _customConfig_ information. 
 
 For example, the ComponentModel can be extended with the use of a microservice application called _VariaMosComponentManagement_ which can be used to store files, and assemble components. A real example about connecting VariaMos with an external application can be found [here](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)).
