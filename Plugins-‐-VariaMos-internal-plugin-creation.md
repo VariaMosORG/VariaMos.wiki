@@ -27,7 +27,13 @@ Before packaging a plugin, it is important to understand the internal plugin str
 **Note:** remember you can use the [circle plugin](https://github.com/danielgara/VariaMos/tree/main/plugins/circle) as a base to package your own internal plugin.
 
 # Packing your VariaMos internal plugin
-Now that your plugin is working, you should start to package the plugin in the
+Now that your plugin is working, you should start to package your internal plugin by following the previous section structure.
+To package your plugin we recommend you to follow the next steps.
+
+1. Create a new [branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) under your **Developer VariaMos Repo**.
+2. Remove from the VariaMos code base, **all** the custom code you designed to create your internal plugin, and package it inside your **plugins/root_folder/** folder (remember to follow the structure presented in the previous section).
+3. Create the plugin documentation (Readme.me).
+4. Commit and push your changes to your **Developer VariaMos Repo**.
 
 **Key notes:**
 - 
