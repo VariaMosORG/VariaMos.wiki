@@ -27,6 +27,11 @@ In addition to the parental relationships between features, cross-tree constrain
 
 # Feature model actions
 
-Currently the feature model only provides two actions.
+Currently, the feature model only provides two actions.
 - **Clear errors:** removes the overlays that marked errors over the features.
 - **Check unique feature labels:** verifies that all features contain different labels.
+
+# Feature model example
+The next figure shows an example of a feature model.
+
+![ProjectCS](https://i.ibb.co/TgTFVrN/Captura.jpg)
