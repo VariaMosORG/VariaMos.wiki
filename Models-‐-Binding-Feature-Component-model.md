@@ -1,0 +1,16 @@
+# Binding Feature-Component model 
+
+# Binding Feature-Component model elements
+## Elements
+
+- **Concrete features:** represents leaf features [check Feature Model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model).
+- **Component:** represents a physical folder, in which are stored the component files  (check Component Model documentation).
+
+# Binding Feature-Component relations
+
+## Relations
+- A _concrete_ feature is linked (operationalized) with one _component_.
+
+## Restrictions
+- A _concrete_ feature can be only linked with one _component_.
+- _Component_ can not be linked with any element.
