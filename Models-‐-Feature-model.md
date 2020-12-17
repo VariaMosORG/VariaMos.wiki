@@ -30,7 +30,7 @@ In addition to the parental relationships between features, cross-tree constrain
 - **A excludes B:** – A and B cannot be part of the same product.
 
 ## Constraints
-- _Root_ feature can not have a parent.
+- _Root_ feature cannot have a parent.
 - _Bundle_ features can only have as parents _root_ or _abstract_ features.
 
 # Feature model actions
