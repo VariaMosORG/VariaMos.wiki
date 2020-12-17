@@ -17,3 +17,5 @@ Being a framework means that there will be multiple VariaMos customized applicat
 - A research group in France can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, and (ii) three additional models (installed) developed by themselves. 
 - A research group in Colombia can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, and (ii) three additional models which were installed based on some VariaMos plugins. 
 - A company in Spain can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, (ii) two additional models which were installed based on some VariaMos plugins, (iii) four additional models (installed) developed by themselves, and (iv) three external plugins developed by themselves. 
+
+Any of those VariaMos projects must be deployed by any of those organizations in their own servers.
