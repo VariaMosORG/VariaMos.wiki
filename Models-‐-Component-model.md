@@ -12,7 +12,7 @@ There is a paper in which we detail how to use this component model in combinati
 - **Customization file:** a customization file is a file which specifies the domain files (for the current domain component) that should be customized.
 
 ## Cloned elements
-- New _component_ elements are cloned into the [Binding Feature Component model](Binding Feature Component model) (if it is available).
+- New _component_ elements are cloned into the [Binding Feature Component model](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Binding-Feature-Component-model) (if it is available).
 
 # Component relations
 
