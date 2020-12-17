@@ -13,6 +13,9 @@ A SPL is a family of related programs. When the units of program construction ar
 ## Constraints
 - Only one _root feature_ can be created in each model.
 
+## Cloned elements
+- New _concrete_ features are cloned into the [Binding Feature Component model](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Binding-Feature-Component-model) (if it is available).
+
 # Feature relations
 
 ## Relations
