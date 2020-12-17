@@ -11,6 +11,9 @@ There is a paper in which we detail how to use this component model in combinati
 - **Fragment:** a fragment is a special type of file which alters the application code.
 - **Customization file:** a customization file is a file which specifies the domain files (for the current domain component) that should be customized.
 
+## Cloned elements
+- New component elements are cloned into the [Binding Feature Component model](Binding Feature Component model) (if it is available).
+
 # Component relations
 
 ## Relations
