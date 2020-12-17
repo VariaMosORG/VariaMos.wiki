@@ -16,6 +16,7 @@ Following we will present the available documentation. There is more documentati
 ## Developer documentation
 
 - [Developer Documentation](https://github.com/danielgara/VariaMos/wiki/Developer-Documentation)
+- [Developers ‐ VariaMos vision](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-vision)
 - [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
 - [Developers ‐ VariaMos architecture](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture)
 - [Developers ‐ VariaMos code style](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-code-style)
@@ -24,7 +25,6 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
-- [Developers ‐ VariaMos vision](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-vision)
 - [Developers ‐ VariaMos mxGraph examples](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-mxGraph-examples)
 
 ## Plugins 
