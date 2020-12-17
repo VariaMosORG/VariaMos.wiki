@@ -13,3 +13,7 @@ As mentioned in the documentation, VariaMos a is modeling tool and a framework, 
 ## VariaMos multi projects
 Being a framework means that there will be multiple VariaMos customized applications. That is the idea.
 
+**For example:**
+- A research group in France can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, and (ii) three additional models developed by themselves. 
+- A research group in Colombia can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, and (ii) three additional models which were installed based on some VariaMos plugins. 
+- A company in Spain can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, (ii) two additional models which were installed based on some VariaMos plugins, (iii) four additional models developed by themselves, and (iv) three external plugins developed by themselves. 
