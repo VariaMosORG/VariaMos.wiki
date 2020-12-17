@@ -11,7 +11,7 @@ As mentioned in the documentation, VariaMos a is modeling tool and a framework, 
 - The main objective of VariaMos is to provide a maintainable code base that other developers can use to create new models.
 
 ## VariaMos multi projects
-Being a framework means that there will be multiple VariaMos customized applications. That is the idea.
+Being a framework means that there will be multiple VariaMos customized applications.
 
 **For example:**
 - A research group in France can have their own repository which forked this VariaMos version, in which they have (i) the VariaMos application code base, and (ii) three additional models (installed) developed by themselves. 
