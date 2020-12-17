@@ -4,8 +4,8 @@ The binding feature-component model is a model which links components and requir
 # Binding Feature-Component model elements
 ## Elements
 
-- **Concrete feature:** represents leaf features ([check feature model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)).
-- **Component:** represents a physical folder, in which are stored the component files  (check component model documentation).
+- **Concrete feature (cloned element):** represents leaf features ([check feature model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)).
+- **Component (cloned element):** represents a physical folder, in which are stored the component files  (check component model documentation).
 
 # Binding Feature-Component relations
 
