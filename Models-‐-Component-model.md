@@ -14,7 +14,16 @@ There is a paper in which we detail how to use this component model in combinati
 # Component relations
 
 ## Relations
+- A _fragment_ should be linked with its parent _component_ (the component in which the fragment is stored).
+- A _customization file_ should be linked with its parent _component_ (the component in which the customization file is stored).
+- A _file_ should be linked with its parent _component_ (the component in which the file is stored).
+- A _fragment_ can be linked with the _files_ that the fragment alters (this relations is marked with a dashed red arrow).
 
 ## Constraints
+- A _component_ cannot have a parent.
+- A _fragment_ can only be linked with one _component_. But it also can be linked to multiple _files_.
+- A _file_ can only be linked with one _component_.
+- A _customization file_ can only be linked with one _component_.
+- A _component_ can only have one _customization file_ as child.
 
 # Component model actions
