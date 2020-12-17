@@ -24,6 +24,8 @@ Before packaging a plugin, it is important to understand the internal plugin str
 * **root_folder/tests/integration/ (optional):** here you should place integration tests.
 * **root_folder/custom/ (optional):** here you should place any other files that are not placed inside the previous folders.
 
+**Note:** remember you can use the [circle plugin](https://github.com/danielgara/VariaMos/tree/main/plugins/circle) as a base to package your own internal plugin.
+
 # Packing your VariaMos internal plugin
 Now that your plugin is working, you should start to package the plugin in the
 
