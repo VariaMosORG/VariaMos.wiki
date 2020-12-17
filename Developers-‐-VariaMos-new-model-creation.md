@@ -57,7 +57,7 @@ Following we will present an example of how VariaMos models can be extended and 
 
 ![ComponentFolder](https://i.ibb.co/s60ytPN/Captura4.jpg)
 
-- **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, keys, among others). More info about VariaMosGraph [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
+- **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, elements, properties, relations, keys, among others). More info about VariaMosGraph [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
 - **custom:** here you define all your files that should not be placed in the other model folder options. For example, the ComponentModel define some files with custom functionalities and custom vue files to execute "product derivations".
 - **elements:** here you define all your model element classes.
 - **img:** here you place all your model element images.
