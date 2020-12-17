@@ -10,7 +10,7 @@ A SPL is a family of related programs. When the units of program construction ar
 - **Concrete features:** represents leaf features. 
   - **Selected:** concrete features contains a property called selected, which allows to define if the feature will be selected or not for the current product.
 - **Bundle:** is an element that allows to group features with conditions.
-  - **BundleType:** represents the bundle type, available options are (i) and, (ii) or, (iii) xor, and (iv) range. These options are explained in the next relation section.
+  - **BundleType:** represents the bundle type, available options are (i) and, (ii) or, (iii) xor, and (iv) range. These options are explained in the _feature relation_ section.
   - **LowRange:** used when _bundleType_ is _range_. It is used to specific the minimum number of features which can be selected.
   - **HighRange:** used when _bundleType_ is _range_. It is used to specific the maximum number of features which can be selected.
 
