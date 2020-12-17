@@ -15,7 +15,7 @@ A SPL is a family of related programs. When the units of program construction ar
 Relationships between a parent feature and its child features (or sub-features) are categorized as:
 - **Mandatory:** child feature is required.
 - **Optional:** child feature is optional.
-- **Bundle relations:** 
+- **Bundle relations (bundle type):** 
   - *and:* all the sub-features must be selected.
   - *or:* at least one of the sub-features must be selected.
   - *xor:* one of the sub-features must be selected.
@@ -26,3 +26,7 @@ In addition to the parental relationships between features, cross-tree constrain
 - **A excludes B:** – A and B cannot be part of the same product.
 
 # Feature model actions
+
+Currently the feature model only provides two actions.
+- **Clear errors:** removes the overlays that marked errors over the features.
+- **Check unique feature labels:** verifies that all features contain different labels.
