@@ -19,9 +19,10 @@ Before packaging a plugin, it is important to understand the internal plugin str
   * **Uninstall:** contains the uninstall instructions.
   * **Author:** contains the author information. You can place here the **Developer VariaMos Repo** link, or a link to your institution/company, or a link to more information about your plugin.
   * **Info**: contains the plugin version, and any additional information.
-* **root_folder/custom_models/root_folder (optional):** if your internal plugin represents a new VariaMos model, you should package all the content that you developed inside _src/assets/js/custom_models/your_model/*_ -> here _root_folder/custom_models/root_folder/*_.
+* **root_folder/custom_models/root_folder/ (optional):** if your internal plugin represents a new VariaMos model, you should package all the content that you developed inside _src/assets/js/custom_models/your_model/*_ -> here _root_folder/custom_models/root_folder/*_.
 * **root_folder/tests/unit/ (optional):** here you should place unit tests.
 * **root_folder/tests/integration/ (optional):** here you should place integration tests.
+* **root_folder/custom/ (optional):** here you should place any other files that are not placed inside the previous folders.
 
 # Packing your VariaMos internal plugin
 Now that your plugin is working, you should start to package the plugin in the
