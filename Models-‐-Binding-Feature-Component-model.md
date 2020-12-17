@@ -1,5 +1,5 @@
 # Binding Feature-Component model 
-The binding feature-component model is a model which links components and requirements. Tt allows specifying what domain requirements (features) are operationalized by what domain components.
+The binding feature-component model is a model which links components and requirements. It allows specifying what domain requirements (features) are operationalized by what domain components.
 
 # Binding Feature-Component model elements
 ## Elements
