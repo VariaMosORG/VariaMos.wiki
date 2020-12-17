@@ -8,8 +8,11 @@ We recommend you to read the [plugin documentation
 3. The developer should start to develop the new functionality that she/he wants to include inside the VariaMos code base. Commonly, internal plugins are new VariaMos models. [Here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation) you can find how to create a new VariaMos model.
 4. Once the developer has the new functionality working as expected. It means that the plugin is ready to be packaged. 
 
-# VariaMos plugin structure
+# VariaMos internal plugin structure
+Before packaging a plugin, it is important to understand the internal plugin structure. Following, we will present the internal plugin main directories.
 
-# Packing your VariaMos plugin
+* **root_folder**: the root folder contains the internal plugin name. Before creating an internal plugin, we recommend you to take a look of the VariaMos wiki, to verify which names are taken by other developers. Two internal plugin cannot have the same name. For example, the circle plugin, has a _root_folder_ called _circle_.
 
-# Plugin pull request
+# Packing your VariaMos internal plugin
+
+# Internal plugin pull request
