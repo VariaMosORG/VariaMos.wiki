@@ -10,7 +10,7 @@ A SPL is a family of related programs. When the units of program construction ar
 - **Concrete features:** represents leaf features. These features contains a property called selected, which allows to define if the feature will be selected or not for the current product.
 - **Bundle:** is an element that allows to group features with conditions.
 
-## Restrictions
+## Constraints
 - Only one _root feature_ can be created in each model.
 
 # Feature relations
@@ -29,7 +29,7 @@ In addition to the parental relationships between features, cross-tree constrain
 - **A requires B:** – The selection of A in a product implies the selection of B.
 - **A excludes B:** – A and B cannot be part of the same product.
 
-## Restrictions
+## Constraints
 - _Root_ feature can not have a parent.
 - _Bundle_ features can only have as parents _root_ or _abstract_ features.
 
