@@ -11,7 +11,9 @@ We recommend you to read the [plugin documentation
 # VariaMos internal plugin structure
 Before packaging a plugin, it is important to understand the internal plugin structure. Following, we will present the internal plugin main directories.
 
-* **root_folder**: the root folder contains the internal plugin name. Before creating an internal plugin, we recommend you to take a look of the VariaMos wiki, to verify which names are taken by other developers. Two internal plugin cannot have the same name. For example, the circle plugin, has a _root_folder_ called _circle_.
+* **root_folder**: the root folder contains the internal plugin name. Before creating an internal plugin, we recommend you to take a look of the VariaMos wiki, to verify which names are taken by other developers. Two internal plugins cannot have the same name. For example, the circle plugin, has a _root_folder_ called _circle_.
+* **root_folder/Readme.md**: the Readme.me represents the plugin main documentation. It contains the next structure.
+  * **PluginName**: the documentation starts with the plugin name and a short description.
 
 # Packing your VariaMos internal plugin
 
