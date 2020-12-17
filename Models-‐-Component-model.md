@@ -1,4 +1,7 @@
 # Component model
+A component model is a model which allows to define the structure of the reusable domain components under a SPL approach. This component model was designed to provide support to SPLs developed under a fragment-oriented programming approach.
+
+There is a paper in which we detail how to use this component model in combination with FragOP. More information [here](https://www.researchgate.net/publication/333847321_Extending_FragOP_Domain_Reusable_Components_to_Support_Product_Customization_in_the_Context_of_Software_Product_Lines).
 
 # Component model elements
 
