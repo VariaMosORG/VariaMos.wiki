@@ -39,7 +39,7 @@ To package your plugin we recommend you to follow the next steps.
 
 # Internal plugin pull request
 
-Once you plugin is packaged and tested, you can create a pull request to the VariaMos main repo (from your **Developer VariaMos Repo plugin branch** -> to **VariaMos main repo development branch**. VariaMos developers will verify your pull request, and if everything is ok, they will accept your pull request, and your internal plugin will be available for the VariaMos community in a new release.
+Once your plugin is packaged and tested, you can create a pull request to the VariaMos main repo (from your **Developer VariaMos Repo plugin branch** -> to **VariaMos main repo development branch**. VariaMos developers will verify your pull request, and if everything is ok, they will accept your pull request, and your internal plugin will be available for the VariaMos community in a new release.
 
 ### Key notes:
 - Please verify that the documentation details where to place any folder or file that you created for your new internal plugin.
