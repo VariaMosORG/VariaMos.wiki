@@ -35,7 +35,7 @@ Following we will present the available documentation. There is more documentati
 
 ## Model documentation
 
-- Models - Feature model
+- [Models - Feature model](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)
 - Models - Component model
 - Models - Binding Feature-Component model
 
