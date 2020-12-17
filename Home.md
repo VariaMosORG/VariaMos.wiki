@@ -37,7 +37,7 @@ Following we will present the available documentation. There is more documentati
 
 - [Models - Feature model](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)
 - Models - Component model
-- Models - Binding Feature-Component model
+- [Models - Binding Feature-Component model](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Binding-Feature-Component-model)
 
 ## Internal Available Plugins
 - [Internal Plugins ‐ Circle](https://github.com/danielgara/VariaMos/wiki/Internal-Plugins-%E2%80%90-Circle)
