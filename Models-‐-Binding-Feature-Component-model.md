@@ -1,9 +1,10 @@
 # Binding Feature-Component model 
+The binding feature-component model is a model which links components and requirements. Tt allows specifying what domain requirements (features) are operationalized by what domain components.
 
 # Binding Feature-Component model elements
 ## Elements
 
-- **Concrete features:** represents leaf features ([check feature model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)).
+- **Concrete feature:** represents leaf features ([check feature model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)).
 - **Component:** represents a physical folder, in which are stored the component files  (check Component Model documentation).
 
 # Binding Feature-Component relations
