@@ -3,7 +3,7 @@
 # Binding Feature-Component model elements
 ## Elements
 
-- **Concrete features:** represents leaf features [check Feature Model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model).
+- **Concrete features:** represents leaf features ([check feature model documentation](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model)).
 - **Component:** represents a physical folder, in which are stored the component files  (check Component Model documentation).
 
 # Binding Feature-Component relations
