@@ -7,7 +7,8 @@ A SPL is a family of related programs. When the units of program construction ar
 ## Elements
 - **Root feature:** represents the root of the SPL. Commonly the root feature is named as the SPL name.  
 - **Abstract features:** represents features which are not leaf features. These are features that allows to group features in lower levels. 
-- **Concrete features:** represents leaf features. These features contains a property called selected, which allows to define if the feature will be selected or not for the current product.
+- **Concrete features:** represents leaf features. 
+  - **Selected:** concrete features contains a property called selected, which allows to define if the feature will be selected or not for the current product.
 - **Bundle:** is an element that allows to group features with conditions.
 
 ## Constraints
