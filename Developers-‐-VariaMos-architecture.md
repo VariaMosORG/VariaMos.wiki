@@ -13,7 +13,7 @@ It represents the VariaMos development environment. VariaMos is based on the nex
 ### Other main characteristics
 
 - **store:** VariaMos uses Vuex to manage the application data. Vuex is a state management pattern + library for Vue.js applications. It serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion. More info [here](https://vuex.vuejs.org/).
-- **Vue Class Component:** VariaMos uses vue-class-component to create the Vue files as TypeScript classes. More info [here](https://class-component.vuejs.org/).
+- **Vue Class Component:** VariaMos uses vue-class-component to create the Vue files as TypeScript classes. More info [here](https://github.com/vuejs/vue-class-component/issues/406).
 
 ## VariaMos - deployment server
 
