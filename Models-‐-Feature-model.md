@@ -27,10 +27,10 @@ Relationships between a parent feature and its child features (or sub-features) 
 - **Mandatory:** child feature is required.
 - **Optional:** child feature is optional.
 - **Bundle relations (bundle type):** 
-  - *and:* all the sub-features must be selected.
-  - *or:* at least one of the sub-features must be selected.
-  - *xor:* one of the sub-features must be selected.
-  - *range:* the user defines the minimum and maximum sub-features to be selected.
+  - **and:** all the sub-features must be selected.
+  - **or:** at least one of the sub-features must be selected.
+  - **xor:** one of the sub-features must be selected.
+  - **range:** the user defines the minimum and maximum sub-features to be selected.
 
 In addition to the parental relationships between features, cross-tree constraints are allowed. The current available cross-tree constraints are:
 - **A requires B:** – The selection of A in a product implies the selection of B.
