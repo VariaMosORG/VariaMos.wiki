@@ -42,5 +42,6 @@ To package your plugin we recommend you to follow the next steps.
 Once you plugin is packaged and tested, you can create a pull request to the VariaMos main repo (from your **Developer VariaMos Repo plugin branch** -> to **VariaMos main repo development branch**. VariaMos developers will verify your pull request, and if everything is ok, they will accept your pull request, and your internal plugin will be available for the VariaMos community in a new release.
 
 ### Key notes:
+- Please verify that the documentation details where to place any folder or file that you created for your new internal plugin.
 - All internal plugins pull requests can only contain new (or updated) code from your **plugins/root_folder/** folder. Pull requests which modify any other folder, or any other file will be closed (and not accepted).
 - If for any reason, you need to modify a VariaMos code base file which is not included in your **plugins/root_folder/** folder; we recommend you to place those modifications in the installation instructions. For example, you can put an instruction like this in your plugin installation documentation. Modify the package.json and include this dependency: `"mathjax": "^3.1.2"`. 
