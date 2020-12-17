@@ -1,6 +1,5 @@
 # Internal plugins
-We recommend you to read the [plugin documentation
-](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation), before starting this tutorial. In that documentation you can find the difference between an internal plugin, and a external plugin.
+We recommend you to read the [plugin documentation](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation), before starting this tutorial. In that documentation you can find the difference between an internal plugin, and a external plugin.
 
 # Hot internal plugin development 
 1. The first step to develop an internal plugin, is to [fork](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo) the VariaMos repository in your own GitHub account. That repository will be called **Developer VariaMos Repo**.
