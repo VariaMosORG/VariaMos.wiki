@@ -1,5 +1,5 @@
 # VariaMos
-As mentioned in the documentation, VariaMos a is modeling tool and a framework, that can be easily extended, and that allows you to define your own models.
+As mentioned in the documentation, VariaMos is a modeling tool and a framework, that can be easily extended, and that allows you to define your own models.
 
 ## VariaMos framework
 - VariaMos is a framework. 
