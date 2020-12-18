@@ -33,3 +33,11 @@ There is a paper in which we detail how to use this component model in combinati
 - A _component_ can only have one _customization file_ as child.
 
 # Component model actions
+
+## Model actions
+- **Hide all fragment alter relations:** fragments can be linked to files, which allows to specify which files are altered by each fragment. Those relations are marked as dashed red arrows. This options hide all those relations.
+- **Show all fragment alter relations:** fragments can be linked to files, which allows to specify which files are altered by each fragment. Those relations are marked as dashed red arrows. This options show all those relations.
+- **Show alter relations for current fragments:** fragments can be linked to files, which allows to specify which files are altered by each fragment. Those relations are marked as dashed red arrows. This options show those relations but only for the selected fragments.
+
+## Derivation actions
+Derivation actions are only available if the [external plugin FragOP](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)) is available. The documentation of all those actions can be found [here](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)).
