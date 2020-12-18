@@ -1,5 +1,5 @@
 # VariaMos model main classes
-There are two classes which are the most important classes that you need to extend, when you have two create a new model in VariaMos (see next figure).
+There are two classes which are the most important classes that you need to extend, when you have to create a new model in VariaMos (see next figure).
 
 ![Model classes](https://i.ibb.co/9NfN7HW/Architecture-Model-overview-2.png)
 
