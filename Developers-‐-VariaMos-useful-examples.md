@@ -4,7 +4,7 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Create a new VariaMos model:** create a new model from scratch [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation).
 - **Create a popup to show information and a close button:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) -> check _xml()_.
 - **Create a popup with a confirmation message:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) -> check _resetCurrent()_.
-- **Create a popup to which allows to upload a file and executes and action once is uploaded:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) -> check _import()_.
+- **Create a popup which allows to upload a file and executes and action once is uploaded:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) -> check _import()_.
 - **Create a button which allows to download a file:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) -> check _export()_.
 
 ## Modeling - VariaMos MxGraph
