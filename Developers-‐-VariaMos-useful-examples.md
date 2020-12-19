@@ -10,7 +10,7 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Create:** [here]().
 
 ## External plugins - Backends
-- **Create:** [here]().
+- **Create a button which makes a connection with a external plugin (backend):** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _testComponentBackend()_ method.
 - **Create:** [here]().
 
 ## Testing
