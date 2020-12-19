@@ -10,8 +10,10 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Create:** [here]().
 
 ## External plugins - Backends
-- **Create a button which makes a connection with a external plugin (backend):** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _testComponentBackend()_ method.
-- **Create:** [here]().
+- **Create a button which makes a connection with a external plugin (backend):** REST GET action [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _testComponentBackend()_ method.
+- **Create a backend which receives the previous GET action:** [here](https://github.com/danielgara/VariaMosComponentManagement/blob/main/src/main/java/variamos/componentmanagement/services/Home.java) -> check _home()_ method.
+- **Create a button which makes a connection with a external plugin and send data:** REST POST action [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _showFileCode()_ method.
+- **Create a backend which receives the previous POST action:** [here](https://github.com/danielgara/VariaMosComponentManagement/blob/main/src/main/java/variamos/componentmanagement/services/ComponentImplementation.java) -> check _getFile()_ method.
 
 ## Testing
 - **Create a unit test:** check DOM text [here](https://github.com/danielgara/VariaMos/blob/main/tests/unit/docs.spec.ts).
