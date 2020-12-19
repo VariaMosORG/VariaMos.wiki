@@ -53,7 +53,7 @@ Following, we will describe the steps to run a VariaMos FragOP project.
 # VariaMos/FragOP component model functionalities
 The component model already provides the next functionalites.
 
-![Functionalities](https://i.ibb.co/z85krgW/Captura14.jpg)
+![Functionalities](https://i.ibb.co/3CWT7MD/Captura16.jpg)
 
 1. **Test Component Management Backend:** verify that the backend application is running properly.
 2. **Upload Component Pool (.zip):** allows to upload the reusable domain components which were developed under the FragOP approach.
