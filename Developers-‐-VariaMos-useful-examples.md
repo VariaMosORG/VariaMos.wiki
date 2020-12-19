@@ -4,10 +4,13 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Create a new VariaMos model:** create a new model from scratch [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation).
 - **Create:** [here]().
 - **Create:** [here]().
-- **Create:** [here]().
-- **Create:** [here]().
-- **Create:** [here]().
-- **Create:** [here]().
+
+## Modeling - VariaMos MxGraph
+- **Add constraints when model elements are linked:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setConstraints(constraints);_.
+- **Add constraints when model elements are created:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _customConstraintsElementCreation()_.
+- **Add new properties for model relations:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setRelationProperties(relationProperties);_.
+- **Define elements to be cloned:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setElementClones(elementClones);_.
+- **Specify overlays when the model is displayed:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _overlayStart()_.
 
 ## External plugins - Backends
 - **Create a button which makes a connection with a external plugin (backend):** REST GET action [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _testComponentBackend()_ method.
