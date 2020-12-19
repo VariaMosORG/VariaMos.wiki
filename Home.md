@@ -25,6 +25,7 @@ Following we will present the available documentation. There is more documentati
 - [Developers ‐ VariaMos data storage](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
+- [Developers ‐ VariaMos useful examples](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-useful-examples)
 - [Developers ‐ VariaMos mxGraph examples](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-mxGraph-examples)
 
 ## Plugins 
