@@ -46,4 +46,4 @@ Once your plugin is packaged and tested, you can create a pull request to the Va
 - If for any reason, you need to modify a VariaMos code base file which is not included in your **plugins/root_folder/** folder; we recommend you to place those modifications in the installation instructions. For example, you can put an instruction like this in your plugin installation documentation. Modify the package.json and include this dependency: `"mathjax": "^3.1.2"`. 
 
 ### Final note
-Once you plugin is accepted, we will request you to complete a wiki tutorial in which you explain the Model elements and capabilities. [Check this example](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model).
+Once you plugin is accepted, we will request you to complete a wiki tutorial in which you explain the Model elements and/or the plugin capabilities. [Check this example](https://github.com/danielgara/VariaMos/wiki/Models-%E2%80%90-Feature-model).
