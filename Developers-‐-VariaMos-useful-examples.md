@@ -21,6 +21,9 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Navigate a model to find repeated labels over specific model elements:** it also put overlays on the repeated labels [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModelActions.vue) -> check _checkUniqueLabels()_.
 - **Navigate a model to hide specific model relations:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/ComponentModelActions.vue) -> check _hideFragmentRelations()_.
 
+## Modeling - VariaMosGraph classes
+- **Modify predefined VariaMosGraph button actions:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/config/ConfigButtonActions.ts).
+
 ## External plugins - Backends
 - **Create a button which makes a connection with a external plugin (backend):** REST GET action [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/custom/ComponentDerivation.vue) -> check _testComponentBackend()_ method.
 - **Create a backend which receives the previous GET action:** [here](https://github.com/danielgara/VariaMosComponentManagement/blob/main/src/main/java/variamos/componentmanagement/services/Home.java) -> check _home()_ method.
