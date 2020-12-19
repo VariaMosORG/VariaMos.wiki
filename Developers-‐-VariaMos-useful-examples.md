@@ -20,8 +20,8 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Modify graph configuration only for the current model:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _customGraphConfig()_.
 
 ## Modeling - VariaMos Custom Model Actions
-- **Navigate a model to find repeated labels over specific model elements:** it also put overlays on the repeated labels [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModelActions.vue) -> check _checkUniqueLabels()_.
-- **Navigate a model to hide specific model relations:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/ComponentModelActions.vue) -> check _hideFragmentRelations()_.
+- **Navigate through a model to find repeated labels over specific model elements:** it also put overlays on the repeated labels [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModelActions.vue) -> check _checkUniqueLabels()_.
+- **Navigate through a model to hide specific model relations:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/component/ComponentModelActions.vue) -> check _hideFragmentRelations()_.
 
 ## Modeling - VariaMosGraph classes
 - **Modify predefined VariaMosGraph button actions:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/config/ConfigButtonActions.ts).
