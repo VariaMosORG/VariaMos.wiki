@@ -8,6 +8,8 @@ Following, we will present a list of useful examples, that can be used as a base
 ## Modeling - VariaMos MxGraph
 - **Add constraints when model elements are linked:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setConstraints(constraints);_.
 - **Add constraints when model elements are created:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _customConstraintsElementCreation()_.
+- **Add new properties for a model element:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/elements/ConcreteElement.ts) -> check _this.setProperties(properties);_.
+- **Create a custom action when a model element property value is changed:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/elements/ConcreteElement.ts) -> check _getOnChangeSelectedFunction()_.
 - **Add new properties for model relations:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setRelationProperties(relationProperties);_.
 - **Define elements to be cloned:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setElementClones(elementClones);_.
 - **Specify overlays when the model is displayed:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _overlayStart()_.
