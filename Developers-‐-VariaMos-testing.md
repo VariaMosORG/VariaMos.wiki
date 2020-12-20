@@ -22,5 +22,5 @@ Running unit tests is a very easy task. You just need to execute the `npm run te
 
 ### Running end-to-end Tests
 
-Running end-to-end tests requires to execute the `npm run cypress open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
+Running end-to-end tests requires to execute the `npm run cypress:open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
 
