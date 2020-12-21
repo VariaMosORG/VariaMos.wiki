@@ -12,7 +12,7 @@ A SPL is a family of related programs. When the units of program construction ar
 - **Bundle:** is an element that allows to group features with conditions.
   - **BundleType:** represents the bundle type, available options are (i) and, (ii) or, (iii) xor, and (iv) range. These options are explained in the _feature relations_ section.
   - **LowRange:** used when _bundleType_ is _range_. It is used to specific the minimum number of features which can be selected.
-  - **HighRange:** used when _bundleType_ is _range_. It is used to specific the maximum number of features which can be selected.
+  - **HighRange:** used when _bundleType_ is _range_. It is used to specific the maximum number of features which can be selected. Permitted values are numbers or an asterisk (*).
 
 ## Constraints
 - Only one _root feature_ can be created in each model.
