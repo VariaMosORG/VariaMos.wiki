@@ -18,6 +18,7 @@ Following, we will present a list of useful examples, that can be used as a base
 - **Define elements to be cloned:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _this.setElementClones(elementClones);_.
 - **Specify overlays when the model is displayed:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _overlayStart()_.
 - **Modify graph configuration only for the current model:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModel.ts) -> check _customGraphConfig()_.
+- **Add a constraint when a element property value is changed:** [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/elements/BundleElement.ts) -> check _restrictedHighRange()_.
 
 ## Modeling - VariaMos Custom Model Actions
 - **Navigate through a model to find repeated labels over specific model elements:** it also put overlays on the repeated labels [here](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/FeatureModelActions.vue) -> check _checkUniqueLabels()_.
