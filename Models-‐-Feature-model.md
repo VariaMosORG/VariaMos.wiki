@@ -42,9 +42,32 @@ In addition to the parental relationships between features, cross-tree constrain
 
 # Feature model actions
 
-Currently, the feature model only provides two actions.
+Currently, the feature model provides three actions.
 - **Clear errors:** removes the overlays that marked errors over the features.
 - **Check unique feature labels:** verifies that all features contain different labels.
+- **Import Splot Model:** SPLOT is an online website which put Software Product Lines research into practice ([website here](http://www.splot-research.org/)). This option allows to reuse the SPLOT feature models and convert them to VariaMos mxGraph models. In order to do that, you just need to find a SPLOT feature XML model code, and paste it, and confirm the transformation.
+
+For example, for the last action, you can copy/paste this code, and you will see how to the SPLOT model is transformed into a VariaMos model.
+
+```
+<!--  This model was created online using SPLOT's Feature Model Editor (http://www.splot-research.org) on Sat, Dec 19, 2020 - 4:56 PM   -->
+<feature_model name="E-shop">
+<meta>
+<data name="description">practice</data>
+<data name="creator">SC-Tang</data>
+<data name="address"/>
+<data name="email">s1030490@mail.ncyu.edu.tw</data>
+<data name="phone"/>
+<data name="website"/>
+<data name="organization">NCYU</data>
+<data name="department"/>
+<data name="date"/>
+<data name="reference"/>
+</meta>
+<feature_tree> :r E-shop(_r) :m Catalogue23(_r_1) :m Payment(_r_2) :g (_r_2_6) [1,*] : Bank Transfer(_r_2_6_7) : Credit Card(_r_2_6_8) :m Security(_r_3) :g (_r_3_9) [1,1] : High(_r_3_9_10) : Standard(_r_3_9_11) :o Search(_r_5) :o Public report(_r_5_13) </feature_tree>
+<constraints> constraint_1:_r_2_6_8 or ~_r_3_9_10 constraint_2:~_r_3_9_10 or ~_r_5_13 </constraints>
+</feature_model>
+```
 
 # Feature model example
 The next figure shows an example of a feature model.
