@@ -45,3 +45,6 @@ Following we will present the available documentation. There is more documentati
 
 ## External Available Plugins
 - [External Plugins ‐ Fragment‐oriented programming (FragOP)](https://github.com/danielgara/VariaMos/wiki/External-Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP))
+
+# VariaMos Community
+- [VariaMos ‐ Team](https://github.com/danielgara/VariaMos/wiki/VariaMos-%E2%80%90-Team)
