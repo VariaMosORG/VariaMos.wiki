@@ -44,7 +44,7 @@ In addition to the parental relationships between features, cross-tree constrain
 
 Currently, the feature model provides three actions.
 - **Clear errors:** removes the overlays that marked errors over the features.
-- **Check unique feature labels:** verifies that all features contain different labels.
+- **Check unique feature labels:** verifies that all feature model elements contain different labels.
 - **Import Splot Model:** SPLOT is an online website which put Software Product Lines research into practice ([website here](http://www.splot-research.org/)). This option allows to reuse the SPLOT feature models and convert them to VariaMos mxGraph models. In order to do that, you just need to find a SPLOT feature XML model code, and paste it, and confirm the transformation.
 
 For example, for the last action, you can copy/paste this code, and you will see how to the SPLOT model is transformed into a VariaMos model.
