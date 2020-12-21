@@ -1,10 +1,15 @@
 # VariaMos current version
 
-* **Project Leader:** Raúl Mazo. 
-* **Software Architect Leader:** Daniel Correa.
+* **Project Leader:** Raúl Mazo. [Link](https://sites.google.com/site/raulmazo/).
+* **Software Architect Leader:** Daniel Correa. [Link](http://danielgara.com).
 * **Development team:**
   * Camilo Correa.
   * Andres Lopez.
+
+# University support
+
+* **ENSTA Bretagne - France** [Link](https://www.ensta-bretagne.fr/).
+* **EAFIT University - Colombia** [Link](https://www.eafit.edu.co/).
 
 # VariaMos previous versions
 
