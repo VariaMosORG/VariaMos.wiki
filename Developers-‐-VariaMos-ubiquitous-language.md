@@ -19,12 +19,12 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
 * **Model Element:** is a model node with custom characteristics. 
 * **Model Property:** is a model element attribute (data).
+* **Model Relation:** is a link between two model elements. For example, a mandatory relation between a concrete and a root feature.
 * **MxGraph:** is a JavaScript diagramming library.
 * **NPM:** is a package manager for the JavaScript programming language.
 * **Overlay:** is an icon placed above a model element.
 * **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
-* **Relation:** is a link between two elements. For example, a mandatory relation between a concrete and a root feature.
 * **REST:** is a software architectural style that defines a set of constraints to be used for creating Web services. 
 * **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
 * **VariaMosGraph:** is the class responsible for managing the models lifecycle.
