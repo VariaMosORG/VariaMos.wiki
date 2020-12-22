@@ -27,9 +27,12 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
 * **REST:** is a software architectural style that defines a set of constraints to be used for creating Web services. 
+* **Scalable Vector Graphics (SVG):** is used to define vector-based graphics for the Web.
+* **Shape:** is a geometric figure, implemented in SVG, VML and HTML.  
 * **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
 * **VariaMosGraph:** is the class responsible for managing the models lifecycle.
 * **VariaMos:** is the VariaMos modeling framework.
+* **Vector Markup Language (VML):** is an XML-based file format for two-dimensional vector graphics. 
 * **Visual Studio Code:** is a code editor redefined and optimized for building and debugging modern web and cloud applications.
 * **Vue.js:** is a progressive JavaScript framework.
 * **Vuex:** is a state management pattern/library for Vue.js applications. 
