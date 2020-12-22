@@ -1,0 +1,23 @@
+Ubiquitous language refers to the idea of establish a common language (terminology) among all team members (developers).
+
+Following, we present the main VariaMos terms. These terms will be detailed across the entire VariaMos documentation.
+* **ConfigApp:** is a class to store the application config data.
+* **Cypress:** is a JavaScript-based end-to-end testing framework.
+* **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
+* **Element:** 
+* **External Plugin:** 
+* **Internal Plugin:** 
+* **LocalStorage:** is a client-side storing data area.
+* **Model:** is a specific interactive graph. For example, the FeatureModel.
+* **Model Custom Action:** 
+* **MxGraph:** is a JavaScript diagramming library.
+* **Project:** is a VariaMos project in which the models are stored.
+* **Property:** is an element attribute (data).
+* **Relation:** is a link between two elements. For example, a mandatory relation between a concrete and a root feature.
+* **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
+* **VariaMosGraph:** is the class responsible for managing the models lifecycle.
+* **VariaMos:** is the VariaMos modeling framework.
+* **Vue.js:** is a progressive JavaScript framework.
+* **Vuex:** is a state management pattern/library for Vue.js applications. 
+* **Vue Class Component:** is a library that lets you make your Vue components in class-style syntax.
+* **Vue Test Utils:** is the official testing utility library for Vue.js.
