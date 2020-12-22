@@ -10,12 +10,14 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
 * **Element:** is a model node with custom characteristics. 
 * **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
+* **GitHub:** is a platform which provides hosting for software development and version control using Git.
 * **Internal Plugin:** is a VariaMos software add-on which modifies the VariaMos code base.
 * **JavaScript:** is a programming language that conforms to the ECMAScript specification.
 * **LocalStorage:** is a client-side storing data area.
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
 * **MxGraph:** is a JavaScript diagramming library.
+* **NPM:** is a package manager for the JavaScript programming language.
 * **Overlay:** is an icon placed above an element.
 * **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
@@ -25,6 +27,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
 * **VariaMosGraph:** is the class responsible for managing the models lifecycle.
 * **VariaMos:** is the VariaMos modeling framework.
+* **Visual Studio Code:** is a code editor redefined and optimized for building and debugging modern web and cloud applications.
 * **Vue.js:** is a progressive JavaScript framework.
 * **Vuex:** is a state management pattern/library for Vue.js applications. 
 * **Vue Class Component:** is a library that lets you make your Vue components in class-style syntax.
