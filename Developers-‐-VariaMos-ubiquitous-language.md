@@ -8,7 +8,6 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **CSS:** is a style sheet language used for describing the presentation of a document written in a markup language such as HTML.
 * **Cypress:** is a JavaScript-based end-to-end testing framework.
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
-* **Element:** is a model node with custom characteristics. 
 * **Eslint:** is a pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript.
 * **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
 * **GitHub:** is a platform which provides hosting for software development and version control using Git.
@@ -18,12 +17,13 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **LocalStorage:** is a client-side storing data area.
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
+* **Model Element:** is a model node with custom characteristics. 
+* **Model Property:** is a model element attribute (data).
 * **MxGraph:** is a JavaScript diagramming library.
 * **NPM:** is a package manager for the JavaScript programming language.
 * **Overlay:** is an icon placed above an element.
 * **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
-* **Property:** is an element attribute (data).
 * **Relation:** is a link between two elements. For example, a mandatory relation between a concrete and a root feature.
 * **REST:** is a software architectural style that defines a set of constraints to be used for creating Web services. 
 * **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
