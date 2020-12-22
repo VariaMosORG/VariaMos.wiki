@@ -8,6 +8,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **CSS:** is a style sheet language used for describing the presentation of a document written in a markup language such as HTML.
 * **Cypress:** is a JavaScript-based end-to-end testing framework.
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
+* **Docker Hub:** is a cloud-based repository in which Docker users and partners create, test, store and distribute container images.
 * **Eslint:** is a pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript.
 * **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
 * **GitHub:** is a platform which provides hosting for software development and version control using Git.
