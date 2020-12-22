@@ -9,10 +9,12 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Cypress:** is a JavaScript-based end-to-end testing framework.
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
 * **Element:** is a model node with custom characteristics. 
+* **Eslint:** is a pluggable and configurable linter tool for identifying and reporting on patterns in JavaScript.
 * **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
 * **GitHub:** is a platform which provides hosting for software development and version control using Git.
 * **Internal Plugin:** is a VariaMos software add-on which modifies the VariaMos code base.
 * **JavaScript:** is a programming language that conforms to the ECMAScript specification.
+* **Jest:** is a JavaScript testing framework designed to ensure correctness of any JavaScript codebase.
 * **LocalStorage:** is a client-side storing data area.
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
