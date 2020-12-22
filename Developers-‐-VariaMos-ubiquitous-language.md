@@ -21,7 +21,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model Property:** is a model element attribute (data).
 * **MxGraph:** is a JavaScript diagramming library.
 * **NPM:** is a package manager for the JavaScript programming language.
-* **Overlay:** is an icon placed above an element.
+* **Overlay:** is an icon placed above a model element.
 * **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
 * **Relation:** is a link between two elements. For example, a mandatory relation between a concrete and a root feature.
