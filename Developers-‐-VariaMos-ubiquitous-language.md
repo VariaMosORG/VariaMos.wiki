@@ -5,11 +5,13 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Axios:** is a JavaScript library to perform HTTP requests.
 * **Cloned Element:** is an element which is cloned from one model to another.
 * **ConfigApp:** is a class to manage the application config data.
+* **CSS:** is a style sheet language used for describing the presentation of a document written in a markup language such as HTML.
 * **Cypress:** is a JavaScript-based end-to-end testing framework.
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
 * **Element:** is a model node with custom characteristics. 
 * **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
 * **Internal Plugin:** is a VariaMos software add-on which modifies the VariaMos code base.
+* **JavaScript:** is a programming language that conforms to the ECMAScript specification.
 * **LocalStorage:** is a client-side storing data area.
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
