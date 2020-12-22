@@ -17,6 +17,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
 * **MxGraph:** is a JavaScript diagramming library.
 * **Overlay:** is an icon placed above an element.
+* **Plugin:** is a VariaMos software add-on.
 * **Project:** is a VariaMos project in which the models are stored.
 * **Property:** is an element attribute (data).
 * **Relation:** is a link between two elements. For example, a mandatory relation between a concrete and a root feature.
