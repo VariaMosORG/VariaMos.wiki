@@ -21,6 +21,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model Element:** is a model node with custom characteristics. 
 * **Model Property:** is a model element attribute (data).
 * **Model Relation:** is a link between two model elements. For example, a mandatory relation between a concrete and a root feature.
+* **Model Shape:** is a geometric figure, which is implemented in SVG, VML and HTML.  
 * **MxGraph:** is a JavaScript diagramming library.
 * **NPM:** is a package manager for the JavaScript programming language.
 * **Overlay:** is an icon placed above a model element.
@@ -28,7 +29,6 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Project:** is a VariaMos project in which the models are stored.
 * **REST:** is a software architectural style that defines a set of constraints to be used for creating Web services. 
 * **Scalable Vector Graphics (SVG):** is used to define vector-based graphics for the Web.
-* **Shape:** is a geometric figure, implemented in SVG, VML and HTML.  
 * **TypeScript:** is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions.
 * **VariaMosGraph:** is the class responsible for managing the models lifecycle.
 * **VariaMos:** is the VariaMos modeling framework.
