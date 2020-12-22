@@ -1,15 +1,16 @@
 Ubiquitous language refers to the idea of establish a common language (terminology) among all team members (developers).
 
 Following, we present the main VariaMos terms. These terms will be detailed across the entire VariaMos documentation.
-* **ConfigApp:** is a class to store the application config data.
+* **Axios:** is a JavaScript library to perform HTTP requests.
+* **ConfigApp:** is a class to manage the application config data.
 * **Cypress:** is a JavaScript-based end-to-end testing framework.
 * **Docker:** is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.
-* **Element:** 
-* **External Plugin:** 
-* **Internal Plugin:** 
+* **Element:** is a model node with custom characteristics. 
+* **External Plugin:** is a VariaMos software add-on which does not modify the VariaMos code base.
+* **Internal Plugin:** is a VariaMos software add-on which modifies the VariaMos code base.
 * **LocalStorage:** is a client-side storing data area.
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
-* **Model Custom Action:** 
+* **Model Custom Action:** is a set of custom functionalities defined or not for each model.
 * **MxGraph:** is a JavaScript diagramming library.
 * **Project:** is a VariaMos project in which the models are stored.
 * **Property:** is an element attribute (data).
