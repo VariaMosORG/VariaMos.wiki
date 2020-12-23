@@ -1,4 +1,4 @@
-This documentation is under development.
+The GlobalModal component is used as a Vue plugin, which is available in entire VariaMos application. It is a Vue Component which allows to display a popup with useful functionalities.
 
 ## Attributes
 Next, we will present the GlobalModal attributes.
@@ -12,7 +12,12 @@ Next, we will present the GlobalModal attributes.
 ## Methods
 Next, we will present the main GlobalModal methods.
 * **setData:** initialize the modal. Following, we will explain the received parameters.
-  * **type:** 
+  * **type:** specifies the modal type. Available types are: (i) default or not defined which is 'primary', (ii) 'error', (iii) 'success', or (iv) 'warning'.
+  * **title:** specifies the modal header title.
+  * **content:** specifies the modal body content.
+  * **buttonType:** specifies if modal only contains a close button ('normal') or if it contains a confirm button ('confirm').
+  * **mainAction:** specifies if the modal contains a mainAction.
+  * **secondaryAction:** specifies if the modal contains a secondaryAction.
 
 ## Useful examples
 
