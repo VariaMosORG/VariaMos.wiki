@@ -1,3 +1,5 @@
+## GlobalModal
+
 The GlobalModal component is used as a Vue plugin, which is available in entire VariaMos application. It is a Vue Component which allows to display a popup with useful functionalities.
 
 ## Attributes
