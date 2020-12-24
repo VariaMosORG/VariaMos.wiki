@@ -65,9 +65,9 @@ Current version example | bla bla
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | The previous VariaMos version defined a SOA back-end application, in which all developers implemented all the back-end actions. However, it dismissed the project maintainability and evolution. The new version does not include a unique back-end application. Instead of this, there will be multiple back-end applications called "external plugins". This way, each developer can design her/his features without modifying other developer code. Now each developer is responsible for maintaining their own projects. This improves the VariaMos project maintainability and evolution (which can be seen as a micro-services architecture).
+Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-SERVICES/commit/e8298029fad31429a24a069b86310867d5569418) shows how the VariaMos back-end was modified by a developer, which required to include a MySQL database. This affected the entire project, because after that commit, a MySQL database was required in order to run the application.
+Current version example | The external plugins are discussed in the next [link](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation), which also contains a micro-service application example.
 
 ### DR7: Use of Axios
 
