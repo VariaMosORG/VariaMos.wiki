@@ -5,7 +5,7 @@ VariaMos is a modeling tool and a framework, that can be easily extended, and th
 You can check a demo of the VariaMos application here: [www.variamos.tk](http://variamos.tk/)
 
 # Available documentation
-Following we will present the available documentation. There is more documentation under development.
+Following, we will present the available documentation.
 
 ## User documentation
 - [User Documentation](https://github.com/danielgara/VariaMos/wiki/User-Documentation)
