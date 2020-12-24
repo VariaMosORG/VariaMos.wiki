@@ -73,9 +73,8 @@ Current version example | The external plugins are discussed in the next [link](
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | The use of external plugins from the VariaMos application requires a communication strategy. We used Axios to achieve this requirement, since [Axios](https://github.com/axios/axios) is a very popular JavaScript library which supports TypeScript language.
+Other alternatives considered |  **jQuery.ajax():** however there are many [concerns about using jQuery with Vue](https://www.quora.com/How-bad-is-it-to-use-jQuery-with-Vue). That is the reason why we do not recommend to use jQuery.
 
 ### DR8: Use of Vue-Class-Component
 
