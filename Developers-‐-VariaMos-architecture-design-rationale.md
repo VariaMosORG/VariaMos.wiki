@@ -33,7 +33,7 @@ Current version example | There is a documentation in which we explain the [Vari
 
 Item | Description
 --- | --- 
-Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researchers have knowledge with this framework. That is the reason why we keep the use Vue for this new version. However, we updated the vue version from 2.6.11 to 3.0.0.
+Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researchers have knowledge with this framework. That is the reason why we keep the use of Vue for this new version. However, we updated the Vue version from 2.6.11 to 3.0.0.
 Past version example |  [Package.json](https://github.com/SPLA/VARIAMOS-WEB/blob/development/package.json) used in the previous VariaMos version.
 Current version example | [Package.json](https://github.com/danielgara/VariaMos/blob/main/package.json) used in the current VariaMos version.
 
@@ -49,7 +49,7 @@ Current version example | In this [file](https://github.com/danielgara/VariaMos/
 
 Item | Description
 --- | --- 
-Justification | MxGraph diagramming library has been used since the earliest VariaMos versions. It has been a stable diagramming library which contains a lot of functionalities which are required in VariaMos. For the new VariaMos version we used ts-mxgraph (which is a tiny Typescript Wrapper for mxGraph) due to the new inclusion of TypeScript inside the VariaMos project.
+Justification | MxGraph diagramming library has been used since the earliest VariaMos versions. It has been a stable diagramming library which contains a lot of functionalities which are required in VariaMos. For the new VariaMos version we used ts-mxgraph (which is a tiny Typescript wrapper for mxGraph) due to the new inclusion of TypeScript inside the VariaMos project.
 Other alternatives considered |  **Own diagramming library:** this options was discarded since it requires a lot of work. This can be seen as an entire parallel project.
 
 ### DR5: Use of Internal Plugins
@@ -64,8 +64,8 @@ Current version example | In the new version, new models or enhancements must be
 
 Item | Description
 --- | --- 
-Justification | The previous VariaMos version defined a SOA back-end application, in which all developers implemented all the back-end actions. However, it dismissed the project maintainability and evolution. The new version does not include a unique back-end application. Instead of this, there will be multiple back-end applications called "external plugins". This way, each developer can design her/his features without modifying other developer code. Now each developer is responsible for maintaining their own projects. This improves the VariaMos project maintainability and evolution (which can be seen as a micro-services architecture).
-Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-SERVICES/commit/e8298029fad31429a24a069b86310867d5569418) shows how the VariaMos back-end was modified by a developer, which required to include a MySQL database. This affected the entire project, because after that commit, a MySQL database was required in order to run the application.
+Justification | The previous VariaMos version defined a SOA back-end application, in which all developers implemented all the back-end actions. However, it dismissed the project maintainability and evolution. The new version does not include a unique back-end application. Instead of this, there will be multiple back-end applications called "external plugins". This way, each developer can design her/his features without modifying other developer code. Now, each developer is responsible for maintaining her/his own projects. This improves the VariaMos project maintainability and evolution (which can be seen as a micro-services architecture).
+Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-SERVICES/commit/e8298029fad31429a24a069b86310867d5569418) shows how the VariaMos back-end was modified by a developer, which required to include a MySQL database. This affected the entire project, because after that commit, a MySQL database was required in order to run the application (even when most other functions did not require a database).
 Current version example | The external plugins are discussed in the next [link](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation), which also contains a micro-service application example.
 
 ### DR7: Use of Axios
@@ -87,5 +87,5 @@ Current version example | This [file](https://github.com/danielgara/VariaMos/blo
 
 Item | Description
 --- | --- 
-Justification | Due to the multiple external plugins we considered important to establish a deployment strategy that accelerates the application deployment. That is the reason why we selected Docker. Since Docker speeds up the development flow, ensures build reproducibility and produces images that can be confidently deployed to production.
+Justification | Due to the multiple external plugins we considered important to establish a deployment strategy that accelerates the application deployment. That is the reason why we selected Docker. Docker speeds up the development flow, ensures build reproducibility and produces images that can be confidently deployed to production.
 Current version example | The [Variamos installation tutorial](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation) shows how to use Docker to install the VariaMos application with only one command.
