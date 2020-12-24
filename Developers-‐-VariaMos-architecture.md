@@ -30,3 +30,14 @@ VariaMos can be extended with micro-services applications (or SOA applications).
 Commonly, those applications group specific functionalities that can be useful for specific VariaMos models. Communication can be done through JSON data, and the URL path can be placed in the _customConfig_ information. 
 
 For example, the ComponentModel can be extended with the use of a microservice application called _VariaMosComponentManagement_ which can be used to store files, and assemble components. A real example about connecting VariaMos with an external application can be found [here](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-Fragment%E2%80%90oriented-programming-(FragOP)).
+
+# VariaMos architecture history
+The VariaMos project has evolved over several architecture iterations and designs. The last two main architecture designs are presented next.
+- **[Java Desktop Application](https://github.com/SPLA/VARIAMOS) (2014 to 2018):** it was designed as a monolith architecture with a complex meta-modeling functionality. 
+  - It was very difficult to maintain and evolve.
+  - The meta-modeling was a complex feature which was not very usable, and it made difficult to create new models.
+  - There was a mix of view code, controller code, and model code inside the Java files. So, it did not contain a layers separation.
+- **Web Application (2018-2019):** it was splitted into two projects: (i) a Vue [front-end application](https://github.com/SPLA/VARIAMOS-WEB), and (ii) a spring boot [back-end application](https://github.com/SPLA/VARIAMOS-SERVICES).
+
+# VariaMos architecture design rationale
+- Brownfield.
