@@ -33,9 +33,9 @@ Current version example | There is a documentation in which we explain the [Vari
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researches have knowledge with this framework. That is the reason why we keep the use Vue for this new version. However, we updated the vue version from 2.6.11 to 3.0.0.
+Past version example |  [Package.json](https://github.com/SPLA/VARIAMOS-WEB/blob/development/package.json) used in the previous VariaMos version.
+Current version example | [Package.json](https://github.com/danielgara/VariaMos/blob/main/package.json) used in the current VariaMos version.
 
 ### DR3: Use of TypeScript
 
@@ -61,7 +61,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### DR6: Use of External Plugins
+### DR6: Use of External Plugins (SOA or micro-services)
 
 Item | Description
 --- | --- 
