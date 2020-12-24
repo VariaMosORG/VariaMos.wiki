@@ -51,4 +51,76 @@ The VariaMos project has evolved over several architecture iterations and design
 Based on the previous experience, we designed a new project and a new VariaMos architecture. The new architecture was designed based on specific design rationales which dismisses many of the previous VariaMos project problems. These design rationales are presented in the next section.
 
 # VariaMos architecture design rationales
-- Brownfield.
+The new architecture design is considered as a [brownfield development](https://en.wikipedia.org/wiki/Brownfield_(software_development)). We took all the lessons learned during the last years and all the legacy code, to improve the design of the new architecture. Following, we will present the main design rationales which molded the current VariaMos architecture.
+
+### R1: VariaMos as a Framework
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R2: Use of Vue 3.0
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R3: Use of TypeScript
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R4: Use of ts-mxgraph
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R5: Use of Internal Plugins
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R6: Use of External Plugins
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R7: Use of Axios
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R8: Use of Vue-Class-Component
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### R9: Use of Docker
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
