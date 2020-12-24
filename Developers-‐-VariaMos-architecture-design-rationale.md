@@ -45,13 +45,12 @@ Justification | Maintainability was improved during the previous VariaMos versio
 Past version example | In this [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/assets/js/models/custom/adap_architecture/setup_properties.js), this developer has to copy/paste the entire [setup_properties.js file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/assets/js/models/setup_properties.js), just to modify some of the properties methods.
 Current version example | In this [file](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/config/ConfigButtonActions.ts), the developer did not have to copy/paste all the entire [ConfigButtonActions.ts file](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) code, just to override the ZoomIn button action. That was achieved thanks to the use of TypeScript inheritance. Therefore, readability is improved.
 
-### DR4: Use of ts-mxgraph
+### DR4: Use of mxGraph (ts-mxgraph)
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | MxGraph diagramming library has been used since the earliest VariaMos versions. It has been a stable diagramming library which contains a lot of functionalities which are required in VariaMos. For the new VariaMos version we used ts-mxgraph (which is a tiny Typescript Wrapper for mxGraph) due to the new inclusion of TypeScript inside the VariaMos project.
+Other alternatives considered |  **Own diagramming library:** this options was discarded since it requires a lot of work. This can be seen as an entire parallel project.
 
 ### DR5: Use of Internal Plugins
 
