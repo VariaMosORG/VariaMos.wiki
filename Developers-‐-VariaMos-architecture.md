@@ -1,5 +1,5 @@
 # VariaMos architecture
-The following image represents the VariaMos architecture.
+The following image represents the current VariaMos architecture.
 
 ![VariaMos structure](https://i.ibb.co/q1JmDcr/Architecture-Varia-Mos-structure-2.png)
 
@@ -35,9 +35,18 @@ For example, the ComponentModel can be extended with the use of a microservice a
 The VariaMos project has evolved over several architecture iterations and designs. The last two main architecture designs are presented next.
 - **[Java Desktop Application](https://github.com/SPLA/VARIAMOS) (2014 to 2018):** it was designed as a monolith architecture with a complex meta-modeling functionality. 
   - It was very difficult to maintain and evolve.
+  - It used a library called mxGraph (Java version) to support the model creation.
   - The meta-modeling was a complex feature which was not very usable, and it made difficult to create new models.
-  - There was a mix of view code, controller code, and model code inside the Java files. So, it did not contain a layers separation.
+  - There was a mix of view code, controller code, and model code inside the Java files. So, it did not contain a proper layer separation.
 - **Web Application (2018-2019):** it was splitted into two projects: (i) a Vue [front-end application](https://github.com/SPLA/VARIAMOS-WEB), and (ii) a spring boot [back-end application](https://github.com/SPLA/VARIAMOS-SERVICES).
+  - The front-end application was designed with Vue 2.0.
+  - The front-end application used a library called mxGraph (JavaScript version) to support the model creation.
+  - The front-end application contained a proper layer separation, which improved the maintainability and evolution.
+  - The front-end application improved the model creation usability.
+  - The front-end application contained a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
+  - The back-end application was designed with spring boot.
+  - The back-end application was designed under a service-oriented architecture.
+  - The back-end application started to contain a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
 
 # VariaMos architecture design rationale
 - Brownfield.
