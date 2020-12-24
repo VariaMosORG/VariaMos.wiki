@@ -57,9 +57,9 @@ Current version example | bla bla
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | Managing several developer functionalities inside a single application was very challenging. As previously stated, it dismissed the project maintainability and evolution. The new version does not included by default all the developers models and changes installed and running. Instead of that, all the developers models or enhancements, are seen as internal plugins. Internal plugins present some constraints which improves the project maintainability and evolution.
+Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-WEB/commit/1d3be191fbf91edaf6b21c419e96933955425580) shows how multiple VariaMos core files were modified by a developer. Which makes almost impossible to track the modifications, and maintain a stable VariaMos version.
+Current version example | In the new version, new models or enhancements must be properly packaged and designed. Check [internal plugin creation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation).
 
 ### DR6: Use of External Plugins (SOA or micro-services)
 
