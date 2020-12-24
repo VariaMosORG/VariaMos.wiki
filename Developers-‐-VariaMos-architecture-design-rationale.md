@@ -33,7 +33,7 @@ Current version example | There is a documentation in which we explain the [Vari
 
 Item | Description
 --- | --- 
-Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researches have knowledge with this framework. That is the reason why we keep the use Vue for this new version. However, we updated the vue version from 2.6.11 to 3.0.0.
+Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researchers have knowledge with this framework. That is the reason why we keep the use Vue for this new version. However, we updated the vue version from 2.6.11 to 3.0.0.
 Past version example |  [Package.json](https://github.com/SPLA/VARIAMOS-WEB/blob/development/package.json) used in the previous VariaMos version.
 Current version example | [Package.json](https://github.com/danielgara/VariaMos/blob/main/package.json) used in the current VariaMos version.
 
@@ -41,9 +41,9 @@ Current version example | [Package.json](https://github.com/danielgara/VariaMos/
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | Maintainability was improved during the previous VariaMos version, however, we found many cases in which we suffered [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself). This was because of the use of JavaScript functions. We decided to use TypeScript to avoid many DRY issues, and therefore, to improve the code readability.
+Past version example | In this [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/assets/js/models/custom/control/setup_events.js), this developer has to copy/paste the entire [setup_events.js file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/assets/js/models/setup_events.js), just to modify some of the keyboard events.
+Current version example | In this [file](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/custom_models/feature/config/ConfigButtonActions.ts), the developer did not have to copy/paste all the entire [ConfigButtonActions.ts file](https://github.com/danielgara/VariaMos/blob/main/src/assets/js/variamosgraph/ConfigButtonActions.ts) just to override the ZoomIn button action. That was achieved thanks to the use of TypeScript inheritance. Therefore, readability is improved.
 
 ### DR4: Use of ts-mxgraph
 
