@@ -48,7 +48,7 @@ The VariaMos project has evolved over several architecture iterations and design
   - The back-end application was designed under a service-oriented architecture.
   - After a while, the back-end application contained a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
 
-Based on the previous experience, we designed a new project and a new VariaMos architecture. The new architecture was designed based on specific design rationales which dismisses many of the previous VariaMos project problems.
+Based on the previous experience, we designed a new project and a new VariaMos architecture. The new architecture was designed based on specific design rationales which dismisses many of the previous VariaMos project problems. These design rationales are presented in the next section.
 
 # VariaMos architecture design rationales
 - Brownfield.
