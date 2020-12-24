@@ -79,9 +79,9 @@ Other alternatives considered |  **jQuery.ajax():** however there are many [conc
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | Improving code readability was also a quality attribute which was considered in this new architecture. Due to the use of TypeScript, we also decided to use the Vue-Class-Component library, which allows to create the Vue files as TypeScript classes. This improves code readability.
+Past version example |  This [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/views/Multi-models.vue) shows how the previous Vue files were structured. It contained a export default object which included all the functions and attributes.
+Current version example | This [file](https://github.com/danielgara/VariaMos/blob/main/src/views/ProjectModels.vue) shows the new version. Now Vue files are TypeScript classes which are better organized, with class attributes and methods.
 
 ### DR9: Use of Docker
 
