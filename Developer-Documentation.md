@@ -4,6 +4,7 @@ Following we will present the available documentation.
 - [Developers ‐ VariaMos ubiquitous language](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-ubiquitous-language)
 - [Developers ‐ VariaMos installation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-installation)
 - [Developers ‐ VariaMos architecture](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture)
+- [Developers ‐ VariaMos architecture design rationale](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale)
 - [Developers ‐ VariaMos code style](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-code-style)
 - [Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)
 - [Developers ‐ VariaMos new model creation](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-new-model-creation)
