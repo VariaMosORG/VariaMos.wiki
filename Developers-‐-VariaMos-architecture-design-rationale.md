@@ -21,23 +21,15 @@ Based on the previous experience, we designed a new project and a new VariaMos a
 # VariaMos architecture design rationale
 The new architecture design is considered as a [brownfield development](https://en.wikipedia.org/wiki/Brownfield_(software_development)). We took all the lessons learned during the last years and all the legacy code, to improve the design of the new architecture. Following, we will present the main design rationales which molded the current VariaMos architecture.
 
-### R1: VariaMos as a Framework
+### DR1: VariaMos as a Framework
 
 Item | Description
 --- | --- 
 Justification | Previous VariaMos projects designed VariaMos as a tool. The problem with this approach is that only existed one VariaMos application which contained all the developed models and all the researchers and students work together (installed and running by default). Which at the end, dismissed the project maintainability and evolution. This new version is developed considering the VariaMos application as a framework. By default, it will not contain all models and plugins installed and running. This also means that there will be multiple VariaMos applications.
-Past version example |  in this [commit](https://github.com/SPLA/VARIAMOS-WEB/commit/1d3be191fbf91edaf6b21c419e96933955425580#diff-25a6634263c1b1f6fc4697a04e2b9904ea4b042a89af59dc93ec1f5d44848a26), you can see that due to the 'VariaMos tool' vision, some developers modified the VariaMos core code (such as the package.json), which dismissed the project maintainability and evolution.
-Current version example | there is a documentation in which we explain the [VariaMos vision](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-vision) (VariaMos as a framework, and the multiple VariaMos application).
+Past version example |  In this [commit](https://github.com/SPLA/VARIAMOS-WEB/commit/1d3be191fbf91edaf6b21c419e96933955425580#diff-25a6634263c1b1f6fc4697a04e2b9904ea4b042a89af59dc93ec1f5d44848a26), you can see that due to the 'VariaMos tool' vision, some developers modified the VariaMos core code (such as the package.json file), which dismissed the project maintainability and evolution.
+Current version example | There is a documentation in which we explain the [VariaMos vision](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-vision) (VariaMos as a framework, and the multiple VariaMos application).
 
-### R2: Use of Vue 3.0
-
-Item | Description
---- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
-
-### R3: Use of TypeScript
+### DR2: Use of Vue 3.0
 
 Item | Description
 --- | --- 
@@ -45,7 +37,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R4: Use of ts-mxgraph
+### DR3: Use of TypeScript
 
 Item | Description
 --- | --- 
@@ -53,7 +45,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R5: Use of Internal Plugins
+### DR4: Use of ts-mxgraph
 
 Item | Description
 --- | --- 
@@ -61,7 +53,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R6: Use of External Plugins
+### DR5: Use of Internal Plugins
 
 Item | Description
 --- | --- 
@@ -69,7 +61,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R7: Use of Axios
+### DR6: Use of External Plugins
 
 Item | Description
 --- | --- 
@@ -77,7 +69,7 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R8: Use of Vue-Class-Component
+### DR7: Use of Axios
 
 Item | Description
 --- | --- 
@@ -85,7 +77,15 @@ Justification | bla bla
 Past version example |  bla bla
 Current version example | bla bla
 
-### R9: Use of Docker
+### DR8: Use of Vue-Class-Component
+
+Item | Description
+--- | --- 
+Justification | bla bla 
+Past version example |  bla bla
+Current version example | bla bla
+
+### DR9: Use of Docker
 
 Item | Description
 --- | --- 
