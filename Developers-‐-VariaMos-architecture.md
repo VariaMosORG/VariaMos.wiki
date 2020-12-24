@@ -43,10 +43,10 @@ The VariaMos project has evolved over several architecture iterations and design
   - The front-end application used a library called mxGraph (JavaScript version) to support the model creation.
   - The front-end application contained a proper layer separation, which improved the maintainability and evolution.
   - The front-end application improved the model creation usability.
-  - The front-end application contained a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
+  - After a while, the front-end application contained a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
   - The back-end application was designed with spring boot.
   - The back-end application was designed under a service-oriented architecture.
-  - The back-end application started to contain a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
+  - After a while, the back-end application contained a lot of functionalities which were developed by several researchers and students. At the end, this was a critical factor which spread errors, and dismissed the project maintainability and evolution.
 
 # VariaMos architecture design rationale
 - Brownfield.
