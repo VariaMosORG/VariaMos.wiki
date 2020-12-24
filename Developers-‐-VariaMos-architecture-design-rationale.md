@@ -87,6 +87,5 @@ Current version example | bla bla
 
 Item | Description
 --- | --- 
-Justification | bla bla 
-Past version example |  bla bla
-Current version example | bla bla
+Justification | Due to the multiple external plugins we considered important to establish a deployment strategy that accelerates the application deployment. That is the reason why we selected Docker. Since Docker speeds up the development flow, ensures build reproducibility and produces images that can be confidently deployed to production.
+Current version example | The [Variamos installation tutorial](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation) shows how to use Docker to install the VariaMos application with only one command.
