@@ -35,8 +35,12 @@ Following, we will present the defined application overview.
   - Vue
   - Typescript 
   - Axios
+  - Vue Class Component
+  - Vuex
   - Docker
 
 ## 4. Key issues
 
+
 ## 5. Candidate solution
+The candidate solution which represents the current VariaMos architecture, can be found [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture). This architecture was reviewed for several senior developers.
