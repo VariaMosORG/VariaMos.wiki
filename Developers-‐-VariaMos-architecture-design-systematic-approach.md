@@ -16,7 +16,7 @@ We defined the next main objetives which were used as a base to develop the new 
 
 ### 2. Key scenarios
 We defined the next main four scenarios that the new architecture should support.
-* **2.1** Final users should be able to draw new models easily.
+* **2.1** Final users should be able to draw models easily.
 * **2.2** Models should communicate easily with external applications.
 * **2.3** Developers should be able to install available models or plugins as desired.
 * **2.4** New models or extensions should not affect the project maintainability and evolution.
