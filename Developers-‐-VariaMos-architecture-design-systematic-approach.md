@@ -23,7 +23,7 @@ We defined the next main four scenarios that the new architecture should support
 
 ### 3. Application overview
 Following, we will present the defined application overview.
-* **Type of application:** web application which can be extends through web services.
+* **Type of application:** web application which can be extended through the use of web services.
 * **Design styles:** 
   * **Front-end (current project):** for the front-end we selected an [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern. This is because this pattern supports reactivity.
   * **Back-ends (external applications):** for the back-ends application we suggest the use of SOA or micro-services architectural pattern.
