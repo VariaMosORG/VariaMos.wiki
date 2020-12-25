@@ -90,14 +90,14 @@ Justification | Improving code readability was also a quality attribute which wa
 Past version example |  This [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/views/Multi-models.vue) shows how the previous Vue files were structured. It contained a export default object which included all the functions and attributes.
 Current version example | This [file](https://github.com/danielgara/VariaMos/blob/main/src/views/ProjectModels.vue) shows the new version. Now Vue files are TypeScript classes which are better organized, with class attributes and methods.
 
-### DR7: Vuex
+### DR9: Vuex
 
 Item | Description
 --- | --- 
 Justification | .
 Supported architecture objectives | 1.8.
 
-### DR9: Use of Docker
+### DR10: Use of Docker
 
 Item | Description
 --- | --- 
