@@ -1,7 +1,7 @@
 # VariaMos current architecture
 The following image represents the VariaMos current architecture. This architecture was developed considering [design rationales](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale), and considering an [architecture design systematic approach](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-systematic-approach).
 
-![VariaMos structure](https://i.ibb.co/Byc8bnj/Architecture-Varia-Mos-structure-3.png)
+![VariaMos structure](https://i.ibb.co/x1XVWFG/Architecture-Varia-Mos-structure-3.png)
 
 ## VariaMos - development server
 It represents the VariaMos development environment. VariaMos is based on the next technologies.
