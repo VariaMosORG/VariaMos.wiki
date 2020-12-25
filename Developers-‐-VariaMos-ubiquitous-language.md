@@ -19,6 +19,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model:** is a specific interactive graph. For example, the FeatureModel.
 * **Model Custom Action:** is a set of custom functionalities defined or not for each model.
 * **Model Element:** is a model node with custom characteristics. 
+* **Model Layers:** are a mechanism to separate elements or relations (cells) which belong to different models.
 * **Model Property:** is a model element attribute (data).
 * **Model Relation:** is a link between two model elements. For example, a mandatory relation between a concrete and a root feature.
 * **Model Shape:** is a geometric figure, which is implemented in SVG, VML and HTML.  
