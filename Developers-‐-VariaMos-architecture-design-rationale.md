@@ -33,7 +33,7 @@ Current version example | There is a documentation in which we explain the [Vari
 
 Item | Description
 --- | --- 
-Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researchers have knowledge with this framework. That is the reason why we keep the use of Vue for this new version. However, we updated the Vue version from 2.6.11 to 3.0.0.
+Justification | During the last years, we decided to design VariaMos as a web application (due to the [web application advantages](https://www.quora.com/What-are-the-advantages-of-web-application-development)). In the previous version, we used Vue.js as the front-end framework. Nowadays, most of VariaMos team, students, and researchers have knowledge with this framework. That is the reason why we keep the use of Vue for this new version. However, we updated the Vue version from 2.6.11 to 3.0.0. Notice, Vue also supports application reactivity which was one of the architecture objectives.
 Past version example |  [Package.json](https://github.com/SPLA/VARIAMOS-WEB/blob/development/package.json) used in the previous VariaMos version.
 Current version example | [Package.json](https://github.com/danielgara/VariaMos/blob/main/package.json) used in the current VariaMos version.
 
