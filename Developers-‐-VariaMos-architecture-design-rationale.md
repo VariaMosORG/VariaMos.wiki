@@ -56,7 +56,7 @@ Item | Description
 --- | --- 
 Justification | MxGraph diagramming library has been used since the earliest VariaMos versions. It has been a stable diagramming library which contains a lot of functionalities which are required in VariaMos. For the new VariaMos version we used ts-mxgraph (which is a tiny Typescript wrapper for mxGraph) due to the new inclusion of TypeScript inside the VariaMos project.
 Other alternatives considered |  **Own diagramming library:** this options was discarded since it requires a lot of work. This can be seen as an entire parallel project.
-Supported architecture objectives | 1.4, 1.6, 1.9.
+Supported architecture objectives | 1.3, 1.4, 1.6, 1.9.
 
 ### DR5: Use of Internal Plugins
 
@@ -98,6 +98,8 @@ Supported architecture objectives | 1.1, 1.2, 1.4, 1.6.
 Item | Description
 --- | --- 
 Justification | .
+Past version example |  In the previous version, data storage was spread around the entire application, it made difficult to find data storage errors. For example, this [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/views/Models.vue) executed some LocalStorage actions, those actions were not placed in a single layer or point.
+Current version example | In the new version, all data storage functionalities are placed inside the _src/store_ folder (use of the Vuex library). [Here](https://github.com/danielgara/VariaMos/blob/main/src/store/project/ProjectsModule.ts) you can check how all the LocalStorage actions (for VariaMos projects) are placed in a single point.
 Supported architecture objectives | 1.10.
 
 ### DR10: Use of Docker
