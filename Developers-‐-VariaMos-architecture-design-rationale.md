@@ -65,7 +65,7 @@ Item | Description
 Justification | Managing several developer functionalities inside a single application was very challenging. As previously stated, it dismissed the project maintainability and evolution. The new version does not included by default all the developers models and changes installed and running. Instead of that, all the developers models or enhancements, are seen as internal plugins. Internal plugins present some constraints which improves the project maintainability and evolution.
 Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-WEB/commit/1d3be191fbf91edaf6b21c419e96933955425580) shows how multiple VariaMos core files were modified by a developer. Which makes almost impossible to track the modifications, and maintain a stable VariaMos version.
 Current version example | In the new version, new models or enhancements must be properly packaged and designed. Check [internal plugin creation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation).
-Supported architecture objectives | 1.6, 1.7, 1.9.
+Supported architecture objectives | 1.1, 1.2, 1.6, 1.7, 1.9.
 
 ### DR6: Use of External Plugins (SOA or micro-services)
 
@@ -74,7 +74,7 @@ Item | Description
 Justification | The previous VariaMos version defined a SOA back-end application, in which all developers implemented all the back-end actions. However, it dismissed the project maintainability and evolution. The new version does not include a unique back-end application. Instead of this, there will be multiple back-end applications called "external plugins". This way, each developer can design her/his features without modifying other developer code. Now, each developer is responsible for maintaining her/his own projects. This improves the VariaMos project maintainability and evolution (which can be seen as a micro-services architecture).
 Past version example |  This [commit](https://github.com/SPLA/VARIAMOS-SERVICES/commit/e8298029fad31429a24a069b86310867d5569418) shows how the VariaMos back-end was modified by a developer, which required to include a MySQL database. This affected the entire project, because after that commit, a MySQL database was required in order to run the application (even when most other functions did not require a database).
 Current version example | The external plugins are discussed in the next [link](https://github.com/danielgara/VariaMos/wiki/Plugin-Documentation), which also contains a micro-service application example.
-Supported architecture objectives | 1.8, 1.9.
+Supported architecture objectives | 1.1, 1.2, 1.8, 1.9.
 
 ### DR7: Use of Axios
 
@@ -97,10 +97,10 @@ Supported architecture objectives | 1.1, 1.2, 1.4, 1.6.
 
 Item | Description
 --- | --- 
-Justification | .
+Justification | Establish a data storage strategy is crucial to keep the product maintainability. Due to the use of Vue.js, we considered appropriated the us of Vuex. Vuex is a state management pattern.
 Past version example |  In the previous version, data storage was spread around the entire application, it made difficult to find data storage errors. For example, this [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/views/Models.vue) executed some LocalStorage actions, those actions were not placed in a single layer or point.
 Current version example | In the new version, all data storage functionalities are placed inside the _src/store_ folder (use of the Vuex library). [Here](https://github.com/danielgara/VariaMos/blob/main/src/store/project/ProjectsModule.ts) you can check how all the LocalStorage actions (for VariaMos projects) are placed in a single point.
-Supported architecture objectives | 1.10.
+Supported architecture objectives | 1.1, 1.2, 1.10.
 
 ### DR10: Use of Docker
 
