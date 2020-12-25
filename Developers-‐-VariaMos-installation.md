@@ -34,4 +34,4 @@
 ![VsCode](https://i.ibb.co/cYRyzj5/Captura.jpg)
 
 ### Project Running in the Browser
-![Browser view](https://i.ibb.co/LQKjGHH/Captura2.jpg)
+![Browser view](https://i.ibb.co/FbPJXN8/CapturaX.jpg)
