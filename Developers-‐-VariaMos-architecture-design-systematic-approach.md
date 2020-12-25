@@ -20,3 +20,20 @@ We defined the next main four scenarios that the new architecture should support
 * **2.2** Models should communicate easily with external applications.
 * **2.3** Developers should be able to install available models or plugins as desired.
 * **2.4** New models or extensions should not affect the project maintainability and evolution.
+
+### 3. Application overview
+Following, we will present the defined application overview.
+* **Type of application:** web application which can be extends through web services.
+* **Design styles:** 
+  * **Front-end (current project):** for the front-end we selected an [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern. This is because this pattern supports reactivity.
+  * **Back-ends (external applications):** for the back-ends application we suggest the use of SOA or micro-services architectural pattern.
+* **3.4 relevant technologies:** relevant technologies decisions can be found in the [VariaMos architecture design rationale](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale)
+  - mxGraph (ts-mxgraph)
+  - Vue
+  - Typescript 
+  - Axios
+  - Docker
+
+### 4. Key issues
+
+### 5. Candidate solution
