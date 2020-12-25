@@ -40,7 +40,7 @@ Following, we will present the defined application overview.
   - Docker
 
 ## 4. Key issues
-
+* **4.1** Support a multi-developer environment. This is the main key issue of the current project. We have designed an [internal plugin strategy](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation) which seems to dismiss this key issue. However, we are doing multiple tests, in which several developers are designing internal plugins. In a couple of months we will confirm is this strategy represents a proper solution.
 
 ## 5. Candidate solution
 The candidate solution which represents the current VariaMos architecture, can be found [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture). This architecture was reviewed for several senior developers.
