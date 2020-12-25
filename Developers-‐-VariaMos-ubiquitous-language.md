@@ -22,6 +22,7 @@ Following, we present the main VariaMos terms. These terms will be detailed acro
 * **Model Property:** is a model element attribute (data).
 * **Model Relation:** is a link between two model elements. For example, a mandatory relation between a concrete and a root feature.
 * **Model Shape:** is a geometric figure, which is implemented in SVG, VML and HTML.  
+* **MVVM:** is a software architectural pattern (Model–View–ViewModel).
 * **MxGraph:** is a JavaScript diagramming library.
 * **NPM:** is a package manager for the JavaScript programming language.
 * **Overlay:** is an icon placed above a model element.
