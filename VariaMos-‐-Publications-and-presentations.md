@@ -7,7 +7,7 @@ Not presented yet.
 ## Publications
 
 ### Journals
-- 2020 - Towards a new template for the specification of requirements in semi-structured natural language: [here](https://sol.sbc.org.br/journals/index.php/jserd/article/view/473).
+- 2020 - Towards a new template for the specification of requirements in semi-structured natural language: [here](https://sol.sbc.org.br/journals/index.php/jserd/article/view/473)
 - 2018 - Fragment-oriented programming: a framework to design and implement software product line domain components: [here](https://www.researchgate.net/publication/328766451_Fragment-oriented_programming_A_framework_to_design_and_implement_software_product_line_domain_components)
 
 ### Conferences
