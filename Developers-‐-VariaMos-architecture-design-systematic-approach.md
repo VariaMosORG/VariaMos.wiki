@@ -8,12 +8,13 @@ In order to design the VariaMos architecture, we followed the [Microsoft's techn
 We defined the next main objetives which were used as a base to develop the new architecture. 
 * **1.1** Support product maintainability.
 * **1.2** Support product evolution.
-* **1.3** Support application [reactivity](https://v3.vuejs.org/guide/reactivity.html#what-is-reactivity).
-* **1.4** Support new models creation (also considering usability).
-* **1.5** Support a multi-developer environment.
-* **1.6** Support external applications.
-* **1.7** Support the extension of the model capabilities.
-* **1.8** Support data storage.
+* **1.3** Support code readability.
+* **1.4** Support application [reactivity](https://v3.vuejs.org/guide/reactivity.html#what-is-reactivity).
+* **1.5** Support new models creation (also considering usability).
+* **1.6** Support a multi-developer environment.
+* **1.7** Support external applications.
+* **1.8** Support the extension of the model capabilities.
+* **1.9** Support data storage.
 
 ## 2. Key scenarios
 We defined the next main four scenarios that the new architecture should support.
