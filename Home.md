@@ -52,4 +52,4 @@ Following, we will present the available documentation.
 
 # VariaMos Community
 - [VariaMos ‐ Team](https://github.com/danielgara/VariaMos/wiki/VariaMos-%E2%80%90-Team)
-- VariaMos - Publications and presentations
+- [VariaMos - Publications and presentations](https://github.com/danielgara/VariaMos/wiki/VariaMos-%E2%80%90-Publications-and-presentations)
