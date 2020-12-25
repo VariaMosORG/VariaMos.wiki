@@ -4,7 +4,7 @@ In order to design the VariaMos architecture, we followed the [Microsoft's techn
 
 ![architecture](https://i.ibb.co/K672PjP/captura18.png)
 
-### 1. Architecture objectives
+## 1. Architecture objectives
 We defined the next main objetives which were used as a base to develop the new architecture. 
 * **1.1** Support product maintainability.
 * **1.2** Support product evolution.
@@ -14,14 +14,14 @@ We defined the next main objetives which were used as a base to develop the new 
 * **1.6** Support the extension of the model capabilities.
 * **1.7** Support data storage.
 
-### 2. Key scenarios
+## 2. Key scenarios
 We defined the next main four scenarios that the new architecture should support.
 * **2.1** Final users should be able to draw models easily.
 * **2.2** Models should communicate easily with external applications.
 * **2.3** Developers should be able to install available models or plugins as desired.
 * **2.4** New models or extensions should not affect the project maintainability and evolution.
 
-### 3. Application overview
+## 3. Application overview
 Following, we will present the defined application overview.
 * **Type of application:** web application which can be extended through the use of web services.
 * **Design styles:** 
@@ -34,6 +34,6 @@ Following, we will present the defined application overview.
   - Axios
   - Docker
 
-### 4. Key issues
+## 4. Key issues
 
-### 5. Candidate solution
+## 5. Candidate solution
