@@ -10,9 +10,14 @@ It represents the VariaMos development environment. VariaMos is based on the nex
 - **TypeScript:** TypeScript is an open-source language which builds on JavaScript, one of the world's most used tools, by adding static type definitions. Currently, VariaMos is based on TypeScript 3.9.3.
 - **Docker:** VariaMos contains a Dockerfile which allows an easy deployment.
 
+The development server contains an [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern. 
+- **M (Model):** represents the TypeScript objects, such as VariaMos model and element objects, Project objects, and ConfigApp objects, among others.
+- **V (View):** represents the [DOM](https://en.wikipedia.org/wiki/Document_Object_Model).
+- **VM (ViewModel):** represents the Vue files (Vue component instances).
+
 ### Other main characteristics
 
-- **store:** VariaMos uses Vuex to manage the application data. Vuex is a state management pattern + library for Vue.js applications. It serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion. More info [here](https://vuex.vuejs.org/).
+- **Vuex (store):** VariaMos uses Vuex to manage the application data. Vuex is a state management pattern + library for Vue.js applications. It serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion. More info [here](https://vuex.vuejs.org/).
 - **Vue Class Component:** VariaMos uses vue-class-component to create the Vue files as TypeScript classes. More info [here](https://github.com/vuejs/vue-class-component/issues/406).
 
 ## VariaMos - deployment server
@@ -21,7 +26,7 @@ The deployment server represents the location in which a VariaMos application is
 
 ## Client
 
-It represents the application users. VariaMos can be used in different browsers, just accessing the deployed application URL.
+It represents the users of the VariaMos application. VariaMos can be used in different browsers, just accessing the deployed application URL.
 
 ## External useful applications
 
