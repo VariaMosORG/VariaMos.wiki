@@ -13,7 +13,7 @@ In order to support FragOP paradigm, you should run a Spring boot application ca
 `sudo docker run -d -p 8081:8081 --name variamos-cm danielgara/variamoscomponentmanagement`
 3. Open the application in the port 8081.
 
-Once the application is run, you are able to implement a software product line based on FragOP. Next section shows an example of a SPL called ClothingStores. Which a SPL developed with VariaMos and FragOP.
+Once the application is run, you are able to implement a software product line based on FragOP. Next section shows an example of a SPL called ClothingStores. ClothingStores is a SPL developed with VariaMos and FragOP.
 
 More information can be found here: [VariaMosComponentManagement](https://github.com/danielgara/VariaMosComponentManagement).
 
