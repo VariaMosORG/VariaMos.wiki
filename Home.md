@@ -29,6 +29,7 @@ Following, we will present the available documentation.
 - [Developers - VariaMosGraph classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-classes)
 - [Developers ‐ GlobalModal Component](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
 - [Developers ‐ VariaMos testing](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-testing)
+- [Developers ‐ VariaMos continuous integration approach](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-continuous-integration-approach)
 - [Developers ‐ VariaMos useful examples](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-useful-examples)
 - [Developers ‐ VariaMos mxGraph examples](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-mxGraph-examples)
 
