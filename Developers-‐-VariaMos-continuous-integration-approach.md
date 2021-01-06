@@ -20,3 +20,4 @@ Finally, you can see that there are three main processes in the VariaMos develop
 2. Automatically, GitHub executes two actions.
    * **Unit tests:** this action checkouts the current project code, installs the npm dependencies, runs the lints, and executes the unit tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/unit_tests.yml).
    * **Integration tests:** this action checkouts the current project code, installs the npm dependencies, runs the VariaMos application in the port 8080, and executes the cypress integration (e2e) tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/integration_tests.yml).
+3. If both actions are success, GitHub will mark the commit with a green mark. Otherwise, it will mark the commit with a red mark, and the reviewer communicates the result to the developer in order to fix the errors.
