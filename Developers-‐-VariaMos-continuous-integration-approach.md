@@ -13,4 +13,10 @@ The branches presented in the previous figure are explained next.
 
 As you can see in the previous figure, developers has to fork the variamos/development branch, in order to develop her/his own functionalities. We suggest you to read the [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) documentation in order to understand how this approach works.
 
-Finally, you can see that there are three main processes in the 
+Finally, you can see that there are three main processes in the VariaMos development workflow figure. These three process will be explained next.
+
+## Process #1
+1. Once a developer pull-request is submitted (to the variamos/development branch), a VariaMos reviewer checks and accepts the pull-request. 
+2. Automatically, GitHub executes two actions.
+   * **Unit tests:** this action checkouts the current project code, installs the npm dependencies, runs the lints, and executes the unit tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/unit_tests.yml).
+   * **Integration tests:** this action checkouts the current project code, installs the npm dependencies, runs the VariaMos application in the port 8080, and executes the cypress integration (e2e) tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/integration_tests.yml).
