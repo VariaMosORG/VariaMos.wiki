@@ -21,3 +21,11 @@ Finally, you can see that there are three main processes in the VariaMos develop
    * **Unit tests:** this action checkouts the current project code, installs the npm dependencies, runs the lints, and executes the unit tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/unit_tests.yml).
    * **Integration tests:** this action checkouts the current project code, installs the npm dependencies, runs the VariaMos application in the port 8080, and executes the cypress integration (e2e) tests. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/integration_tests.yml).
 3. If both actions are success, GitHub will mark the commit with a green mark. Otherwise, it will mark the commit with a red mark, and the reviewer communicates the result to the developer in order to fix the errors.
+
+## Process #2
+1. Once a while, a VariaMos reviewer creates a pull-request between the variamos/development branch, and the variamos/main branch. This is with the intention of generating new releases.
+
+## Process #3
+1. Once a while, a VariaMos reviewer creates a new tag and a new release over the variamos/main branch.
+2. Once a new release is created, GitHub automatically executes an action.
+   * **Docker hub:** this action checkouts the repo code, and push the a new docker image (based on the current version code) to DockerHub. It generates two images, one with exactly the same tag version of the current release tag, and another called latest. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/docker_hub.yaml).
