@@ -13,7 +13,7 @@ The branches presented in the previous figure are explained next.
 
 As you can see in the previous figure, developers have to fork the variamos/development branch, in order to develop their own functionalities. We suggest you to read the [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) documentation in order to understand how this approach works.
 
-Finally, you can see that there are three main processes in the VariaMos development workflow figure. These three process will be explained next.
+Finally, you can see that there are three main processes in the VariaMos development workflow figure. These three processes will be explained next.
 
 ## Process #1
 1. Once a developer pull-request is submitted (to the variamos/development branch), a VariaMos reviewer checks and accepts the pull-request. 
