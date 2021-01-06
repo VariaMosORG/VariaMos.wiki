@@ -28,7 +28,7 @@ Finally, you can see that there are three main processes in the VariaMos develop
 ## Process #3
 1. Once a while, a VariaMos reviewer creates a new tag and a new release over the variamos/main branch.
 2. Once a new release is created, GitHub automatically executes an action.
-   * **Docker hub:** this action checkouts the repo code, and push a new docker image (based on the current version code) to DockerHub. It generates two images, one with exactly the same tag version of the current release tag, and another called latest. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/docker_hub.yaml).
+   * **Docker hub:** this action checkouts the repo code, and push a new docker image (based on the current version code) to DockerHub. It generates two images, one with exactly the same tag version of the current release tag, and another one tagged with _latest_. This action code can be found [here](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/docker_hub.yaml).
 
 The main idea with the process #3 is that anyone can install the VariaMos latest version with just one command (with the use of an updated DockerHub image). An example can be found [here](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation).
 
