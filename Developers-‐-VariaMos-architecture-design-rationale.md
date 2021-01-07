@@ -19,7 +19,7 @@ The VariaMos project has evolved over several architecture iterations and design
 Based on the previous experience, we designed a new project and a new VariaMos architecture. The new architecture was designed based on specific design rationales which dismisses many of the previous VariaMos project problems. These design rationales are presented in the next section.
 
 # VariaMos architecture design rationale
-The new architecture design is considered as a [brownfield development](https://en.wikipedia.org/wiki/Brownfield_(software_development)). We took all the lessons learned during the last years and all the legacy code, to improve the design of the new architecture. Following, we will present the main design rationales, which in conjunction with an [architecture design systematic approach](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-systematic-approach), molded the current VariaMos architecture.
+The new architecture design is considered as a [brownfield development](https://en.wikipedia.org/wiki/Brownfield_(software_development)). We took all the lessons learned during the last years and all the legacy code, to improve the design of the new architecture. Following, we will present the main design rationales, which in conjunction with an [architecture design systematic approach](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-systematic-approach), shape the current VariaMos architecture.
 
 **Note:** architecture objectives can be found [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-systematic-approach).
 
