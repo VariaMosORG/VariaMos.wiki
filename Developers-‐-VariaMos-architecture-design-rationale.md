@@ -97,7 +97,7 @@ Supported architecture objectives | 1.1, 1.2, 1.4, 1.6.
 
 Item | Description
 --- | --- 
-Justification | Establish a data storage strategy is crucial to keep the product maintainability. Due to the use of Vue.js, we considered appropriated the us of Vuex. Vuex is a state management pattern.
+Justification | Establish a data storage strategy is crucial to keep the product maintainability. Due to the use of Vue.js, we considered appropriated the use of Vuex. Vuex is a state management pattern.
 Past version example |  In the previous version, data storage was spread around the entire application, it made difficult to find data storage errors. For example, this [file](https://github.com/SPLA/VARIAMOS-WEB/blob/development/src/views/Models.vue) executed some LocalStorage actions, those actions were not placed in a single layer or point.
 Current version example | In the new version, all data storage functionalities are placed inside the _src/store_ folder (use of the Vuex library). [Here](https://github.com/danielgara/VariaMos/blob/main/src/store/project/ProjectsModule.ts) you can check how all the LocalStorage actions (for VariaMos projects) are placed in a single point.
 Supported architecture objectives | 1.1, 1.2, 1.10.
