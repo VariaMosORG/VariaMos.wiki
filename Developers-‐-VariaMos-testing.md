@@ -2,7 +2,7 @@ VariaMos uses vue-test-utils, vue-jest, Cypress, and OWASP ZAP for testing.
 
 - **vue-test-utils:** VariaMos uses vue-test-utils v2. It is the official testing utility library for Vue.js. The official documentation can be found: [here](https://vue-test-utils.vuejs.org/v2/guide/introduction.html).
 - **Jest:** VariaMos also uses vue-jest v5. Jest is a JavaScript testing framework designed to ensure correctness of any JavaScript codebase. The official documentation can be found: [here](https://jestjs.io/).
-- **Cypress:** VariaMos uses Cypress v6.1 for integration (end-to-end) testing. Cypress is a JavaScript-based end-to-end testing framework. The official documentation can be found: [here](https://www.cypress.io/).
+- **Cypress:** VariaMos uses Cypress v6.1 for end-to-end testing. Cypress is a JavaScript-based end-to-end testing framework. The official documentation can be found: [here](https://www.cypress.io/).
 - **OWASP ZAP:** VariaMos uses OWASP ZAP for security testing. OWASP ZAP is a free, open-source penetration testing tool being maintained under the umbrella of the Open Web Application Security Project (OWASP). OWASP ZAP is designed specifically for testing web applications and is both flexible and extensible. The official documentation can be found: [here](https://github.com/marketplace/actions/owasp-zap-full-scan).
 
 ## Unit Tests
@@ -15,7 +15,7 @@ VariaMos uses vue-test-utils, vue-jest, Cypress, and OWASP ZAP for testing.
 
 Running unit tests is a very easy task. You just need to execute the `npm run test:unit` command from the command line.
 
-## Integration (end-to-end) Tests
+## End-to-end Tests
 
 - End-to-end tests are located in _cypress/integration/_ directory.
 - To create a new end-to-end test, you just need to create a file inside the _cypress/integration/_ directory. More info about how to create a new test can be found [here](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html).
