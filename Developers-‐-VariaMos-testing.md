@@ -14,7 +14,7 @@ VariaMos uses vue-test-utils, vue-jest, and cypress for testing.
 
 Running unit tests is a very easy task. You just need to execute the `npm run test:unit` command from the command line.
 
-## End-to-end Tests
+## Integration (end-to-end) Tests
 
 - End-to-end tests are located in _cypress/integration/_ directory.
 - To create a new end-to-end test, you just need to create a file inside the _cypress/integration/_ directory. More info about how to create a new test can be found [here](https://docs.cypress.io/guides/getting-started/writing-your-first-test.html).
@@ -24,3 +24,8 @@ Running unit tests is a very easy task. You just need to execute the `npm run te
 
 Running end-to-end tests requires to execute the `npm run cypress:open` command from the command line. Then, you should make a click in the end-to-end test that you want to execute.
 
+## Additional Tests
+
+VariaMos also defines security tests. In this case, VariaMos uses [OWASP ZAP Full Scan - GitHub action](https://github.com/marketplace/actions/owasp-zap-full-scan), in order to execute a set of Dynamic Application Security Tests (DAST).
+
+These tests are currently disabled ([check source file](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/security_tests.yml.disabled)), but once we define a continuous delivery and deployment process we will active them.
