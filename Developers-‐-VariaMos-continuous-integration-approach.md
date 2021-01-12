@@ -37,3 +37,5 @@ Finally, you can see that there are three main processes in the VariaMos develop
 The main idea with the process #3 is that anyone can install the VariaMos latest version with just one command (with the use of an updated DockerHub image). An example can be found [here](https://github.com/danielgara/VariaMos/wiki/Users-%E2%80%90-VariaMos-installation).
 
 Finally, all those processes support a [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) approach.
+
+**Note:** all the execute action results can be found [here](https://github.com/danielgara/VariaMos/actions).
