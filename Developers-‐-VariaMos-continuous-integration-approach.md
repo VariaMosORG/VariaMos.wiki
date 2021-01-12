@@ -38,4 +38,4 @@ The main idea with the process #3 is that anyone can install the VariaMos latest
 
 Finally, all those processes support a [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) approach.
 
-**Note:** all the execute action results can be found [here](https://github.com/danielgara/VariaMos/actions).
+**Note:** all the executed action results can be found [here](https://github.com/danielgara/VariaMos/actions).
