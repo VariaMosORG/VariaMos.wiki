@@ -1,5 +1,5 @@
 # VariaMos create a new model
-We recommend you to read this documentation ([Developers ‐ VariaMos model classes](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)), before creating a new model.
+We recommend you to read this documentation ([Developers ‐ VariaMos model classes](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-model-classes)), before creating a new model.
 
 ## Model creation example
 Following we will present the steps to create a new model in VariaMos. In this case we will create a new model called _circle_.
@@ -57,7 +57,7 @@ Following we will present an example of how VariaMos models can be extended and 
 
 ![ComponentFolder](https://i.ibb.co/s60ytPN/Captura4.jpg)
 
-- **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, elements, properties, relations, keys, among others). More info about VariaMosGraph [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
+- **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, elements, properties, relations, keys, among others). More info about VariaMosGraph [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
 - **custom:** here you define all your files that should not be placed in the other model folder options. For example, the ComponentModel define some files with custom functionalities and custom vue files to execute "product derivations".
 - **elements:** here you define all your model element classes.
 - **img:** here you place all your model element images.
@@ -71,4 +71,4 @@ The next figure shows how the model elements are linked to the VariaMos model vi
 ![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
 
 ## Model as a plugin for the VariaMos community
-- If you consider that the model you designed could be useful for the VariaMos community, please read the [internal plugin creation documentation](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation)
+- If you consider that the model you designed could be useful for the VariaMos community, please read the [internal plugin creation documentation](https://github.com/VariaMosORG/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation)
