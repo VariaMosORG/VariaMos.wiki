@@ -11,7 +11,7 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes ref
 - **keyHandler (mxKeyHandler object):** references the mxKeyHandler object. More info [here](https://jgraph.github.io/mxgraph/docs/js-api/files/handler/mxKeyHandler-js.html#mxKeyHandler)
 - **modelType (string):** represents the model ID or type - for example _feature_
 - **className (string):** represents the model type but presented in a beautiful way - for example _FeatureModel_
-- **currentProject (Project object):** references the current project which is stored in the browser memory. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
+- **currentProject (Project object):** references the current project which is stored in the browser memory. More info [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - **divContainer (HTMLElement):** references the div that displays the model graph.
 - **divNavigator (HTMLElement):** references the div that displays the model navigation area.
 - **divElements (HTMLElement):** references the div that displays the model elements area.
@@ -23,9 +23,9 @@ Next, we will present the VariaMosGraph attributes. Many of these attributes ref
 - **configRelations (configRelations object):** references the configRelations object, which can be based on the default ConfigRelations class, or based on a custom class defined inside the _model/config_ folder.
 - **layers (string[]):** references the available layers/models for the current project. For example, _["feature", "component"]_
 - **$store:** references the vuex application state. More info [here](https://vuex.vuejs.org/guide/)
-- **$modal:** references the GlobalModal vue component. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
+- **$modal:** references the GlobalModal vue component. More info [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-GlobalModal-Component)
 - **modelUtil (ModelUtil object):** references the ModelUtil object. A class which contains useful functionalities for model navigation and searches.
-- **configApp (configApp object):** references the current configApp object. More info [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
+- **configApp (configApp object):** references the current configApp object. More info [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-data-storage)
 - **customData (JSON):** references customData to maintain while navigating between models.
 - **buttons (Button[] objects):** contains the model buttons information.
 
