@@ -29,4 +29,4 @@ Running end-to-end tests requires to execute the `npm run cypress:open` command 
 
 VariaMos also defines security tests. In this case, VariaMos uses [OWASP ZAP Full Scan - GitHub action](https://github.com/marketplace/actions/owasp-zap-full-scan), in order to execute a set of Dynamic Application Security Tests (DAST).
 
-These tests are currently disabled ([check source file](https://github.com/danielgara/VariaMos/blob/main/.github/workflows/security_tests.yml.disabled)), but once we define a continuous delivery and deployment process, we will active them.
+These tests are currently disabled ([check source file](https://github.com/VariaMosORG/VariaMos/blob/main/.github/workflows/security_tests.yml.disabled)), but once we define a continuous delivery and deployment process, we will active them.
