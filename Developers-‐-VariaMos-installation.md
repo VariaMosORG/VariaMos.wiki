@@ -9,7 +9,7 @@
 
 ## A GitHub account and fork project
 1. If you don't have a GitHub account, then go to [https://github.com/](https://github.com/) and create a new account.
-2. Go to [https://github.com/danielgara/VariaMos](https://github.com/danielgara/VariaMos) and click the Fork Icon. Fork this project into your own repository.
+2. Go to [https://github.com/VariaMosORG/VariaMos](https://github.com/VariaMosORG/VariaMos) and click the Fork Icon. Fork this project into your own repository.
 
 ## Git
 
