@@ -6,7 +6,7 @@ The circle model works as an example to illustrate the creation of an internal p
 - **Circle:** represents a circle.  
 
 # Circle installation documentation
-The circle plugin documentation can be found [here](https://github.com/danielgara/VariaMos/tree/main/plugins/circle).
+The circle plugin documentation can be found [here](https://github.com/VariaMosORG/VariaMos/tree/main/plugins/circle).
 
 # Circle model example
 
