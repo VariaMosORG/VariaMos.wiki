@@ -30,7 +30,7 @@ Following, we will present the defined application overview.
 * **Design styles:** 
   * **Front-end (current project):** for the front-end we selected an [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architectural pattern. This is because this pattern supports reactivity.
   * **Back-ends (external applications):** for the back-ends application we suggest the use of SOA or micro-services architectural pattern.
-* **3.4 relevant technologies:** relevant technologies decisions can be found in the [VariaMos architecture design rationale](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale)
+* **3.4 relevant technologies:** relevant technologies decisions can be found in the [VariaMos architecture design rationale](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture-design-rationale)
   - mxGraph (ts-mxgraph)
   - Vue
   - Typescript 
@@ -40,7 +40,7 @@ Following, we will present the defined application overview.
   - Docker
 
 ## 4. Key issues
-* **4.1 Support a multi-developer environment**. This is the main key issue of the current project. We have designed an [internal plugin strategy](https://github.com/danielgara/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation) which seems to dismiss this key issue. However, we are doing multiple tests, in which several developers are designing internal plugins. In a couple of months we will confirm is this strategy represents a proper solution.
+* **4.1 Support a multi-developer environment**. This is the main key issue of the current project. We have designed an [internal plugin strategy](https://github.com/VariaMosORG/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation) which seems to dismiss this key issue. However, we are doing multiple tests, in which several developers are designing internal plugins. In a couple of months we will confirm is this strategy represents a proper solution.
 
 ## 5. Candidate solution
-The candidate solution which represents the current VariaMos architecture, can be found [here](https://github.com/danielgara/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture). This architecture was reviewed for several senior developers.
+The candidate solution which represents the current VariaMos architecture, can be found [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMos-architecture). This architecture was reviewed for several senior developers.
