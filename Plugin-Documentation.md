@@ -7,7 +7,7 @@ External plugins are non intrusive software addons. They are external projects w
 
 Commonly, you should design a external plugin when:
 - You do not need to modify the VariaMos code base.
-- You need to execute some back-ends actions.
+- You need to execute some back-end actions.
  
 Commonly, these plugins represent applications developed under a micro-service or SOA architecture. They establish a communication through REST, sharing JavaScript Objects (JSON). 
 
