@@ -35,7 +35,7 @@ Commonly, you should design a internal plugin when:
 The [circle model](https://github.com/VariaMosORG/VariaMos/wiki/Internal-Plugins-%E2%80%90-Circle) is an example of a VariaMos internal plugin. If a developer wants to include the circle model in the VariaMos application, she/he needs to modify the VariaMos code base.
 
 ### Internal plugin creation
-There is a guide about to create a new internal plugin [here](https://github.com/VariaMosORG/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation).
+There is a guide about how to create a new internal plugin [here](https://github.com/VariaMosORG/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation).
 
 # Additional documentation
 
