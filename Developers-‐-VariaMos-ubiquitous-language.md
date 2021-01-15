@@ -1,4 +1,4 @@
-Ubiquitous language refers to the idea of establish a common language (terminology) among all team members (developers).
+Ubiquitous language refers to the idea of establish a common language (terminology) among all team members (such as developers).
 
 Following, we present the main VariaMos terms. These terms will be detailed across the entire VariaMos documentation.
 * **Airbnb:** is a JavaScript style guide.
