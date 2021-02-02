@@ -16,6 +16,9 @@ As you can see in the previous figure, developers have to fork the variamos/deve
 Finally, you can see that there are three main processes in the VariaMos development workflow figure. These three processes will be explained next.
 
 ## Process #1
+
+![P1](https://i.ibb.co/dKS6bcR/Architecture-CI-4.png)
+
 1. Once a developer pull-request is submitted (to the variamos/development branch), a VariaMos reviewer checks and accepts the pull-request. 
 2. Automatically, GitHub executes two actions.
    * **Unit tests:** this action checkouts the current project code, installs the npm dependencies, runs the lints, and executes the unit tests. This action code can be found [here](https://github.com/VariaMosORG/VariaMos/blob/main/.github/workflows/unit_tests.yml).
@@ -23,6 +26,9 @@ Finally, you can see that there are three main processes in the VariaMos develop
 3. If both actions are success, GitHub will mark the commit with a green mark. Otherwise, it will mark the commit with a red mark, and the reviewer communicates the result to the developer in order to fix the errors.
 
 ## Process #2
+
+![P2](https://i.ibb.co/dKS6bcR/Architecture-CI-4.png)
+
 1. Once a while, a VariaMos reviewer creates a pull-request between the variamos/development branch, and the variamos/main branch. This is with the intention of generating new releases.
 2. Automatically, GitHub executes two actions.
    * **Unit tests:** this action checkouts the current project code, installs the npm dependencies, runs the lints, and executes the unit tests. This action code can be found [here](https://github.com/VariaMosORG/VariaMos/blob/main/.github/workflows/unit_tests.yml).
