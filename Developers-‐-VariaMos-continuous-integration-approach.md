@@ -2,7 +2,7 @@
 
 The next figure shows the VariaMos development workflow strategy. This strategy is based on a [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-![CI](https://i.ibb.co/h800cx7/Architecture-CI-2.png)
+![CI](https://i.ibb.co/7nSXD6M/Architecture-CI-8.png)
 
 ## Branches
 
