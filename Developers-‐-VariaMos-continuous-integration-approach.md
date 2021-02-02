@@ -36,6 +36,9 @@ Finally, you can see that there are three main processes in the VariaMos develop
 3. If both actions are success, GitHub will mark the commit with a green mark. Otherwise, it will mark the commit with a red mark, and the reviewer communicates the result to the VariaMos team in order to fix the errors.
 
 ## Process #3
+
+![P3](https://i.ibb.co/zh7n3LM/Architecture-CI-7.png)
+
 1. Once a while, a VariaMos reviewer creates a new tag and a new release over the variamos/main branch.
 2. Once a new release is created, GitHub automatically executes an action.
    * **Publish Docker Images:** this action checkouts the repo code, and pushes new docker images (based on the current version code) to DockerHub. It generates two images, one with exactly the same tag version of the current release tag, and another one tagged with _latest_. This action code can be found [here](https://github.com/VariaMosORG/VariaMos/blob/main/.github/workflows/docker_hub.yaml).
