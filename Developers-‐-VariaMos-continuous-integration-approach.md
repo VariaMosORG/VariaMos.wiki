@@ -17,7 +17,7 @@ Finally, you can see that there are three main processes in the VariaMos develop
 
 ## Process #1
 
-![P1](https://i.ibb.co/dKS6bcR/Architecture-CI-4.png)
+![P1](https://i.ibb.co/Yy79xNY/Architecture-CI-5.png)
 
 1. Once a developer pull-request is submitted (to the variamos/development branch), a VariaMos reviewer checks and accepts the pull-request. 
 2. Automatically, GitHub executes two actions.
@@ -27,7 +27,7 @@ Finally, you can see that there are three main processes in the VariaMos develop
 
 ## Process #2
 
-![P2](https://i.ibb.co/dKS6bcR/Architecture-CI-4.png)
+![P2](https://i.ibb.co/mXB1wwV/Architecture-CI-6.png)
 
 1. Once a while, a VariaMos reviewer creates a pull-request between the variamos/development branch, and the variamos/main branch. This is with the intention of generating new releases.
 2. Automatically, GitHub executes two actions.
