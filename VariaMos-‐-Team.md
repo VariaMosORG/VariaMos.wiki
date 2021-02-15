@@ -2,9 +2,6 @@
 
 * **Project Leader:** Raúl Mazo. [Link](https://sites.google.com/site/raulmazo/).
 * **Software Architect Leader:** Daniel Correa. [Link](http://danielgara.com).
-* **Development team:**
-  * Camilo Correa.
-  * Andres Lopez.
 
 # University support
 
