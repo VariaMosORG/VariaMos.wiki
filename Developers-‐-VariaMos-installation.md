@@ -32,7 +32,7 @@
 4. Type in the terminal `npm run serve`
 
 ### Project Running in Visual Studio Code
-![VsCode](https://i.ibb.co/cYRyzj5/Captura.jpg)
+![VsCode](http://danielgara.com/images_variamos/Captura.jpg)
 
 ### Project Running in the Browser
-![Browser view](https://i.ibb.co/FbPJXN8/CapturaX.jpg)
+![Browser view](http://danielgara.com/images_variamos/CapturaX.jpg)
