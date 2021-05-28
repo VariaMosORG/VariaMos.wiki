@@ -72,4 +72,4 @@ For example, for the last action, you can copy/paste this code, and you will see
 # Feature model example
 The next figure shows an example of a feature model.
 
-![ProjectCS](https://i.ibb.co/TgTFVrN/Captura.jpg)
+![ProjectCS](http://danielgara.com/images_variamos/captu67.jpg)
