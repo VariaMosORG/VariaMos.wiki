@@ -25,7 +25,7 @@ Following, we will describe the steps to run a VariaMos FragOP project.
 2. Go to VariaMos project, and choose the _import a project_ option. And upload the previously downloaded file.
 3. Now, you will find a project called _ClothingStores_
 
-![ProjectCS](https://i.ibb.co/TgTFVrN/Captura.jpg)
+![ProjectCS](http://danielgara.com/images_variamos/Capturaa1.jpg)
 
 4. Go to VariaMos config, and in the _Custom Config_ field, place the next information:
 
@@ -46,14 +46,14 @@ Following, we will describe the steps to run a VariaMos FragOP project.
 6. Go to the ClothingStores component model, and click Derivation -> Upload Component Pool (.zip). Download and upload the next file with the use of that option ([component pool](https://drive.google.com/file/d/1f3OfsjcDYthfkZF0tr7QLPWlqbUTjdei/view?usp=sharing)). That file contains the reusable domain components which were developed under the FragOP approach.
 7. Go to the ClothingStores component model, and click Derivation -> Execute derivation. It should display a success message.
 
-![Derivation](https://i.ibb.co/pLwtjxN/Captura9.jpg)
+![Derivation](http://danielgara.com/images_variamos/Capturaa2.jpg)
 
 8. Go to the ClothingStores component model, and click Derivation -> Obtain product (.zip). You will get a zip file with the derived product code.
 
 # VariaMos/FragOP component model functionalities
 The component model already provides the next functionalites.
 
-![Functionalities](https://i.ibb.co/3CWT7MD/Captura16.jpg)
+![Functionalities](http://danielgara.com/images_variamos/Capturaa3.jpg)
 
 1. **Test Component Management Backend:** verify that the backend application is running properly.
 2. **Upload Component Pool (.zip):** allows to upload the reusable domain components which were developed under the FragOP approach.
