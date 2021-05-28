@@ -5,7 +5,7 @@ Creating a project is a very easy task. You just need to put a project name (pro
 
 For example, the next figure shows how to create a project called Stores that will contain a feature model and a component model.
 
-![Project](https://i.ibb.co/c8HvSMT/Captura6.jpg)
+![Project](http://danielgara.com/images_variamos/Captura6.jpg)
 
 # VariaMos modeling
 Once the project is created, then you can start to design your diagrams. The VariaMos project model area is presented in the next figure. Commonly, the URL routes to access to a diagram is represented with the next structure: _/projects/PROJECT_NAME/PROJECT_MODEL_.
@@ -20,4 +20,4 @@ Following we describe the main VariaMos model area elements:
 
 **Note:** to create a relation (arrow) between two model elements, you need to click and hold the mouse pointer over the middle of the source element (cell), and drag the mouse to the middle of the target element (cell).
 
-![Modeling](https://i.ibb.co/xsmnVb5/Architecture-User-model.png)
+![Modeling](http://danielgara.com/images_variamos/Architecture-User-model.png)
