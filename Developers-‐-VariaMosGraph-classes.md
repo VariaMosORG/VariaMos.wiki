@@ -55,7 +55,7 @@ Following we present some of the most important VariaMosGraph methods. Many gett
 
 Following we present a diagram that connects VariaMosGraph with other useful classes.
 
-![VGraph](https://i.ibb.co/zr4g1YJ/Architecture-VGraph-overview.png)
+![VGraph](http://danielgara.com/images_variamos/Architecture-VGraph-overview.png)
 
 # VariaMosGraph config classes overview
 
@@ -63,7 +63,7 @@ All the config classes can be customized inside each model folder. For example, 
 
 Same approach can be applied to configKeys, configProperties, configElements, and configRelations. The next figure shows how those classes are linked to the model view.
 
-![VGraphGraphical](https://i.ibb.co/R4cxYSs/Architecture-VGraph-overview-graphical.png)
+![VGraphGraphical](http://danielgara.com/images_variamos/Architecture-VGraph-overview-graphical.png)
 
 ### ConfigButtonActions
 It defines the functions for each button presented in model button area.
