@@ -2,7 +2,7 @@ VariaMos uses [vuex](https://vuex.vuejs.org/) to store the application data. You
 
 **Note:** the application data is also stored in the browser LocalStorage.
 
-![Browser](https://i.ibb.co/GvDHbWz/Captura12.jpg)
+![Browser](http://danielgara.com/images_variamos/Captura12.jpg)
 
 # Store folder
 
@@ -59,7 +59,7 @@ It is finally stored in the _variamosProjects_ key in LocalStorage. It represent
 
 ### Example
 
-![ExampleProject](https://i.ibb.co/W0KsHBp/Captura13.jpg)
+![ExampleProject](http://danielgara.com/images_variamos/Captura13.jpg)
 
 The project presented in the previous figure that contains three available models, contains the next xml code.
 
