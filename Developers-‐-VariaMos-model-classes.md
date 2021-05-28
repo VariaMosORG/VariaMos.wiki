@@ -1,7 +1,7 @@
 # VariaMos model main classes
 There are two classes which are the most important classes that you need to extend, when you have to create a new model in VariaMos (see next figure).
 
-![Model classes](https://i.ibb.co/9NfN7HW/Architecture-Model-overview-2.png)
+![Model classes](http://danielgara.com/images_variamos/Architecture-Model-overview-2.png)
 
 ## VariaMos use of MxGraph
 VariaMos modeling is based on MxGraph, we recommend you to take a look of the [MxGraph Tutorial](https://jgraph.github.io/mxgraph/docs/tutorial.html). Because most of the VariaMos modeling features are based on the MxGraph elements. 
@@ -67,4 +67,4 @@ A real example of the definition of these methods can be found in the _src/asset
 ## Model elements represented graphically
 The next figure shows how the model elements are linked to the VariaMos model view
 
-![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
+![ModelGraphical](http://danielgara.com/images_variamos/Architecture-Model-overview-graphical.png)
