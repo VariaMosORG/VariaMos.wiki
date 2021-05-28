@@ -12,5 +12,5 @@ The circle plugin documentation can be found [here](https://github.com/VariaMosO
 
 The next figure shows an example of a circle model.
 
-![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
+![NewModel](http://danielgara.com/images_variamos/Capturacircle.jpg)
 
