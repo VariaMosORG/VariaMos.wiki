@@ -50,12 +50,12 @@ export class CircleElement extends ModelElement {
 
 **Note:** this model even represents a plugin model which is available in the VariaMos code (in _plugins/circle_).
 
-![NewModel](https://i.ibb.co/253rZQf/Captura3.jpg)
+![NewModel](http://danielgara.com/images_variamos/Captura3.jpg)
 
 ## Model creation structure
 Following we will present an example of how VariaMos models can be extended and created.
 
-![ComponentFolder](https://i.ibb.co/s60ytPN/Captura4.jpg)
+![ComponentFolder](http://danielgara.com/images_variamos/Captura4.jpg)
 
 - **config:** it is a folder in which you can redefine the VariaMosGraph main components (such as buttons, elements, properties, relations, keys, among others). More info about VariaMosGraph [here](https://github.com/VariaMosORG/VariaMos/wiki/Developers-%E2%80%90-VariaMosGraph-class). For example, the FeatureModel contains a ConfigButtonActions.ts file which shows how to override the default ZoomIn button functionality (remove block of comments if you want to see it in action).
 - **custom:** here you define all your files that should not be placed in the other model folder options. For example, the ComponentModel define some files with custom functionalities and custom vue files to execute "product derivations".
@@ -68,7 +68,7 @@ Following we will present an example of how VariaMos models can be extended and 
 ## Model elements represented graphically
 The next figure shows how the model elements are linked to the VariaMos model view
 
-![ModelGraphical](https://i.ibb.co/5MFVjPM/Architecture-Model-overview-graphical.png)
+![ModelGraphical](http://danielgara.com/images_variamos/Architecture-Model-overview-graphical.png)
 
 ## Model as a plugin for the VariaMos community
 - If you consider that the model you designed could be useful for the VariaMos community, please read the [internal plugin creation documentation](https://github.com/VariaMosORG/VariaMos/wiki/Plugins-%E2%80%90-VariaMos-internal-plugin-creation)
